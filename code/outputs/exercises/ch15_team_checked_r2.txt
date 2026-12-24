@@ -1,0 +1,16 @@
+Plan: the model's reply was not usable JSON within 400 tokens (JSONDecodeError), so the whole question goes to one researcher.
+Question: Who scored Uzbekistan's first goal at a FIFA World Cup?
+Plan:
+  - Who scored Uzbekistan's first goal at a FIFA World Cup?
+  referee: the plan keeps the question word and all 7 content words. Work may start.
+    kept 7 of 7 content words
+Plan:
+  - Who scored Uzbekistan's first goal at a FIFA World Cup?
+
+http://127.0.0.1:9997 answered 245 characters, 1365 characters of evidence
+   Abbosbek Fayzullaev scored Uzbekistan's first goal at a FIFA World Cup during their opening match against Colombia on 17 June 2026, making it 1–1 in the 60th minute. This goal marked Uzbekistan's first-ever goal in a FIFA World Cup finals match.
+
+Draft: Abbosbek Fayzullaev scored Uzbekistan's first goal at a FIFA World Cup. He scored the goal during their opening match against Colombia on 17 June 2026, making it 1–1 in the 60th minute.
+
+Team time: 34 s
+Answer: Abbosbek Fayzullaev scored Uzbekistan's first goal at a FIFA World Cup. He scored the goal during their opening match against Colombia on 17 June 2026, making it 1–1 in the 60th minute.
