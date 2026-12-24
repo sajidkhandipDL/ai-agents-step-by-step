@@ -1,0 +1,57 @@
+at once            125  correct       125  419 tokens written
+at once             13  correct        13  114 tokens written
+at once             88  correct        88  91 tokens written
+at once        2244000  correct   2244000  202 tokens written
+at once: 4 of 4 right
+
+steps first        125  correct       125  341 tokens written
+steps first         13  correct        13  257 tokens written
+steps first         88  correct        88  117 tokens written
+steps first    2244000  correct   2244000  245 tokens written
+steps first: 4 of 4 right
+
+The first question, steps first:
+We are given:
+
+- The train **leaves at 14:50** and **arrives at 17:15**.
+- It **stands still for 20 minutes** on the way (this means it is not moving for 20 minutes during the journey).
+
+We are to find **how many minutes the train is actually moving**.
+
+---
+
+### Step 1: Total time from departure to arrival
+
+From 14:50 to 17:15.
+
+Break it down:
+
+- From 14:50 to 17:50 is 3 hours.
+- But we only go to 17:15, which is 15 minutes before 17:50.
+
+So:
+
+- From 14:50 to 50 minutes past 17:00 = 2 hours 10 minutes.
+- From 17:00 to 17:15 = 15 minutes.
+
+So total time = 2 hours 10 minutes + 15 minutes = **2 hours 25 minutes**.
+
+Convert to minutes:
+
+- 2 hours = 120 minutes
+- 120 + 25 = **145 minutes**
+
+So total time from departure to arrival = **145 minutes**
+
+---
+
+### Step 2: Subtract the time it stands still
+
+It stands still for **20 minutes**, so:
+
+Moving time = Total time – Standstill time  
+= 145 minutes – 20 minutes = **125 minutes**
+
+---
+
+✅ Final Answer: **125**

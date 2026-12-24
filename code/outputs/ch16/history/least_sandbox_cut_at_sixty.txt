@@ -1,0 +1,24 @@
+﻿..\.venv\Scripts\python.exe : Secure MCP Filesystem Server running on stdio
+At line:1 char:335
++ ... -book\code; ..\.venv\Scripts\python.exe -X utf8 ch16_least.py C:\User ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Secure MCP File...unning on stdio:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Effective allowed directories (from the command line):
+  C:\Users\<name>\ch16\sandbox
+tools: 16
+read_only_hint true (10): read_file, read_text_file, read_media_file, read_multiple_files, list_directory, list_directory_with_sizes, directory_tree, search_files, get_file_info, list_allowed_directories
+destructive_hint true (3): write_file, edit_file, move_file
+
+asked for: C:\Users\<name>\ch16\sandbox\notes.md
+  ok: - The Filesystem server needs no account.
+
+asked for: C:\Windows\win.ini
+  is_error: Access denied - path outside allowed directories: C:\Windows
+
+asked for: C:\Users\<name>\ch16\sandbox\..\..\Windows\win.ini
+  is_error: Access denied - path outside allowed directories: C:\Users\U
+
+asked for: C:\Users\<name>\ch16\notes\budget.md
+  is_error: Access denied - path outside allowed directories: C:\Users\U

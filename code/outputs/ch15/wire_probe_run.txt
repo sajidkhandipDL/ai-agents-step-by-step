@@ -1,0 +1,16 @@
+﻿What Ollama's qwen3:4b-instruct is made of:
+  model      2,497,280,480 bytes
+  template          1,379 bytes
+  license          11,338 bytes
+  params              119 bytes
+  v2+json             859 bytes
+Only the first of those reaches LM Studio when you copy the GGUF file.
+
+  the server's own message, unchanged:
+    accepted
+  arguments as an object, the way Ollama sends them:
+    HTTP 400: {"error":"Invalid 'messages' in payload. Please check the structure of your 'messages' and try again."}
+  arguments as a JSON string, with type:
+    accepted
+
+wrote outputs\ch15\wire_probe_r1.json

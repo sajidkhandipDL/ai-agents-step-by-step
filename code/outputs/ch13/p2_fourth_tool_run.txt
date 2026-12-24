@@ -1,0 +1,9 @@
+Question: How many words are in this sentence: the quick brown fox jumps over the lazy dog?
+Answer: The sentence "the quick brown fox jumps over the lazy dog" has 9 words. This was determined by counting each word in the sentence.
+
+tools     count  schema chars
+before        3          1190
+after         4          1451
+added         1           261   (22% more)
+
+Requests the proxy saw: 1

@@ -1,0 +1,79 @@
+INFO     [Agent] 🔗 Found URL in task: https://cbu.uz/en/arkhiv-kursov-valyut/, adding as initial action...
+INFO     [Agent] [34m🎯 Task: Open https://cbu.uz/en/arkhiv-kursov-valyut/ and tell me today's official exchange rate of the US dollar to the Uzbek som.[0m
+INFO     [Agent] Starting a browser-use agent with version 0.13.14, with provider=ollama and model=qwen3:4b-instruct
+INFO     [BrowserSession] Setting viewport to 1920x1080 with device scale factor 1.0 whereas original device scale factor was 1.0
+WARNING  [BrowserSession] ⛔️ New tab created with disallowed URL: http://go.microsoft.com/fwlink/?LinkId=2134209&clcid=0x443
+INFO     [BrowserSession] ⛔️ Closed new tab with non-allowed URL: http://go.microsoft.com/fwlink/?LinkId=2134209&clcid=0x443
+WARNING  [BrowserSession] [SessionManager] Agent focus target 407D147A... detached! Current focus: None (already cleared). Auto-recovering by switching to another target...
+WARNING  [BrowserSession] [SessionManager] No tabs remain! Creating new tab for agent...
+INFO     [BrowserSession] [SessionManager] Created new tab D41AEF76... for agent
+INFO     [BrowserSession] [SessionManager] ✅ Agent focus recovered: D41AEF76...
+ERROR    [BrowserSession] 🚌 [BrowserSession.on_AgentFocusChangedEvent(#91a6)]      ❌ Failed (2.18s): ValueError: Target 407D147AFD52DCBFB5A3CEB64E181271 not found - may have detached or never existed
+ERROR    [bubus] ❌ EventBus_2d21c631🟢(⏳ 5 | ▶️ 2 | ✅ 2 ➡️ 31 👂) Error in event handler browser_use.browser.watchdog_base.BrowserSession.on_AgentFocusChangedEvent(?▶ AgentFocusChangedEvent#91a6 🏃) -> 
+[91mValueError(Target 407D147AFD52DCBFB5A3CEB64E181271 not found - may have detached or never existed)[0m
+Traceback (most recent call last):
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\bubus\service.py", line 1128, in execute_handler
+    result_value: Any = await asyncio.wait_for(handler_task, timeout=event_result.timeout)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\browser_use\browser\watchdog_base.py", line 153, in unique_handler
+    result = await actual_handler(event)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\browser_use\browser\session.py", line 1267, in on_AgentFocusChangedEvent
+    await self.get_or_create_cdp_session(target_id=event.target_id, focus=True)
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\browser_use\browser\session.py", line 1546, in get_or_create_cdp_session
+    raise ValueError(f'Target {target_id} not found - may have detached or never existed')
+ValueError: Target 407D147AFD52DCBFB5A3CEB64E181271 not found - may have detached or never existed
+
+INFO     [BrowserSession] Setting viewport to 1920x1080 with device scale factor 1.0 whereas original device scale factor was 1.0
+INFO     [Agent]   ▶️   [34mnavigate[0m: [35murl[0m: https://cbu.uz/en/arkhiv-kursov-valyut/, [35mnew_tab[0m: False
+INFO     [tools] 🔗 Navigated to https://cbu.uz/en/arkhiv-kursov-valyut/
+INFO     [Agent] 
+
+INFO     [Agent] 📍 Step 1:
+WARNING  [Agent] ⚠️ LLM error (ModelProviderError: request (7148 tokens) exceeds the available context size (4096 tokens), try increasing it
+srv         alloc: failed to allocate memory for prompt cache state: std::bad_alloc
+error: task id = 15103, error: request (7148 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)) but no fallback_llm configured
+WARNING  [Agent] ❌ Result failed 1/6 times: request (7148 tokens) exceeds the available context size (4096 tokens), try increasing it
+srv         alloc: failed to allocate memory for prompt cache state: std::bad_alloc
+error: task id = 15103, error: request (7148 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)
+INFO     [Agent] 
+
+INFO     [Agent] 📍 Step 2:
+WARNING  [Agent] ⚠️ LLM error (ModelProviderError: request (7160 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)) but no fallback_llm configured
+WARNING  [Agent] ❌ Result failed 2/6 times: request (7160 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)
+INFO     [Agent] 
+
+INFO     [Agent] 📍 Step 3:
+WARNING  [Agent] ⚠️ LLM error (ModelProviderError: request (7220 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)) but no fallback_llm configured
+WARNING  [Agent] ❌ Result failed 3/6 times: request (7220 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)
+INFO     [Agent] 
+
+INFO     [Agent] 📍 Step 4:
+WARNING  [Agent] ⚠️ LLM error (ModelProviderError: request (7232 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)) but no fallback_llm configured
+WARNING  [Agent] ❌ Result failed 4/6 times: request (7232 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)
+INFO     [Agent] 
+
+INFO     [Agent] 📍 Step 5:
+WARNING  [Agent] ⚠️ LLM error (ModelProviderError: request (7244 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)) but no fallback_llm configured
+WARNING  [Agent] ❌ Result failed 5/6 times: request (7244 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)
+INFO     [Agent] 
+
+INFO     [Agent] 📍 Step 6:
+INFO     [Agent] Step budget warning: 6/8 (75%)
+ERROR    [Agent] ⏰ Step 6 timed out after 180 seconds
+ERROR    [Agent] ❌ Stopping due to 5 consecutive failures
+INFO     [Agent] 
+INFO     [Agent] Did the Agent not work as expected? Let us fix this!
+INFO     [Agent]    Open a short issue on GitHub: https://github.com/browser-use/browser-use/issues
+INFO     [BrowserSession] 📢 on_BrowserStopEvent - Calling reset() (force=True, keep_alive=None)
+INFO     [BrowserSession] [SessionManager] Cleared all owned data (targets, sessions, mappings)
+INFO     [BrowserSession] ✅ Browser session reset complete
+INFO     [BrowserSession] ✅ Browser session reset complete
+Task: Open https://cbu.uz/en/arkhiv-kursov-valyut/ and tell me today's official exchange rate of the US dollar to the Uzbek som.
+Steps: 6, done: False, successful: None, 209 s
+Pages visited: ['https://cbu.uz/en/arkhiv-kursov-valyut/', 'https://cbu.uz/en/arkhiv-kursov-valyut/', 'https://cbu.uz/en/arkhiv-kursov-valyut/', 'https://cbu.uz/en/arkhiv-kursov-valyut/', 'https://cbu.uz/en/arkhiv-kursov-valyut/', 'https://cbu.uz/en/arkhiv-kursov-valyut/']
+Errors: ['request (7148 tokens) exceeds the available context size (4096 tokens), try increasing it\nsrv         alloc: failed to allocate memory for prompt cache state: std::bad_alloc\nerror: task id = 15103, error: request (7148 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)', 'request (7160 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)', 'request (7220 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)', 'request (7232 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)', 'request (7244 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)']
+Final answer: None

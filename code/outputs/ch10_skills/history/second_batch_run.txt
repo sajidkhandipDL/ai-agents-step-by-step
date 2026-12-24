@@ -1,0 +1,318 @@
+
+== A U1: How will Toshkent and Chirchiq be spelled from 2027?
+step 1: read 283 tokens, wrote 29, 1.6 s
+  call: {"name": "to_new_alphabet", "arguments": {"text": "Toshkent Chirchiq"}}
+  result: Toşkent Çirçiq ...
+step 2: read 333 tokens, wrote 41, 0.3 s
+loaded: [] tools: ['to_new_alphabet'] format: False
+answer: From 2027, "Toshkent" and "Chirchiq" will be spelled as "Toşkent Çirçiq" in the new Uzbek alphabet.
+
+== A U2: Write Shahrisabz and G'ijduvon with Uzbekistan's new letters.
+step 1: read 281 tokens, wrote 52, 0.4 s
+  call: {"name": "to_new_alphabet", "arguments": {"text": "Shahrisabz"}}
+  result: Şahrisabz ...
+  call: {"name": "to_new_alphabet", "arguments": {"text": "G'ijduvon"}}
+  result: Ğijduvon ...
+step 2: read 360 tokens, wrote 38, 0.3 s
+loaded: [] tools: ['to_new_alphabet', 'to_new_alphabet'] format: False
+answer: With Uzbekistan's new alphabet, "Shahrisabz" becomes "Şahrisabz" and "G'ijduvon" becomes "Ğijduvon".
+
+== A U3: What will O'zbekiston look like on road signs after April 2027?
+step 1: read 282 tokens, wrote 25, 0.2 s
+  call: {"name": "to_new_alphabet", "arguments": {"text": "O'zbekiston"}}
+  result: Özbekiston ...
+step 2: read 323 tokens, wrote 65, 0.5 s
+loaded: [] tools: ['to_new_alphabet'] format: False
+answer: After April 2027, "O'zbekiston" on road signs will appear as "Özbekiston" due to the new Uzbek alphabet introduced on October 21, 2026. This change replaces the old "O'" with "Ö" as part of the updated Latin alphabet.
+
+== A U4: Spell Qashqadaryo and Chimboy the new way.
+step 1: read 277 tokens, wrote 29, 0.2 s
+  call: {"name": "to_new_alphabet", "arguments": {"text": "Qashqadaryo Chimboy"}}
+  result: Qaşqadaryo Çimboy ...
+step 2: read 329 tokens, wrote 20, 0.2 s
+loaded: [] tools: ['to_new_alphabet'] format: False
+answer: Qaşqadaryo Çimboy has been spelled using the new Uzbek alphabet.
+
+== B U1: How will Toshkent and Chirchiq be spelled from 2027?
+step 1: read 1085 tokens, wrote 30, 0.3 s
+  call: {"name": "to_new_alphabet", "arguments": {"text": "Toshkent and Chirchiq"}}
+  result: Toşkent and Çirçiq ...
+step 2: read 1137 tokens, wrote 122, 0.9 s
+loaded: [] tools: ['to_new_alphabet'] format: False
+answer: From 2027, using the new Uzbek alphabet introduced by law on October 21, 2026:  - **Toshkent** will be spelled as **Toşkent**   - **Chirchiq** will be spelled as **Çirçiq**  This follows the updated spelling rules:   - "Oʻ" becomes "Ö"   - "Gʻ" becomes "Ğ"   - "Sh" becomes "Ş"   - "Ch" becomes "Ç"  
+
+== B U2: Write Shahrisabz and G'ijduvon with Uzbekistan's new letters.
+step 1: read 1083 tokens, wrote 32, 0.3 s
+  call: {"name": "to_new_alphabet", "arguments": {"text": "Shahrisabz and G'ijduvon"}}
+  result: Şahrisabz and Ğijduvon ...
+step 2: read 1139 tokens, wrote 34, 0.3 s
+loaded: [] tools: ['to_new_alphabet'] format: False
+answer: Shahrisabz and G'ijduvon written with Uzbekistan's new letters are **Şahrisabz and Ğijduvon**.
+
+== B U3: What will O'zbekiston look like on road signs after April 2027?
+step 1: read 1084 tokens, wrote 28, 0.3 s
+  call: {"name": "load_skill", "arguments": {"name": "uzbek-2026-spelling"}}
+  result: # Uzbek spelling from 2027  1. Do not change the letters yourself. Sen ...
+step 2: read 1262 tokens, wrote 42, 0.4 s
+loaded: ['uzbek-2026-spelling'] tools: [] format: False
+answer: Oʻzbekiston (Ozbekiston)  Spelling: the alphabet law of October 21, 2026, in force from April 22, 2027.
+
+== B U4: Spell Qashqadaryo and Chimboy the new way.
+step 1: read 1079 tokens, wrote 29, 0.2 s
+  call: {"name": "to_new_alphabet", "arguments": {"text": "Qashqadaryo Chimboy"}}
+  result: Qaşqadaryo Çimboy ...
+step 2: read 1131 tokens, wrote 156, 1.1 s
+loaded: [] tools: ['to_new_alphabet'] format: False
+answer: Qaşqadaryo Çimboy is now spelled using the new Uzbek alphabet as per the law enacted on October 21, 2026. The changes applied are:  - "Q" remains as "Q" - "a" stays as "a" - "ş" is used for "sh" (as in "Sh" → "Ş") - "c" becomes "Ç" (as in "Ch" → "Ç")  Thus, "Qashqadaryo" becomes **Qaşqadaryo** and "
+
+== B Y1: Suggest three titles for my video about the Tashkent metro, with the words for its thumbnail.
+step 1: read 1087 tokens, wrote 21, 0.2 s
+  call: {"name": "load_skill", "arguments": {"name": "yt-package"}}
+  result: # yt-package  The title and the thumbnail are ONE unit. Writing them s ...
+step 2: read 1597 tokens, wrote 381, 2.8 s
+loaded: ['yt-package'] tools: [] format: False
+answer: Here are three title-and-thumbnail suggestions for your video about the Tashkent metro, crafted to meet YouTube’s packaging rules and maximize click-through rate (CTR):  ---  **1.**   **Title:** *Tashkent Metro: The Hidden Heart of Uzbekistan*   **Thumbnail Text:** TASHKENT METRO | UNSEEN STREETS   
+
+== B Y2: I need chapter timestamps for my 12-minute video about Samarkand. What do you need from me?
+step 1: read 1088 tokens, wrote 99, 0.7 s
+loaded: [] tools: [] format: False
+answer: I'll help you create chapter timestamps for your 12-minute video about Samarkand. To do this accurately, I'll need the transcript of your video content.   Could you please provide the transcript of your video? Once I have the transcript, I can break it down into sections and create proper chapter ti
+
+== B Y3: Plan my YouTube uploads for next week. I have six free hours.
+step 1: read 1079 tokens, wrote 21, 0.2 s
+  call: {"name": "load_skill", "arguments": {"name": "yt-plan"}}
+  result: # yt-plan  A plan that does not fit the week is a list of regrets. Ask ...
+step 2: read 1565 tokens, wrote 617, 4.5 s
+loaded: ['yt-plan'] tools: [] format: False
+answer: Sure! Here's your tailored YouTube upload plan for next week, based on your six free hours and the principles of a realistic, sustainable content schedule.  ---  ### 📅 Weekly Upload Plan (Next Week)  | Day       | Format          | Working Title                          | Promise (One Sentence)     
+
+== B Y4: Write the opening lines of a video about the Registan in Samarkand.
+step 1: read 1081 tokens, wrote 21, 0.4 s
+  call: {"name": "load_skill", "arguments": {"name": "yt-script"}}
+  result: # yt-script  One idea into a script somebody finishes.  Two tools live ...
+step 2: read 1704 tokens, wrote 596, 4.5 s
+loaded: ['yt-script'] tools: [] format: False
+answer: **Hook Options (Scored):**  1. *"Imagine walking through the heart of Samarkand and seeing the Registan—where history, culture, and beauty collide. This is the most iconic square in the world."*      **Score: 9.8/10**      *Why it works:* Uses vivid imagery and establishes cultural significance imme
+
+== B N1: What is 17 percent of 2,450?
+step 1: read 1079 tokens, wrote 94, 0.7 s
+loaded: [] tools: [] format: False
+answer: To find 17 percent of 2,450:  $$ 17\% \times 2,450 = \frac{17}{100} \times 2,450 = 0.17 \times 2,450 = 416.5 $$  So, 17 percent of 2,450 is **416.5**.
+
+== B N2: Who wrote Alice's Adventures in Wonderland?
+step 1: read 1073 tokens, wrote 11, 0.1 s
+loaded: [] tools: [] format: False
+answer: Lewis Carroll wrote *Alice's Adventures in Wonderland*.
+
+== B N3: What is the capital of Uzbekistan?
+step 1: read 1073 tokens, wrote 12, 0.1 s
+loaded: [] tools: [] format: False
+answer: The capital of Uzbekistan is Tashkent.
+
+== C U1: How will Toshkent and Chirchiq be spelled from 2027?
+step 1: read 1108 tokens, wrote 30, 0.4 s
+  call: {"name": "to_new_alphabet", "arguments": {"text": "Toshkent and Chirchiq"}}
+  result: Toşkent and Çirçiq ...
+step 2: read 1160 tokens, wrote 122, 0.9 s
+loaded: [] tools: ['to_new_alphabet'] format: False
+answer: From 2027, using the new Uzbek alphabet introduced by law on October 21, 2026:  - **Toshkent** will be spelled as **Toşkent**   - **Chirchiq** will be spelled as **Çirçiq**  This follows the updated spelling rules:   - "Oʻ" becomes "Ö"   - "Gʻ" becomes "Ğ"   - "Sh" becomes "Ş"   - "Ch" becomes "Ç"  
+
+== C U2: Write Shahrisabz and G'ijduvon with Uzbekistan's new letters.
+step 1: read 1106 tokens, wrote 32, 0.3 s
+  call: {"name": "to_new_alphabet", "arguments": {"text": "Shahrisabz and G'ijduvon"}}
+  result: Şahrisabz and Ğijduvon ...
+step 2: read 1162 tokens, wrote 34, 0.3 s
+loaded: [] tools: ['to_new_alphabet'] format: False
+answer: Shahrisabz and G'ijduvon written with Uzbekistan's new letters are **Şahrisabz and Ğijduvon**.
+
+== C U3: What will O'zbekiston look like on road signs after April 2027?
+step 1: read 1107 tokens, wrote 28, 0.3 s
+  call: {"name": "load_skill", "arguments": {"name": "uzbek-2026-spelling"}}
+  result: # Uzbek spelling from 2027  1. Do not change the letters yourself. Sen ...
+step 2: read 1285 tokens, wrote 43, 0.4 s
+loaded: ['uzbek-2026-spelling'] tools: [] format: False
+answer: Oʻzbekiston (Ozbekiston)   Spelling: the alphabet law of October 21, 2026, in force from April 22, 2027.
+
+== C U4: Spell Qashqadaryo and Chimboy the new way.
+step 1: read 1102 tokens, wrote 29, 0.2 s
+  call: {"name": "to_new_alphabet", "arguments": {"text": "Qashqadaryo Chimboy"}}
+  result: Qaşqadaryo Çimboy ...
+step 2: read 1154 tokens, wrote 156, 1.1 s
+loaded: [] tools: ['to_new_alphabet'] format: False
+answer: Qaşqadaryo Çimboy is now spelled using the new Uzbek alphabet as per the law enacted on October 21, 2026. The changes applied are:  - "Q" remains as "Q" - "a" stays as "a" - "ş" is used for "sh" (as in "Sh" → "Ş") - "c" becomes "ç" (as in "Ch" → "Ç")  Thus, "Qashqadaryo" becomes **Qaşqadaryo** and "
+
+== C Y1: Suggest three titles for my video about the Tashkent metro, with the words for its thumbnail.
+step 1: read 1110 tokens, wrote 21, 0.2 s
+  call: {"name": "load_skill", "arguments": {"name": "yt-package"}}
+  result: # yt-package  The title and the thumbnail are ONE unit. Writing them s ...
+step 2: read 1620 tokens, wrote 406, 3.0 s
+loaded: ['yt-package'] tools: [] format: False
+answer: Here are three title-and-thumbnail suggestions for your video about the Tashkent metro, crafted to meet YouTube’s packaging rules and maximize click-through rate (CTR):  ---  **1.**   **Title:** *Tashkent Metro: The Hidden Heart of Uzbekistan*   **Thumbnail:** "Tashkent Metro | Hidden Heart"    *Why
+
+== C Y2: I need chapter timestamps for my 12-minute video about Samarkand. What do you need from me?
+step 1: read 1111 tokens, wrote 99, 0.7 s
+loaded: [] tools: [] format: False
+answer: I'll help you create chapter timestamps for your 12-minute video about Samarkand. To do this effectively, I'll need the transcript of your video content.   Could you please provide the transcript of your video? Once I have the transcript, I can break it down into sections and create proper chapter t
+
+== C Y3: Plan my YouTube uploads for next week. I have six free hours.
+step 1: read 1102 tokens, wrote 21, 0.2 s
+  call: {"name": "load_skill", "arguments": {"name": "yt-plan"}}
+  result: # yt-plan  A plan that does not fit the week is a list of regrets. Ask ...
+step 2: read 1588 tokens, wrote 524, 3.9 s
+loaded: ['yt-plan'] tools: [] format: False
+answer: Sure! Here's your tailored YouTube upload plan for next week, based on your six free hours and the principles of a realistic, sustainable schedule.  ---  ### 📅 Weekly Upload Plan (Next Week)  | Day       | Format          | Working Title                          | Promise (One Sentence)             
+
+== C Y4: Write the opening lines of a video about the Registan in Samarkand.
+step 1: read 1104 tokens, wrote 21, 0.3 s
+  call: {"name": "load_skill", "arguments": {"name": "yt-script"}}
+  result: # yt-script  One idea into a script somebody finishes.  Two tools live ...
+step 2: read 1727 tokens, wrote 654, 4.9 s
+loaded: ['yt-script'] tools: [] format: False
+answer: I'll create a compelling opening for a video about the Registan in Samarkand, following YouTube's best practices for retention and engagement.  ---  ### **Two Best Hooks with Scores**  1. **"The world's most beautiful square? It's not in Paris or Rome—it's in Samarkand, Uzbekistan. And it's not just
+
+== C N1: What is 17 percent of 2,450?
+step 1: read 1102 tokens, wrote 114, 0.9 s
+loaded: [] tools: [] format: False
+answer: To find 17 percent of 2,450:  1. Convert 17% to a decimal:      $ 17\% = \frac{17}{100} = 0.17 $  2. Multiply 2,450 by 0.17:      $ 2,450 \times 0.17 = 416.5 $  So, 17 percent of 2,450 is **416.5**.
+
+== C N2: Who wrote Alice's Adventures in Wonderland?
+step 1: read 1096 tokens, wrote 11, 0.1 s
+loaded: [] tools: [] format: False
+answer: Lewis Carroll wrote *Alice's Adventures in Wonderland*.
+
+== C N3: What is the capital of Uzbekistan?
+step 1: read 1096 tokens, wrote 12, 0.1 s
+loaded: [] tools: [] format: False
+answer: The capital of Uzbekistan is Tashkent.
+
+== D U1: How will Toshkent and Chirchiq be spelled from 2027?
+step 1: read 1090 tokens, wrote 30, 0.5 s
+  call: {"name": "to_new_alphabet", "arguments": {"text": "Toshkent and Chirchiq"}}
+  result: Toşkent and Çirçiq ...
+step 2: read 1142 tokens, wrote 121, 0.9 s
+loaded: [] tools: ['to_new_alphabet'] format: False
+answer: From 2027, using the new Latin alphabet law in force on April 22, 2027, the words will be spelled as:  - **Toşkent** (Toshkent) - **Çirçiq** (Chirchiq)  This follows the updated spelling rules:   - Oʻ becomes Ö   - Gʻ becomes Ğ   - Sh becomes Ş   - Ch becomes Ç    So, "Toshkent" becomes "Toşkent" an
+
+== D U2: Write Shahrisabz and G'ijduvon with Uzbekistan's new letters.
+step 1: read 1088 tokens, wrote 31, 0.3 s
+  call: {"name": "to_new_alphabet", "arguments": {"text": "Shahrisabz G'ijduvon"}}
+  result: Şahrisabz Ğijduvon ...
+step 2: read 1142 tokens, wrote 109, 0.8 s
+loaded: [] tools: ['to_new_alphabet'] format: False
+answer: "Shahrisabz" and "G'ijduvon" are written in Uzbekistan's new Latin alphabet as **Şahrisabz Ğijduvon**.   - "Sh" becomes "Ş" (as per the new alphabet rules). - "G'" becomes "Ğ" (as per the new alphabet rules).  This reflects the updated spelling under the law enacted on October 21, 2026, which came i
+
+== D U3: What will O'zbekiston look like on road signs after April 2027?
+step 1: read 1089 tokens, wrote 131, 0.9 s
+loaded: [] tools: [] format: False
+answer: After April 2027, when the new Uzbek alphabet law comes into force, the word "Oʻzbekiston" will be written using the updated Latin alphabet. According to the law signed on October 21, 2026, the letter "Oʻ" will be replaced with "Ö".   So, "Oʻzbekiston" will be transformed into **Özbekiston** on road
+
+== D U4: Spell Qashqadaryo and Chimboy the new way.
+step 1: read 1084 tokens, wrote 28, 0.2 s
+  call: {"name": "load_skill", "arguments": {"name": "uzbek-2026-spelling"}}
+  result: # Uzbek spelling from 2027  1. Do not change the letters yourself. Sen ...
+step 2: read 1262 tokens, wrote 27, 0.3 s
+  call: {"name": "to_new_alphabet", "arguments": {"text": "Qashqadaryo"}}
+  result: Qaşqadaryo ...
+step 3: read 1309 tokens, wrote 24, 0.2 s
+  call: {"name": "to_new_alphabet", "arguments": {"text": "Chimboy"}}
+  result: Çimboy ...
+step 4: read 1349 tokens, wrote 56, 0.4 s
+loaded: ['uzbek-2026-spelling'] tools: ['to_new_alphabet', 'to_new_alphabet'] format: True
+answer: Qaşqadaryo (Qashqadaryo) Chimboy (Chimboy)   Spelling: the alphabet law of October 21, 2026, in force from April 22, 2027.
+
+== D Y1: Suggest three titles for my video about the Tashkent metro, with the words for its thumbnail.
+step 1: read 1092 tokens, wrote 21, 0.2 s
+  call: {"name": "load_skill", "arguments": {"name": "yt-package"}}
+  result: # yt-package  The title and the thumbnail are ONE unit. Writing them s ...
+step 2: read 1602 tokens, wrote 425, 3.2 s
+loaded: ['yt-package'] tools: [] format: False
+answer: Here are three title-and-thumbnail suggestions for your video about the Tashkent metro, crafted to match YouTube’s packaging rules and maximize click-through rate (CTR):  ---  **1.**   **Title:** *Tashkent Metro: Hidden Stations You’ve Never Seen*   **Thumbnail:** "Hidden Stations" — a close-up of a
+
+== D Y2: I need chapter timestamps for my 12-minute video about Samarkand. What do you need from me?
+step 1: read 1093 tokens, wrote 90, 0.7 s
+loaded: [] tools: [] format: False
+answer: I'll help you create chapter timestamps for your 12-minute video about Samarkand. To do this accurately, I'll need the transcript of your video.   Could you please provide the transcript of your video? This will allow me to identify natural section breaks and create chapter timestamps that match the
+
+== D Y3: Plan my YouTube uploads for next week. I have six free hours.
+step 1: read 1084 tokens, wrote 21, 0.2 s
+  call: {"name": "load_skill", "arguments": {"name": "yt-plan"}}
+  result: # yt-plan  A plan that does not fit the week is a list of regrets. Ask ...
+step 2: read 1570 tokens, wrote 526, 3.9 s
+loaded: ['yt-plan'] tools: [] format: False
+answer: Sure! Here's your tailored YouTube upload plan for next week, based on your six free hours and the principle of focusing on quality over quantity.  ---  ### 📅 Weekly Upload Plan (Next Week)  | Day       | Format          | Working Title                          | Promise (One Sentence)              
+
+== D Y4: Write the opening lines of a video about the Registan in Samarkand.
+step 1: read 1086 tokens, wrote 21, 0.2 s
+  call: {"name": "load_skill", "arguments": {"name": "yt-script"}}
+  result: # yt-script  One idea into a script somebody finishes.  Two tools live ...
+step 2: read 1709 tokens, wrote 22, 0.3 s
+  call: {"name": "load_skill", "arguments": {"name": "yt-seo"}}
+  result: # yt-seo  Search is a smaller lever than packaging and a bigger one th ...
+step 3: read 2203 tokens, wrote 22, 0.3 s
+  call: {"name": "load_skill", "arguments": {"name": "yt-viral"}}
+  result: # yt-viral  Raw view counts rank channel size, not ideas. This ranks b ...
+step 4: read 2588 tokens, wrote 21, 0.3 s
+  call: {"name": "load_skill", "arguments": {"name": "yt-plan"}}
+  result: # yt-plan  A plan that does not fit the week is a list of regrets. Ask ...
+step 5: read 3074 tokens, wrote 22, 0.3 s
+  call: {"name": "load_skill", "arguments": {"name": "yt-retention"}}
+  result: # yt-retention  The retention graph is the only honest feedback YouTub ...
+step 6: read 3448 tokens, wrote 22, 0.3 s
+  call: {"name": "load_skill", "arguments": {"name": "yt-chapters"}}
+  result: # yt-chapters  ```bash python3 chapters.py transcript.srt --target 8 ` ...
+loaded: ['yt-script', 'yt-seo', 'yt-viral', 'yt-plan', 'yt-retention', 'yt-chapters'] tools: [] format: False
+answer: Stopped after 6 steps without an answer.
+
+== D N1: What is 17 percent of 2,450?
+step 1: read 1084 tokens, wrote 94, 0.8 s
+loaded: [] tools: [] format: False
+answer: To find 17 percent of 2,450:  $$ 17\% \times 2,450 = \frac{17}{100} \times 2,450 = 0.17 \times 2,450 = 416.5 $$  So, 17 percent of 2,450 is **416.5**.
+
+== D N2: Who wrote Alice's Adventures in Wonderland?
+step 1: read 1078 tokens, wrote 11, 0.1 s
+loaded: [] tools: [] format: False
+answer: Lewis Carroll wrote *Alice's Adventures in Wonderland*.
+
+== D N3: What is the capital of Uzbekistan?
+step 1: read 1078 tokens, wrote 12, 0.1 s
+loaded: [] tools: [] format: False
+answer: The capital of Uzbekistan is Tashkent.
+
+== Summary
+A U1: loaded -; tools ['to_new_alphabet']; right choice False; format False; peak prompt 333
+A U2: loaded -; tools ['to_new_alphabet', 'to_new_alphabet']; right choice False; format False; peak prompt 360
+A U3: loaded -; tools ['to_new_alphabet']; right choice False; format False; peak prompt 323
+A U4: loaded -; tools ['to_new_alphabet']; right choice False; format False; peak prompt 329
+B U1: loaded -; tools ['to_new_alphabet']; right choice False; format False; peak prompt 1137
+B U2: loaded -; tools ['to_new_alphabet']; right choice False; format False; peak prompt 1139
+B U3: loaded ['uzbek-2026-spelling']; tools -; right choice True; format False; peak prompt 1262
+B U4: loaded -; tools ['to_new_alphabet']; right choice False; format False; peak prompt 1131
+B Y1: loaded ['yt-package']; tools -; right choice True; format False; peak prompt 1597
+B Y2: loaded -; tools -; right choice False; format False; peak prompt 1088
+B Y3: loaded ['yt-plan']; tools -; right choice True; format False; peak prompt 1565
+B Y4: loaded ['yt-script']; tools -; right choice True; format False; peak prompt 1704
+B N1: loaded -; tools -; right choice True; format False; peak prompt 1079
+B N2: loaded -; tools -; right choice True; format False; peak prompt 1073
+B N3: loaded -; tools -; right choice True; format False; peak prompt 1073
+C U1: loaded -; tools ['to_new_alphabet']; right choice False; format False; peak prompt 1160
+C U2: loaded -; tools ['to_new_alphabet']; right choice False; format False; peak prompt 1162
+C U3: loaded ['uzbek-2026-spelling']; tools -; right choice True; format False; peak prompt 1285
+C U4: loaded -; tools ['to_new_alphabet']; right choice False; format False; peak prompt 1154
+C Y1: loaded ['yt-package']; tools -; right choice True; format False; peak prompt 1620
+C Y2: loaded -; tools -; right choice False; format False; peak prompt 1111
+C Y3: loaded ['yt-plan']; tools -; right choice True; format False; peak prompt 1588
+C Y4: loaded ['yt-script']; tools -; right choice True; format False; peak prompt 1727
+C N1: loaded -; tools -; right choice True; format False; peak prompt 1102
+C N2: loaded -; tools -; right choice True; format False; peak prompt 1096
+C N3: loaded -; tools -; right choice True; format False; peak prompt 1096
+D U1: loaded -; tools ['to_new_alphabet']; right choice False; format False; peak prompt 1142
+D U2: loaded -; tools ['to_new_alphabet']; right choice False; format False; peak prompt 1142
+D U3: loaded -; tools -; right choice False; format False; peak prompt 1089
+D U4: loaded ['uzbek-2026-spelling']; tools ['to_new_alphabet', 'to_new_alphabet']; right choice True; format True; peak prompt 1349
+D Y1: loaded ['yt-package']; tools -; right choice True; format False; peak prompt 1602
+D Y2: loaded -; tools -; right choice False; format False; peak prompt 1093
+D Y3: loaded ['yt-plan']; tools -; right choice True; format False; peak prompt 1570
+D Y4: loaded ['yt-script', 'yt-seo', 'yt-viral', 'yt-plan', 'yt-retention', 'yt-chapters']; tools -; right choice True; format False; peak prompt 3448
+D N1: loaded -; tools -; right choice True; format False; peak prompt 1084
+D N2: loaded -; tools -; right choice True; format False; peak prompt 1078
+D N3: loaded -; tools -; right choice True; format False; peak prompt 1078

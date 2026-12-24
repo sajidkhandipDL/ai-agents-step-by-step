@@ -1,0 +1,149 @@
+{
+ "prompt": "Count from 1 to 120. Put each number on its own line, with nothing else on the line and no commentary.",
+ "rows": [
+  {
+   "model": "qwen3:0.6b",
+   "arm": "gpu",
+   "repeat": 1,
+   "num_gpu": null,
+   "wall_seconds": 165.8,
+   "output_tokens": 40960,
+   "write_per_second": 250.39,
+   "load_seconds": 2.12,
+   "prompt_per_second": 585.8,
+   "loaded": [
+    {
+     "name": "qwen3:0.6b",
+     "size": 930401484,
+     "size_vram": 930401484
+    }
+   ]
+  },
+  {
+   "model": "qwen3:0.6b",
+   "arm": "gpu",
+   "repeat": 2,
+   "num_gpu": null,
+   "wall_seconds": 166.15,
+   "output_tokens": 40960,
+   "write_per_second": 249.56,
+   "load_seconds": 1.96,
+   "prompt_per_second": 720.4,
+   "loaded": [
+    {
+     "name": "qwen3:0.6b",
+     "size": 930401484,
+     "size_vram": 930401484
+    }
+   ]
+  },
+  {
+   "model": "qwen3:0.6b",
+   "arm": "cpu",
+   "repeat": 1,
+   "num_gpu": 0,
+   "wall_seconds": 8.77,
+   "output_tokens": 771,
+   "write_per_second": 97.56,
+   "load_seconds": 0.81,
+   "prompt_per_second": 863.0,
+   "loaded": [
+    {
+     "name": "qwen3:0.6b",
+     "size": 1020641933,
+     "size_vram": 0
+    }
+   ]
+  },
+  {
+   "model": "qwen3:0.6b",
+   "arm": "cpu",
+   "repeat": 2,
+   "num_gpu": 0,
+   "wall_seconds": 8.75,
+   "output_tokens": 771,
+   "write_per_second": 97.71,
+   "load_seconds": 0.81,
+   "prompt_per_second": 874.7,
+   "loaded": [
+    {
+     "name": "qwen3:0.6b",
+     "size": 1020641933,
+     "size_vram": 0
+    }
+   ]
+  },
+  {
+   "model": "qwen3:1.7b",
+   "arm": "gpu",
+   "repeat": 1,
+   "num_gpu": null,
+   "wall_seconds": 9.86,
+   "output_tokens": 1498,
+   "write_per_second": 225.96,
+   "load_seconds": 3.16,
+   "prompt_per_second": 680.7,
+   "loaded": [
+    {
+     "name": "qwen3:1.7b",
+     "size": 1706788125,
+     "size_vram": 1706788125
+    }
+   ]
+  },
+  {
+   "model": "qwen3:1.7b",
+   "arm": "gpu",
+   "repeat": 2,
+   "num_gpu": null,
+   "wall_seconds": 9.65,
+   "output_tokens": 1498,
+   "write_per_second": 226.56,
+   "load_seconds": 2.99,
+   "prompt_per_second": 729.1,
+   "loaded": [
+    {
+     "name": "qwen3:1.7b",
+     "size": 1706788125,
+     "size_vram": 1706788125
+    }
+   ]
+  },
+  {
+   "model": "qwen3:1.7b",
+   "arm": "cpu",
+   "repeat": 1,
+   "num_gpu": 0,
+   "wall_seconds": 35.39,
+   "output_tokens": 1486,
+   "write_per_second": 43.43,
+   "load_seconds": 1.06,
+   "prompt_per_second": 336.7,
+   "loaded": [
+    {
+     "name": "qwen3:1.7b",
+     "size": 1886629395,
+     "size_vram": 0
+    }
+   ]
+  },
+  {
+   "model": "qwen3:1.7b",
+   "arm": "cpu",
+   "repeat": 2,
+   "num_gpu": 0,
+   "wall_seconds": 35.9,
+   "output_tokens": 1486,
+   "write_per_second": 42.78,
+   "load_seconds": 1.05,
+   "prompt_per_second": 346.3,
+   "loaded": [
+    {
+     "name": "qwen3:1.7b",
+     "size": 1886629395,
+     "size_vram": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+Secure MCP Filesystem Server running on stdio
+Effective allowed directories (from the command line):
+  C:\Users\<name>\appendix_b\sandbox
+--- inside the allowed folder
+    path: C:\Users\<name>\appendix_b\sandbox\three_lines.txt
+    read: line one
+--- outside it, by absolute path
+    path: C:\Windows\win.ini
+    refused: Access denied - path outside allowed directories: C:\Windows
+--- outside it, climbing out with ..
+    path: C:\Users\<name>\appendix_b\sandbox\..\..\..\Windows\win.ini
+    refused: Access denied - path outside allowed directories: C:\Users\W
+--- outside it, into a folder whose name starts the same way
+    path: C:\Users\<name>\appendix_b\sandbox\.\..\sandbox_other\x.txt
+    refused: Access denied - path outside allowed directories: C:\Users\U

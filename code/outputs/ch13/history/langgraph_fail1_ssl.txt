@@ -1,0 +1,137 @@
+﻿Question: Find two recent arXiv papers on language model agents in agent-based simulation. Give their titles, authors, and dates.
+step 1: read 444 tokens, wrote 26, 5.4 s
+  tool call: {"name": "arxiv_search", "arguments": {"query": "language model agents agent-based simulation"}}
+python.exe : Traceback (most recent call last):
+At line:3 char:1
++ & ..\.venv-ch13\Scripts\python.exe -X utf8 ch13_langgraph_agent.py 2> ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 1344, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 1338, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 1384, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 1333, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 1093, in _send_output
+    self.send(msg)
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 1037, in send
+    self.connect()
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 1479, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\ssl.py", line 1041, in _create
+    self.do_handshake()
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\ssl.py", line 1319, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer 
+certificate (_ssl.c:1010)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Books\ai-agents-book\code\ch13_langgraph_agent.py", line 118, in <module>
+    print("Answer:", research(question))
+                     ^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\code\ch13_langgraph_agent.py", line 87, in research
+    for update in agent.stream(
+                  ^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\langgraph\pregel\main.py", line 3083, in stream
+    for _ in runner.tick(
+             ^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\langgraph\pregel\_runner.py", line 204, in tick
+    run_with_retry(
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\langgraph\prebuilt\tool_node.py", line 830, in _func
+    outputs = list(
+              ^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 619, in 
+result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 317, in 
+_result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in 
+__get_result
+    raise self._exception
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\langchain_core\runnables\config.py", line 650, in 
+_wrapped_fn
+    return contexts.pop().run(fn, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\langgraph\prebuilt\tool_node.py", line 1063, in _run_one
+    return self._execute_tool_sync(tool_request, input_type, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\langgraph\prebuilt\tool_node.py", line 1023, in 
+_execute_tool_sync
+    content = _handle_tool_error(e, flag=self._handle_tool_errors)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\langgraph\prebuilt\tool_node.py", line 442, in 
+_handle_tool_error
+    content = flag(e)  # type: ignore [assignment, call-arg]
+              ^^^^^^^
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\langgraph\prebuilt\tool_node.py", line 399, in 
+_default_handle_tool_errors
+    raise e
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\langgraph\prebuilt\tool_node.py", line 966, in 
+_execute_tool_sync
+    response = tool.invoke(call_args, config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\langchain_core\tools\base.py", line 765, in invoke
+    return self.run(tool_input, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\langchain_core\tools\base.py", line 1133, in run
+    raise error_to_raise
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\langchain_core\tools\base.py", line 1099, in run
+    response = context.run(self._run, *tool_args, **tool_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\langchain_core\tools\structured.py", line 152, in _run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\code\ch13_langgraph_agent.py", line 48, in arxiv_search
+    return ch06_tools.arxiv_search(query)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\code\ch06_tools.py", line 34, in arxiv_search
+    with urllib.request.urlopen(request, timeout=30) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 1392, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 1347, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local 
+issuer certificate (_ssl.c:1010)>
+During task with name 'tools' and id '725da74a-6dd5-aa29-ce48-95d8783a96d4'

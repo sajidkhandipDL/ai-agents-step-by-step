@@ -1,0 +1,9 @@
+Question: Who scored Uzbekistan's first goal at a FIFA World Cup?
+Plan:
+  - When did Uzbekistan first participate in a FIFA World Cup?
+  referee: STOP. The plan asks for a different kind of answer.
+    question word dropped: who
+    subject matter dropped with it: goal, scored
+    kept 5 of 7 content words
+
+Stopped before any researcher started.

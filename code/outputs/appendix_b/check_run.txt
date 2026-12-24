@@ -1,0 +1,20 @@
+chapters\appendix_b.md
+  ok   compiles           appendix_b_annotations.py
+  ok   compiles           appendix_b_build.py
+  ok   compiles           appendix_b_guard.py
+  ok   compiles           appendix_b_probe.py
+  ok   compiles           appendix_b_registry.py
+  ok   printable ASCII    appendix_b_annotations.py
+  ok   printable ASCII    appendix_b_build.py
+  ok   printable ASCII    appendix_b_guard.py
+  ok   printable ASCII    appendix_b_probe.py
+  ok   printable ASCII    appendix_b_registry.py
+  ok   printable ASCII    appendix_b.md
+  ok   every figure caption is one line
+  ok   19 logged corrections checked, 19 of them really applied
+  note 3 short quotations are still in the chapter and are too short to judge here; read them:
+       'four'
+       'first two lines'
+       'import regex'
+
+Every check passes.

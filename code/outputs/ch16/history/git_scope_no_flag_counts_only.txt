@@ -1,0 +1,14 @@
+server: mcp-git 2026.11.11
+tools: 14
+read_only_hint true (8): git_status, git_diff_unstaged, git_diff_staged, git_diff, git_log, git_show, git_branch, git_remote
+destructive_hint true (1): git_reset
+write, no destructive_hint (5): git_add, git_commit, git_checkout, git_create_branch, git_merge
+
+asked git_log for: C:/Users/<name>/ch16b/demo-repo
+  ok: Commit history: Commit: 6d76117d1af7038125214982265c1d92d0d14a6e Author: Book Demo Date: 2026-11-20 09:27:58+05:00 Message: Fix the wording in README.
+
+asked git_log for: C:/Users/<name>/ch16b/other-repo
+  ok: Commit history: Commit: e982672135fe00725668fa00dcfca59679dd361b Author: Book Demo Date: 2026-11-20 09:30:57+05:00 Message: A commit in a repository t
+
+asked git_log for: C:/Books/ai-agents-book
+  is_error: Error executing tool git_log: C:\Books\ai-agents-book

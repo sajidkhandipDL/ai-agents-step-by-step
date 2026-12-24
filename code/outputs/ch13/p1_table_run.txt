@@ -1,0 +1,12 @@
+From compare_run.txt: 18 rows
+
+question     agent        prompt  run 1 s  run 3 s  cold start
+arXiv        hand loop     1,305      6.2      1.6         4.6
+arXiv        LangGraph     1,323      6.1      1.6         4.5
+arXiv        Agno          1,341      8.6      4.1         4.5
+Arithmetic   hand loop     1,002      5.1      0.7         4.4
+Arithmetic   LangGraph     1,020      5.4      0.7         4.7
+Arithmetic   Agno          1,020      7.3      2.9         4.4
+
+Every agent's prompt is the same in all three of its runs, so one column covers it.
+The cold start is the last column: run 1's model seconds minus run 3's.

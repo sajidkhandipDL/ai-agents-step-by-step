@@ -1,0 +1,13 @@
+  #       at  dir what                           id   bytes
+  1    0.014  --- {'server_command': ['npx.cmd', '-y', '@modelcontextprotocol/server-filesystem@2.3.0', 'C:\\Users\\<name>\\ch16\\sandbox']}
+  2    0.014  --> server/discover                 0     296
+  3    1.379  <-- result                          0     308
+  4    1.492  --> tools/list                      1     341
+  5    1.497  <-- result                          1   19572
+  6    8.447  --> tools/call                      2     547
+  7    8.451  <-- result                          2     474
+  8    9.138  --- {'server_exit': 0}
+
+lines: 6   host to server: 1184 bytes   server to host: 20354 bytes
+tools/list reply: 19572 bytes, 16 tools, 5505 characters of description
+first tools/call at 8.447 s, after 4 earlier lines

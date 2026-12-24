@@ -1,0 +1,4 @@
+0.795  trip.txt: Rooms are shared by two people. Tell Malika before Wednesday if you wa
+0.443  football_club.txt: If it rains hard, practice moves to the sports hall. The coach posts t
+0.441  library.txt: Notebook computers can be borrowed at the front desk for up to four ho
+Answer: The notes don't say.

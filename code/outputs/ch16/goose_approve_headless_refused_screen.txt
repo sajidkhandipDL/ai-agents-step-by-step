@@ -1,0 +1,10 @@
+
+    __( O)>  ● new session · ollama qwen3:4b-instruct
+   \____)    20261119_3 · C:\Users\<name>\ch16
+     L L     goose is ready
+
+  ────────────────────────────────────────
+  ▸ list_allowed_directories files
+
+Error: Tool approval required in non-interactive mode with GooseMode::approve. This is an invalid configuration — Approve/SmartApprove modes require an interact
+ive terminal. Use GooseMode::Auto for headless sessions.

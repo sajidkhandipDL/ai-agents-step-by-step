@@ -1,0 +1,11 @@
+﻿Removing LM Studio 0.4.28+2 from this PC, 2026-11-17. Commands and results, nothing edited.
+
+Before:
+  %USERPROFILE%\AppData\Local\Programs\LM Studio    474 files     770.1 MiB
+  %USERPROFILE%\AppData\Local\lm-studio-updater      1 files     596.7 MiB
+  %USERPROFILE%\.lmstudio                         5256 files    7281.9 MiB
+  free on C: 693,940,101,120 bytes
+
+Stopping the app and the server first:
+  lms unload --all  -> lms.exe : No models to unload. At line:15 char:41 + ... nes += "  lms unload --all  -> " + ((& $lms unload --all 2>&1 | Out-S ... +                                          ~~~~~~~~~~~~~~~~~~~~~~~~     + CategoryInfo          : NotSpecified: (No models to unload.:String) [], RemoteException     + FullyQualifiedErrorId : NativeCommandError
+  lms server stop   -> lms.exe : Stopped the server on port 1234. At line:16 char:41 + ... ines += "  lms server stop   -> " + ((& $lms server stop 2>&1 | Out-S ... +                                           ~~~~~~~~~~~~~~~~~~~~~~~     + CategoryInfo          : NotSpecified: (Stopped the server on port 1234.:String) [], RemoteException     + FullyQualifiedErrorId : NativeCommandError

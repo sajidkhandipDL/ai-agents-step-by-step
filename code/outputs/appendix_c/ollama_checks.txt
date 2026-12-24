@@ -1,0 +1,6 @@
+﻿> ollama --version
+ollama version is 0.40.12
+> ollama list
+NAME                    ID              SIZE      MODIFIED   
+qwen3-embedding:0.6b    ac6da0dfba84    639 MB    4 days ago    
+qwen3:4b-instruct       0edcdef34593    2.5 GB    4 days ago    

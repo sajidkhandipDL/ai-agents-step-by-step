@@ -1,0 +1,67 @@
+[
+ {
+  "asked": 500,
+  "first": true,
+  "last": true,
+  "content": "ZURBAGAN TASHKENT",
+  "prompt_tokens": 500,
+  "output_tokens": 10,
+  "seconds": 1.1387296000029892,
+  "truncated_flag": "stop"
+ },
+ {
+  "asked": 1500,
+  "first": true,
+  "last": true,
+  "content": "ZURBAGAN TASHKENT",
+  "prompt_tokens": 1371,
+  "output_tokens": 10,
+  "seconds": 0.24364679999416694,
+  "truncated_flag": "stop"
+ },
+ {
+  "asked": 3000,
+  "first": true,
+  "last": true,
+  "content": "ZURBAGAN TASHKENT",
+  "prompt_tokens": 2671,
+  "output_tokens": 10,
+  "seconds": 0.35335119999945164,
+  "truncated_flag": "stop"
+ },
+ {
+  "asked": 3900,
+  "first": true,
+  "last": true,
+  "content": "ZURBAGAN TASHKENT",
+  "prompt_tokens": 3451,
+  "output_tokens": 10,
+  "seconds": 0.2752025999943726,
+  "truncated_flag": "stop"
+ },
+ {
+  "asked": 4200,
+  "first": true,
+  "last": true,
+  "content": "ZURBAGAN TASHKENT",
+  "prompt_tokens": 3711,
+  "output_tokens": 10,
+  "seconds": 0.20109129999764264,
+  "truncated_flag": "stop"
+ },
+ {
+  "asked": 5000,
+  "error": "HTTP 400: {\"error\":\"request (4400 tokens) exceeds the available context size (4096 tokens), try increasing it\"}",
+  "seconds": 0.08324169999104924
+ },
+ {
+  "asked": 8000,
+  "error": "HTTP 400: {\"error\":\"request (7000 tokens) exceeds the available context size (4096 tokens), try increasing it\"}",
+  "seconds": 0.03235959997982718
+ },
+ {
+  "asked": 16000,
+  "error": "HTTP 400: {\"error\":\"request (13929 tokens) exceeds the available context size (4096 tokens), try increasing it\"}",
+  "seconds": 0.052551900007529184
+ }
+]

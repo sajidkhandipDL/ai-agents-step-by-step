@@ -1,0 +1,44 @@
+PS> python -m skills_ref.cli validate C:\Users\<name>\.claude\skills\yt-audit
+Valid skill: C:\Users\<name>\.claude\skills\yt-audit
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\.claude\skills\yt-chapters
+Valid skill: C:\Users\<name>\.claude\skills\yt-chapters
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\.claude\skills\yt-comment
+Valid skill: C:\Users\<name>\.claude\skills\yt-comment
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\.claude\skills\yt-edit
+Valid skill: C:\Users\<name>\.claude\skills\yt-edit
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\.claude\skills\yt-package
+Valid skill: C:\Users\<name>\.claude\skills\yt-package
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\.claude\skills\yt-plan
+Valid skill: C:\Users\<name>\.claude\skills\yt-plan
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\.claude\skills\yt-retention
+Valid skill: C:\Users\<name>\.claude\skills\yt-retention
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\.claude\skills\yt-script
+Valid skill: C:\Users\<name>\.claude\skills\yt-script
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\.claude\skills\yt-seo
+Valid skill: C:\Users\<name>\.claude\skills\yt-seo
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\.claude\skills\yt-shorts
+Valid skill: C:\Users\<name>\.claude\skills\yt-shorts
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\.claude\skills\yt-viral
+Valid skill: C:\Users\<name>\.claude\skills\yt-viral
+(exit 0)
+

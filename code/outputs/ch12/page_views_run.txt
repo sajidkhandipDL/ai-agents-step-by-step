@@ -1,0 +1,5 @@
+https://en.wikipedia.org/wiki/Tashkent
+html      1,024,429 characters   361,500 tokens
+text         64,398 characters    20,621 tokens
+snapshot    211,753 characters    64,104 tokens
+screenshot   329,919 bytes, 1280 x 800 pixels

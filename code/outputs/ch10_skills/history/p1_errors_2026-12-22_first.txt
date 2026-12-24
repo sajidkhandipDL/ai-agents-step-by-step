@@ -1,0 +1,12 @@
+SKILL.md saved with a byte-order mark:
+  ValueError: <temp>\demo\SKILL.md: no frontmatter on line 1
+SKILL.md a colon and a space in the description:
+  ScannerError: mapping values are not allowed here
+The checker, SKILL.md with no space after the colons:
+  AttributeError: 'str' object has no attribute 'get'
+The checker, SKILL.md with no closing ---:
+  '---' is not in list
+python ch10_skills_p1_check.py ch10_skills_p1/skills/glossary-entry
+  ch10_skills_p1/skills/glossary-entry: no <name>/SKILL.md inside it (exit 1)
+read_skill_file with 'letters.md' instead of 'references/letters.md':
+  Error: the uzbek-alphabet-2026 skill has no file letters.md.

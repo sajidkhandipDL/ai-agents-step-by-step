@@ -1,0 +1,65 @@
+{
+ "resolve": {
+  "seconds": 0.0055,
+  "addresses": [
+   [
+    "AF_INET6",
+    "::1"
+   ],
+   [
+    "AF_INET",
+    "127.0.0.1"
+   ]
+  ]
+ },
+ "connects": [
+  {
+   "address": "::1",
+   "seconds": 2.035,
+   "result": "[WinError 10061] No connection could be made because the target machine actively refused it"
+  },
+  {
+   "address": "127.0.0.1",
+   "seconds": 0.0156,
+   "result": "connected"
+  }
+ ],
+ "calls": {
+  "http://localhost:11434/api/chat": {
+   "wall_seconds": [
+    2.1247,
+    2.1015,
+    2.0942,
+    2.0677,
+    2.1101
+   ],
+   "server_seconds": [
+    0.0646,
+    0.0367,
+    0.0404,
+    0.0336,
+    0.037
+   ],
+   "wall_mean": 2.0996,
+   "server_mean": 0.0425
+  },
+  "http://127.0.0.1:11434/api/chat": {
+   "wall_seconds": [
+    0.0239,
+    0.0236,
+    0.0239,
+    0.0391,
+    0.0239
+   ],
+   "server_seconds": [
+    0.0231,
+    0.0225,
+    0.0234,
+    0.0231,
+    0.0247
+   ],
+   "wall_mean": 0.0269,
+   "server_mean": 0.0234
+  }
+ }
+}

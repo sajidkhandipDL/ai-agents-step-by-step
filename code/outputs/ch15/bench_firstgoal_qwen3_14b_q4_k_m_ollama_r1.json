@@ -1,0 +1,83 @@
+{
+ "model": "qwen3:14b-q4_K_M",
+ "wire": "ollama",
+ "port": 11434,
+ "think": "false",
+ "tools": "easy",
+ "question_key": "firstgoal",
+ "question": "Who scored Uzbekistan's first goal at a FIFA World Cup?",
+ "cold": true,
+ "tag": "r1",
+ "answer": "The information provided does not mention who scored Uzbekistan's first goal at a FIFA World Cup.",
+ "wall_seconds": 15.864590300014243,
+ "steps": [
+  {
+   "step": 1,
+   "usage": {
+    "prompt_tokens": 401,
+    "output_tokens": 33,
+    "seconds": 13.8690055,
+    "load_seconds": 13.0156199,
+    "prompt_seconds": 0.274434,
+    "write_seconds": 0.574577,
+    "prompt_per_second": 1461.189211249335,
+    "write_per_second": 57.4335554677615
+   },
+   "content": "",
+   "calls": [
+    {
+     "name": "wikipedia_search",
+     "known_tool": true,
+     "arguments_is_object": true,
+     "required_arguments": [
+      "query"
+     ],
+     "missing": [],
+     "wrong_type": [],
+     "arguments": {
+      "query": "Who scored Uzbekistan's first goal at a FIFA World Cup?"
+     },
+     "usable": true,
+     "id": "call_is886qmj"
+    }
+   ],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false,
+   "loaded": [
+    {
+     "name": "qwen3:14b-q4_K_M",
+     "size": 9656839699,
+     "size_vram": 9656839699,
+     "context": 4096
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "usage": {
+    "prompt_tokens": 946,
+    "output_tokens": 20,
+    "seconds": 0.6846349,
+    "load_seconds": 0.0044585,
+    "prompt_seconds": 0.328376,
+    "write_seconds": 0.345898,
+    "prompt_per_second": 2880.8439106390238,
+    "write_per_second": 57.820513561801455
+   },
+   "content": "The information provided does not mention who scored Uzbekistan's first goal at a FIFA World Cup.",
+   "calls": [],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  }
+ ],
+ "tool_calls_attempted": 1,
+ "tool_calls_usable": 1,
+ "after": [
+  {
+   "name": "qwen3:14b-q4_K_M",
+   "size": 9656839699,
+   "size_vram": 9656839699,
+   "context": 4096
+  }
+ ]
+}

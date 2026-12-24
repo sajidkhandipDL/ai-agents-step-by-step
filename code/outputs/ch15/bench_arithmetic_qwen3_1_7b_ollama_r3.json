@@ -1,0 +1,82 @@
+{
+ "model": "qwen3:1.7b",
+ "wire": "ollama",
+ "port": 11434,
+ "think": "false",
+ "tools": "easy",
+ "question_key": "arithmetic",
+ "question": "What is 30000 * 0.0002057 * 11838.92?",
+ "cold": true,
+ "tag": "r3",
+ "answer": "The result of the calculation is approximately 73,057.98. This was obtained by multiplying 30,000 by 0.0002057 and then by 11,838.92. \n\nThis information is based on the calculation function used to perform the arithmetic operation.",
+ "wall_seconds": 3.614700299978722,
+ "steps": [
+  {
+   "step": 1,
+   "usage": {
+    "prompt_tokens": 418,
+    "output_tokens": 44,
+    "seconds": 3.2376095,
+    "load_seconds": 2.9523301,
+    "prompt_seconds": 0.081796,
+    "write_seconds": 0.195687,
+    "prompt_per_second": 5110.274341043572,
+    "write_per_second": 224.84886579077812
+   },
+   "content": "",
+   "calls": [
+    {
+     "name": "calculate",
+     "known_tool": true,
+     "arguments_is_object": true,
+     "required_arguments": [
+      "expression"
+     ],
+     "missing": [],
+     "wrong_type": [],
+     "arguments": {
+      "expression": "30000 * 0.0002057 * 11838.92"
+     },
+     "usable": true
+    }
+   ],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false,
+   "loaded": [
+    {
+     "name": "qwen3:1.7b",
+     "size": 1706788125,
+     "size_vram": 1706788125,
+     "context": 4096
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "usage": {
+    "prompt_tokens": 485,
+    "output_tokens": 72,
+    "seconds": 0.349822,
+    "load_seconds": 0.0039704,
+    "prompt_seconds": 0.016579999,
+    "write_seconds": 0.32519,
+    "prompt_per_second": 29252.11274138195,
+    "write_per_second": 221.40902241766352
+   },
+   "content": "The result of the calculation is approximately 73,057.98. This was obtained by multiplying 30,000 by 0.0002057 and then by 11,838.92. \n\nThis information is based on the calculation function used to perform the arithmetic operation.",
+   "calls": [],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  }
+ ],
+ "tool_calls_attempted": 1,
+ "tool_calls_usable": 1,
+ "after": [
+  {
+   "name": "qwen3:1.7b",
+   "size": 1706788125,
+   "size_vram": 1706788125,
+   "context": 4096
+  }
+ ]
+}

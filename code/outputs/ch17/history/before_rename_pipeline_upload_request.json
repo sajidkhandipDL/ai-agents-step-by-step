@@ -1,0 +1,14 @@
+{
+ "method": "POST",
+ "url": "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+ "headers": {
+  "Authorization": "Bearer <A TOKEN FOR https://www.googleapis.com/auth/youtube.upload GOES HERE>",
+  "Content-Type": "application/json; charset=UTF-8",
+  "Content-Length": "325",
+  "X-Upload-Content-Length": "59827",
+  "X-Upload-Content-Type": "video/mp4"
+ },
+ "body": "{\n \"snippet\": {\n  \"title\": \"Studio render: Five pictures from Saturday, please render\",\n  \"description\": \"Rendered from 5 pictures and a caption file on this machine.\",\n  \"tags\": [\n   \"slideshow\",\n   \"automation\"\n  ],\n  \"categoryId\": \"22\"\n },\n \"status\": {\n  \"privacyStatus\": \"private\",\n  \"selfDeclaredMadeForKids\": false\n }\n}",
+ "file": "C:\\Users\\<name>\\ch19\\slides\\pipeline.mp4",
+ "file_bytes": 59827
+}

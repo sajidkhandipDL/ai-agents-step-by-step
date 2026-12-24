@@ -1,0 +1,89 @@
+{
+ "model": "qwen3:14b-q4_K_M",
+ "wire": "ollama",
+ "port": 11434,
+ "think": "false",
+ "tools": "hard",
+ "question_key": "firstgoal",
+ "question": "Who scored Uzbekistan's first goal at a FIFA World Cup?",
+ "cold": true,
+ "tag": "r3",
+ "answer": "The information provided does not mention who scored Uzbekistan's first goal at a FIFA World Cup.",
+ "wall_seconds": 14.805672899994534,
+ "steps": [
+  {
+   "step": 1,
+   "usage": {
+    "prompt_tokens": 517,
+    "output_tokens": 49,
+    "seconds": 13.2006286,
+    "load_seconds": 11.9838476,
+    "prompt_seconds": 0.343084,
+    "write_seconds": 0.868578,
+    "prompt_per_second": 1506.9195882058038,
+    "write_per_second": 56.41404686740857
+   },
+   "content": "",
+   "calls": [
+    {
+     "name": "search_articles",
+     "known_tool": true,
+     "arguments_is_object": true,
+     "required_arguments": [
+      "query",
+      "results",
+      "language",
+      "extracts"
+     ],
+     "missing": [],
+     "wrong_type": [],
+     "arguments": {
+      "query": "Who scored Uzbekistan's first goal at a FIFA World Cup?",
+      "language": "en",
+      "results": 1,
+      "extracts": true
+     },
+     "usable": true,
+     "id": "call_xujurilk"
+    }
+   ],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false,
+   "loaded": [
+    {
+     "name": "qwen3:14b-q4_K_M",
+     "size": 9656839699,
+     "size_vram": 9656839699,
+     "context": 4096
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "usage": {
+    "prompt_tokens": 727,
+    "output_tokens": 20,
+    "seconds": 0.4832629,
+    "load_seconds": 0.0050094,
+    "prompt_seconds": 0.129564,
+    "write_seconds": 0.343384,
+    "prompt_per_second": 5611.126547497761,
+    "write_per_second": 58.243831978193505
+   },
+   "content": "The information provided does not mention who scored Uzbekistan's first goal at a FIFA World Cup.",
+   "calls": [],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  }
+ ],
+ "tool_calls_attempted": 1,
+ "tool_calls_usable": 1,
+ "after": [
+  {
+   "name": "qwen3:14b-q4_K_M",
+   "size": 9656839699,
+   "size_vram": 9656839699,
+   "context": 4096
+  }
+ ]
+}

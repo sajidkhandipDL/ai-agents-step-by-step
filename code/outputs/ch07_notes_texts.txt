@@ -1,0 +1,10 @@
+== outputs/ch07_notes_after_tool_runs.json
+1. (2026-10-25) Q: Who scored Uzbekistan's first goal at a FIFA World Cup? A: Abbosbek Fayzullaev scored Uzbekistan's first goal at a FIFA World Cup during their open
+2. (2026-10-25) Q: Which Uzbek player has scored at a World Cup, and against which team? A: The provided information does not mention any Uzbek player scoring a goal 
+3. (2026-10-25) Q: When did Uzbekistan first qualify for a FIFA World Cup, and who were its group opponents? A: Uzbekistan first qualified for the FIFA World Cup in 2
+4. (2026-10-25) Q: Had Uzbekistan played at a World Cup before 2026? A: No, Uzbekistan did not play at a FIFA World Cup before 2026. The provided text states that Uzb
+== outputs/ch07_notes_after_auto_runs.json
+1. (2026-10-25) Q: Who scored Uzbekistan's first goal at a FIFA World Cup? A: Abbosbek Fayzullaev scored Uzbekistan's first-ever FIFA World Cup goal in the 60th minut
+2. (2026-10-25) Q: Which Uzbek player has scored at a World Cup, and against which team? A: Abbosbek Fayzullaev scored Uzbekistan's first goal at the FIFA World Cup i
+3. (2026-10-25) Q: When did Uzbekistan first qualify for a FIFA World Cup, and who were its group opponents? A: Uzbekistan first qualified for the FIFA World Cup in 2
+4. (2026-10-25) Q: Had Uzbekistan played at a World Cup before 2026? A: Uzbekistan had not played at a FIFA World Cup before 2026. Their debut occurred in the 2026 FI

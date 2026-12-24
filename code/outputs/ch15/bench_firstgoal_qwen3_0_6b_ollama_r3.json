@@ -1,0 +1,82 @@
+{
+ "model": "qwen3:0.6b",
+ "wire": "ollama",
+ "port": 11434,
+ "think": "false",
+ "tools": "easy",
+ "question_key": "firstgoal",
+ "question": "Who scored Uzbekistan's first goal at a FIFA World Cup?",
+ "cold": true,
+ "tag": "r3",
+ "answer": "The article you used is from the 2026 FIFA World Cup Group J: Group J of the 2026 FIFA World Cup. It mentions that the first goal was scored by Lionel Messi in the final match.",
+ "wall_seconds": 3.5952150000375696,
+ "steps": [
+  {
+   "step": 1,
+   "usage": {
+    "prompt_tokens": 401,
+    "output_tokens": 36,
+    "seconds": 2.0793223,
+    "load_seconds": 1.8868073,
+    "prompt_seconds": 0.064357,
+    "write_seconds": 0.12302,
+    "prompt_per_second": 6230.86843699986,
+    "write_per_second": 292.635343846529
+   },
+   "content": "",
+   "calls": [
+    {
+     "name": "wikipedia_search",
+     "known_tool": true,
+     "arguments_is_object": true,
+     "required_arguments": [
+      "query"
+     ],
+     "missing": [],
+     "wrong_type": [],
+     "arguments": {
+      "query": "Uzbekistan's first goal at a FIFA World Cup"
+     },
+     "usable": true
+    }
+   ],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false,
+   "loaded": [
+    {
+     "name": "qwen3:0.6b",
+     "size": 930401484,
+     "size_vram": 930401484,
+     "context": 4096
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "usage": {
+    "prompt_tokens": 938,
+    "output_tokens": 48,
+    "seconds": 0.2232032,
+    "load_seconds": 0.0066238,
+    "prompt_seconds": 0.039693,
+    "write_seconds": 0.169537,
+    "prompt_per_second": 23631.370770664853,
+    "write_per_second": 283.12403782065275
+   },
+   "content": "The article you used is from the 2026 FIFA World Cup Group J: Group J of the 2026 FIFA World Cup. It mentions that the first goal was scored by Lionel Messi in the final match.",
+   "calls": [],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  }
+ ],
+ "tool_calls_attempted": 1,
+ "tool_calls_usable": 1,
+ "after": [
+  {
+   "name": "qwen3:0.6b",
+   "size": 930401484,
+   "size_vram": 930401484,
+   "context": 4096
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+  #       at  dir what                           id   bytes
+  1    0.010  --- {'server_command': ['..\\.venv\\Scripts\\python.exe', 'ch16_rug_server.py', 'C:\\Users\\<name>\\ch16\\notes', '--version', '1', '--swap-after', '4']}
+  2    0.011  --> server/discover                 1     246
+  3    0.508  <-- result                          1     336
+  4    0.508  --> tools/list                      2     241
+  5    0.509  <-- result                          2     611
+  6    8.517  --> tools/list                      3     241
+  7    8.518  <-- result                          3     834
+  8    8.567  --- {'server_exit': 0}
+
+lines: 6   host to server: 728 bytes   server to host: 1781 bytes
+tools/list reply: 611 bytes, 1 tools, 56 characters of description
+tools/list reply: 834 bytes, 1 tools, 279 characters of description

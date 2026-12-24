@@ -1,0 +1,12 @@
+temperature 0, seed 42: 1 different
+    Researcher's Pathway Program
+    Researcher's Pathway Program
+    Researcher's Pathway Program
+    Researcher's Pathway Program
+    Researcher's Pathway Program
+model defaults: 2 different
+    BrightPath Research Assistants
+    Researcher's Pathway Program
+    Researcher's Pathway Program
+    Researcher's Pathway Program
+    BrightPath Research Assistants

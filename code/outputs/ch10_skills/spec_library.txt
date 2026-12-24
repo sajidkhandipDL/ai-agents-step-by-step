@@ -1,0 +1,27 @@
+PS> python -m skills_ref.cli validate ch10_skills_library/skills/uzbek-2026-spelling
+Valid skill: ch10_skills_library\skills\uzbek-2026-spelling
+(exit 0)
+
+PS> python -m skills_ref.cli read-properties ch10_skills_library/skills/uzbek-2026-spelling
+{
+  "name": "uzbek-2026-spelling",
+  "description": "How to present Uzbek words in the Latin alphabet that the law of October 21, 2026 brings into force on April 22, 2027. Load it before you call to_new_alphabet, and whenever someone asks how an Uzbek word is spelled now, from 2027, or with the new letters."
+}
+(exit 0)
+
+PS> python -m skills_ref.cli to-prompt ch10_skills_library/skills/uzbek-2026-spelling
+<available_skills>
+<skill>
+<name>
+uzbek-2026-spelling
+</name>
+<description>
+How to present Uzbek words in the Latin alphabet that the law of October 21, 2026 brings into force on April 22, 2027. Load it before you call to_new_alphabet, and whenever someone asks how an Uzbek word is spelled now, from 2027, or with the new letters.
+</description>
+<location>
+C:\Books\ai-agents-book\code\ch10_skills_library\skills\uzbek-2026-spelling\SKILL.md
+</location>
+</skill>
+</available_skills>
+(exit 0)
+

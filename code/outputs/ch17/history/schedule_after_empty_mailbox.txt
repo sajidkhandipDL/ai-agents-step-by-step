@@ -1,0 +1,10 @@
+Next Run Time:                        N/A
+Status:                               Ready
+Logon Mode:                           Interactive only
+Last Run Time:                        20/11/2026 10:59:00
+Last Result:                          0
+  which means:                        the program returned 0
+Task To Run:                          C:\Books\ai-agents-book\code\ch17_run_pipeline.cmd
+Run As User:                          <name>
+Schedule Type:                        One Time Only
+Start Time:                           10:59:00

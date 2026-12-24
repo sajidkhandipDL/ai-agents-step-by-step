@@ -1,0 +1,15 @@
+skill                  list line   body
+uzbek-2026-spelling           84    138
+yt-audit                      55    517
+yt-chapters                   39    279
+yt-comment                    50    496
+yt-edit                       63    339
+yt-package                    69    477
+yt-plan                       60    453
+yt-retention                  55    340
+yt-script                     78    590
+yt-seo                        55    460
+yt-shorts                     50    306
+yt-viral                      67    351
+all 12                       725   4746
+Window: 4096. Bodies alone use 116% of it.

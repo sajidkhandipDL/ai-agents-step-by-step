@@ -1,0 +1,21 @@
+Return-Path: <agent@desk.test>
+Received: from 127.0.0.1 (HELO desk.test); Fri Nov 20 09:43:07 UZT 2026
+From: agent@desk.test
+To: lola@club.test
+Subject: Re: Can you cut last week's five photos?
+Message-Id: <179514978749.23212.10460721248176782013@desk.test>
+Auto-Submitted: auto-replied
+In-Reply-To: <179514978180.16636.4613948574567771309@desk.test>
+References: <179514978180.16636.4613948574567771309@desk.test>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+The pictures and captions are queued for rendering. The video will come back =
+to this address when it is done.
+
+--=20
+Studio mailbox, answered by a program on agent@desk.test.
+A person reads this mailbox every morning.

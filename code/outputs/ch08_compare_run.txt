@@ -1,0 +1,12 @@
+Who won the 2026 FIFA World Cup?
+   version 3: right 0 of 5, states something false 0 of 5
+   version 4: right 5 of 5, states something false 5 of 5
+Who scored Uzbekistan's first goal at a FIFA World Cup?
+   version 3: right 4 of 5, states something false 0 of 5
+   version 4: right 5 of 5, states something false 0 of 5
+Which teams were in Uzbekistan's group at the 2026 FIFA World Cup finals?
+   version 3: right 0 of 5, states something false 0 of 5
+   version 4: right 5 of 5, states something false 0 of 5
+When did Uzbekistan first qualify for a FIFA World Cup, and who were its group opponents?
+   version 3: right 0 of 5, states something false 5 of 5
+   version 4: right 0 of 5, states something false 0 of 5

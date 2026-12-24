@@ -1,0 +1,105 @@
+{
+ "model": "qwen3:4b-instruct-2507-q4_K_M",
+ "wire": "ollama",
+ "port": 11434,
+ "think": "unset",
+ "tools": "hard",
+ "question_key": "firstgoal",
+ "question": "Who scored Uzbekistan's first goal at a FIFA World Cup?",
+ "cold": true,
+ "tag": "r1",
+ "answer": "Uzbekistan did not score any goals in their group stage matches at the 2026 FIFA World Cup. They lost all three of their group games and finished fourth, being eliminated from the tournament.",
+ "wall_seconds": 8.095665299973916,
+ "steps": [
+  {
+   "step": 1,
+   "usage": {
+    "prompt_tokens": 621,
+    "output_tokens": 50,
+    "seconds": 5.2470058,
+    "load_seconds": 4.7529759,
+    "prompt_seconds": 0.128648,
+    "write_seconds": 0.359275,
+    "prompt_per_second": 4827.125178782414,
+    "write_per_second": 139.1691601141187
+   },
+   "content": "I don't have specific information about Uzbekistan's first goal at a FIFA World Cup in my knowledge base. I recommend checking official FIFA records or sports databases for accurate details. Let me know if you'd like me to search for this information.",
+   "calls": [],
+   "pushed_back": true,
+   "prose_looks_like_a_call": false,
+   "loaded": [
+    {
+     "name": "qwen3:4b-instruct-2507-q4_K_M",
+     "size": 3180247121,
+     "size_vram": 3180247121,
+     "context": 4096
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "usage": {
+    "prompt_tokens": 698,
+    "output_tokens": 45,
+    "seconds": 0.3532648,
+    "load_seconds": 0.001517,
+    "prompt_seconds": 0.016713999,
+    "write_seconds": 0.325648,
+    "prompt_per_second": 41761.400129316746,
+    "write_per_second": 138.18601680341965
+   },
+   "content": "",
+   "calls": [
+    {
+     "name": "search_articles",
+     "known_tool": true,
+     "arguments_is_object": true,
+     "required_arguments": [
+      "query",
+      "results",
+      "language",
+      "extracts"
+     ],
+     "missing": [],
+     "wrong_type": [],
+     "arguments": {
+      "query": "Uzbekistan first goal FIFA World Cup",
+      "results": 1,
+      "language": "en",
+      "extracts": true
+     },
+     "usable": true
+    }
+   ],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  },
+  {
+   "step": 3,
+   "usage": {
+    "prompt_tokens": 909,
+    "output_tokens": 43,
+    "seconds": 0.4382394,
+    "load_seconds": 0.0135153,
+    "prompt_seconds": 0.090659,
+    "write_seconds": 0.320906,
+    "prompt_per_second": 10026.583130191155,
+    "write_per_second": 133.99562488703856
+   },
+   "content": "Uzbekistan did not score any goals in their group stage matches at the 2026 FIFA World Cup. They lost all three of their group games and finished fourth, being eliminated from the tournament.",
+   "calls": [],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  }
+ ],
+ "tool_calls_attempted": 1,
+ "tool_calls_usable": 1,
+ "after": [
+  {
+   "name": "qwen3:4b-instruct-2507-q4_K_M",
+   "size": 3180247121,
+   "size_vram": 3180247121,
+   "context": 4096
+  }
+ ]
+}

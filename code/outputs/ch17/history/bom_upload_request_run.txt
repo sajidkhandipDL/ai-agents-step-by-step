@@ -1,0 +1,6 @@
+﻿POST https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status
+Authorization: Bearer <A TOKEN FOR https://www.googleapis.com/auth/youtube.upload GOES HERE>
+Content-Type: application/json; charset=UTF-8
+Content-Length: 313
+X-Upload-Content-Length: 59827
+X-Upload-Content-Type: video/mp4

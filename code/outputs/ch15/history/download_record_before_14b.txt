@@ -1,0 +1,37 @@
+When each of this chapter's models finished downloading, and how big it
+is. Read on 2026-11-17 from the modification time and the size of the
+model layer each tag's manifest points at, in ~/.ollama/models/blobs.
+
+**This is not the per-attempt record.** `ch15_pull.py` writes one, with
+the seconds and the bytes each attempt got, but every run of it in this
+session was stopped part-way so that a measured batch could have the
+machine to itself, and the script writes its JSON at the end. So the
+attempt-by-attempt figures are lost and only these are left. The one
+failure that was captured in full is in pull_log.txt.
+
+finished             tag                                    GiB blob
+2026-11-13 19:20:11  qwen3:4b-instruct                         2.33  85e4a5b7b8ef
+2026-11-13 19:20:11  qwen3:4b-instruct-2507-q4_K_M             2.33  85e4a5b7b8ef
+2026-11-17 16:36:24  qwen3:0.6b                                0.49  7f4030143c1c
+2026-11-17 16:38:42  qwen3:1.7b                                1.27  3d0b790534fe
+2026-11-17 16:46:37  qwen3:4b-instruct-2507-q8_0               3.99  af6e43ab1361
+2026-11-17 17:27:45  qwen3:8b-q4_K_M                           4.87  a3de86cd1c13
+2026-11-17 18:11:39  qwen3:4b-instruct-2507-fp16               7.50  ad7f12578413
+
+The five pulled on 2026-11-17 span 1.6 hours of
+wall-clock, from the first to the last. Within that time this PC
+was also running measured batches, and the downloads were stopped four
+times so a batch could have the machine to itself. So the span is an
+upper bound on the time spent downloading, not a measurement of the
+connection. The two rows dated 2026-11-13 are the model the book has
+used since Chapter 3, pulled before this chapter began; the second is
+the same blob under its explicit quantization tag.
+Distinct model blobs: 6, 20.4 GiB in total, which is the 21.9 GB
+Ollama's own listing prints: GiB against GB, 1,073,741,824 bytes
+against 1,000,000,000.
+
+The two speeds that were measured directly, rather than inferred:
+  LM Studio's own downloader, from the growth of its .part file over
+  10 seconds: 651 KiB a second.
+  LM Studio's ROCm runtime pack, from its own progress line:
+  223.42 MB at 4.53 MB a second.

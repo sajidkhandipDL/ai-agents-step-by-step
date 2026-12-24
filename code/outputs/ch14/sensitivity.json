@@ -1,0 +1,218 @@
+[
+ {
+  "arm": "as shipped",
+  "question": "firstgoal",
+  "repeat": 1,
+  "side": "solo",
+  "flags": {},
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "wall_clock_seconds": 80.4,
+  "prompt_tokens": 2870,
+  "calls": 8,
+  "peaks": {
+   "solo": 932
+  },
+  "peak_prompt": 932,
+  "score": {
+   "question": "firstgoal",
+   "facts_wanted": 3,
+   "facts_found": [
+    "Fayzullaev",
+    "against Colombia",
+    "on June 17, 2026"
+   ],
+   "facts_missing": [],
+   "contradictions": [],
+   "right": true,
+   "no_answer": false,
+   "coverage": {
+    "parts": 1,
+    "parts_addressed": [
+     "who scored it"
+    ],
+    "parts_missing": [],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": false
+   }
+  },
+  "printout": "brevity_shipped_firstgoal_r1_solo.txt",
+  "planned": 0,
+  "researchers_used": 0,
+  "evidence_chars": 0,
+  "answer_chars": 0,
+  "draft_chars": 245,
+  "final_chars": 245,
+  "failed_the_check": 0,
+  "repairs_kept": 0
+ },
+ {
+  "arm": "as shipped",
+  "question": "firstgoal",
+  "repeat": 1,
+  "side": "team",
+  "flags": {},
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "wall_clock_seconds": 280.7,
+  "prompt_tokens": 8681,
+  "calls": 17,
+  "peaks": {
+   "coordinator": 383,
+   "researcher-3": 853,
+   "researcher-1": 929,
+   "researcher-2": 1304
+  },
+  "peak_prompt": 1304,
+  "score": {
+   "question": "firstgoal",
+   "facts_wanted": 3,
+   "facts_found": [
+    "Fayzullaev"
+   ],
+   "facts_missing": [
+    "against Colombia",
+    "on June 17, 2026"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": true,
+   "coverage": {
+    "parts": 1,
+    "parts_addressed": [
+     "who scored it"
+    ],
+    "parts_missing": [],
+    "admits_a_gap": true,
+    "gap_only_in_removed_line": false,
+    "silent_gap": false
+   }
+  },
+  "printout": "brevity_shipped_firstgoal_r1.txt",
+  "planned": 3,
+  "researchers_used": 3,
+  "evidence_chars": 5796,
+  "answer_chars": 1146,
+  "draft_chars": 376,
+  "final_chars": 42,
+  "failed_the_check": 2,
+  "repairs_kept": 0
+ },
+ {
+  "arm": "as shipped",
+  "question": "firstgoal",
+  "repeat": 2,
+  "side": "solo",
+  "flags": {},
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "wall_clock_seconds": 62.7,
+  "prompt_tokens": 2870,
+  "calls": 8,
+  "peaks": {
+   "solo": 932
+  },
+  "peak_prompt": 932,
+  "score": {
+   "question": "firstgoal",
+   "facts_wanted": 3,
+   "facts_found": [
+    "Fayzullaev",
+    "against Colombia",
+    "on June 17, 2026"
+   ],
+   "facts_missing": [],
+   "contradictions": [],
+   "right": true,
+   "no_answer": false,
+   "coverage": {
+    "parts": 1,
+    "parts_addressed": [
+     "who scored it"
+    ],
+    "parts_missing": [],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": false
+   }
+  },
+  "printout": "brevity_shipped_firstgoal_r2_solo.txt",
+  "planned": 0,
+  "researchers_used": 0,
+  "evidence_chars": 0,
+  "answer_chars": 0,
+  "draft_chars": 245,
+  "final_chars": 245,
+  "failed_the_check": 0,
+  "repairs_kept": 0
+ },
+ {
+  "arm": "as shipped",
+  "question": "firstgoal",
+  "repeat": 2,
+  "side": "team",
+  "flags": {},
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "wall_clock_seconds": 24.7,
+  "prompt_tokens": 8681,
+  "calls": 17,
+  "peaks": {
+   "coordinator": 383,
+   "researcher-3": 853,
+   "researcher-2": 1304,
+   "researcher-1": 929
+  },
+  "peak_prompt": 1304,
+  "score": {
+   "question": "firstgoal",
+   "facts_wanted": 3,
+   "facts_found": [
+    "Fayzullaev"
+   ],
+   "facts_missing": [
+    "against Colombia",
+    "on June 17, 2026"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": true,
+   "coverage": {
+    "parts": 1,
+    "parts_addressed": [
+     "who scored it"
+    ],
+    "parts_missing": [],
+    "admits_a_gap": true,
+    "gap_only_in_removed_line": false,
+    "silent_gap": false
+   }
+  },
+  "printout": "brevity_shipped_firstgoal_r2.txt",
+  "planned": 3,
+  "researchers_used": 3,
+  "evidence_chars": 5796,
+  "answer_chars": 1146,
+  "draft_chars": 376,
+  "final_chars": 42,
+  "failed_the_check": 2,
+  "repairs_kept": 0
+ }
+]

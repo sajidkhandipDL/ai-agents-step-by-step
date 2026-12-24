@@ -1,0 +1,10 @@
+﻿> $manifest = "$env:USERPROFILE\.ollama\models\manifests\registry.ollama.ai\library\qwen3\4b-instruct"
+> $digest = ((Get-Content $manifest | ConvertFrom-Json).layers | Where-Object { $_.mediaType -like '*.model' }).digest
+> $blob = "$env:USERPROFILE\.ollama\models\blobs\" + $digest.Replace(":", "-")
+> $digest; $blob; (Get-Item $blob).Length
+sha256:85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9
+%USERPROFILE%\.ollama\models\blobs\sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9
+2497280480
+
+> (Get-FileHash $blob -Algorithm SHA256).Hash
+85E4A5B7B8EF0E48AF0E8658F5AAAB9C2324C76C1641493F4D1E25FCE54B18B9

@@ -1,0 +1,80 @@
+Removing Chapter 10's tools from this PC, 2026-12-22.
+Every command and its result, run from the book's folder. pip show's output is cut
+to the lines named, which leaves out the package authors' addresses. Listings
+marked "by this script" were read by the script itself.
+
+What was on disk:
+  ch10s\anthropics-skills    498 files, 16.8 MiB
+  ch10s\cc-config            988 files, 24.6 MiB
+  ch10s\project              2 files, 0.0 MiB
+  ch10s\project-local        1 files, 0.0 MiB
+  ch10s\verify               1,171 files, 33.0 MiB
+  ch10s\verify-fullclone     497 files, 18.7 MiB
+  ch10s\ytenv                2,965 files, 32.1 MiB
+  ch10s, all of it           6,122 files, 125.2 MiB
+  free on C:                 479,163,600,896 bytes
+
+1. skills-ref and the two packages it brought, from the book's environment.
+   First, what requires them (pip show, Required-by):
+PS> .venv\Scripts\python -m pip show strictyaml python-dateutil
+(only the Name, Version, Requires, Required-by, WARNING lines are kept here)
+Name: strictyaml
+Version: 1.7.3
+Requires: python-dateutil
+Required-by: skills-ref
+Name: python-dateutil
+Version: 4.0.0
+Requires: tzdata
+Required-by: strictyaml
+(exit 0)
+
+PS> .venv\Scripts\python -m pip uninstall -y skills-ref strictyaml python-dateutil
+Found existing installation: skills-ref 0.1.1
+Uninstalling skills-ref-0.1.1:
+  Successfully uninstalled skills-ref-0.1.1
+Found existing installation: strictyaml 1.7.3
+Uninstalling strictyaml-1.7.3:
+  Successfully uninstalled strictyaml-1.7.3
+Found existing installation: python-dateutil 4.0.0
+Uninstalling python-dateutil-4.0.0:
+  Successfully uninstalled python-dateutil-4.0.0
+(exit 0)
+
+PS> .venv\Scripts\python -m pip show skills-ref
+(only the Name, Version, Requires, Required-by, WARNING lines are kept here)
+WARNING: Package(s) not found: skills-ref
+(exit 1)
+
+PS> .venv\Scripts\python -c "import mcp, yaml; print('mcp and yaml still import')"
+mcp and yaml still import
+(exit 0)
+
+2. The working folder: yt-dlp's environment, the separate Claude Code
+   settings folder, the test projects, and the read-only clones. It goes
+   to the Recycle Bin rather than being deleted outright.
+PS> Add-Type -AssemblyName Microsoft.VisualBasic; [Microsoft.VisualBasic.FileIO.FileSystem]::DeleteDirectory('C:\Users\<name>\ch10s', 'OnlyErrorDialogs', 'SendToRecycleBin')
+(no output)
+(exit 0)
+
+Checked by this script: C:\Users\<name>\ch10s still exists? False
+
+3. Claude Code itself was kept on this PC, because it is still used for
+   other work. The two lines in this appendix were not run here.
+   What is in its folders:
+Listed by this script, C:\Users\<name>\.local\bin, files named claude*:
+  claude.exe                                   319,077,536 bytes
+
+Listed by this script, C:\Users\<name>\.local\share\claude\versions (name, date, size):
+  2.1.345    2026-12-11 11:02  307,703,968 bytes
+  2.1.351    2026-12-17 16:17  319,077,536 bytes
+
+PS> & "$env:USERPROFILE\.local\bin\claude.exe" --version
+2.1.351 (Claude Code)
+(exit 0)
+
+4. The eleven yt-* skills in %USERPROFILE%\.claude\skills stay, with the
+   settings folder that this PC's Claude Code still uses.
+
+Afterwards:
+  ch10s, all of it           absent
+  free on C:                 479,164,395,520 bytes

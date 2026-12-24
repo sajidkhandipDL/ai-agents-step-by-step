@@ -1,0 +1,8 @@
+30000 * 0.0002057 * 11838.92 = 73057.97532, rounded to 2 places: 73,057.98
+Error: round_to must be a whole number, not 'nonsense'.
+Tashkent
+Tashkent International Airport
+Tashkent: Tashkent (Uzbek: Toshkent or Тошкент, Russian: Ташкент) is the capital city of Uzbekistan. It is also the most populated city in Central Asia, with a population of 2,603,000 in 2023. Its nam
+Error: language must be one of ['en', 'simple'], not 'klingon'.
+Error: sort_by must be one of ['relevance', 'lastUpdatedDate'], not 'newest'.
+3 tools, 10 required arguments

@@ -1,0 +1,8 @@
+Tools: ['to_new_alphabet']
+Oʻzbekiston  -> Özbekiston
+Toshkent     -> Toşkent
+Chirchiq     -> Çirçiq
+gʻalaba      -> ğalaba
+SHAHAR       -> ŞAHAR
+O'zbekiston  -> Özbekiston
+maʼno        -> maʼno

@@ -1,0 +1,26 @@
+Knowledge Graph MCP Server running on stdio
+server: memory-server 2.1.1
+start and handshake: 2.64 s
+tools (9):
+  create_entities: Create multiple new entities in the knowledge graph. An enti
+  create_relations: Create multiple new relations between entities in the knowle
+  add_observations: Add new observations to existing entities in the knowledge g
+  delete_entities: Delete whole entities from the knowledge graph, together wit
+  delete_observations: Delete specific observations from entities in the knowledge 
+  delete_relations: Delete specific relations (from, to, relationType) from the 
+  read_graph: Read the entire knowledge graph: every entity with its obser
+  search_nodes: Search the knowledge graph for entities whose name, type or 
+  open_nodes: Retrieve specific entities by their exact names, with every 
+call: create_entities {'entities': [{'name': 'Appendix B', 'entityType': 'appendix', 'observations': ['Lists free connectors', 'Checked on 2026-11-18']}]}
+took: 0.05 s
+result:
+  [
+    {
+      "name": "Appendix B",
+      "entityType": "appendix",
+      "observations": [
+        "Lists free connectors",
+        "Checked on 2026-11-18"
+      ]
+    }
+  ]

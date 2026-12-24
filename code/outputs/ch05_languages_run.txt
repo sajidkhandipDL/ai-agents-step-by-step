@@ -1,0 +1,10 @@
+Markers around every message: 8 tokens
+
+English           32 characters = 12 tokens; answer  95 tokens (stop)
+    The 2026 FIFA World Cup has not yet taken place, so no team has won it y
+Uzbek (Latin)     54 characters = 24 tokens; answer 308 tokens (stop)
+    2026-yilgi FIFA Jahon chempionatida hali o'zgarishlar bo'lmagan, shu sab
+Uzbek (Cyrillic)  51 characters = 34 tokens; answer 400 tokens (length)
+    2026-йилги ФИФА Жаҳон чемпионати ўтмас етмас.    ФИФА Жаҳон чемпионати 2
+Russian           42 characters = 22 tokens; answer 312 tokens (stop)
+    Чемпионат мира ФИФА 2026 года ещё не прошёл, поэтому пока нет победителя

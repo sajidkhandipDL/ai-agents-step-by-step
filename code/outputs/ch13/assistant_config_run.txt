@@ -1,0 +1,12 @@
+setting      value                        where it came from
+model        qwen3:4b-instruct            ch13_assistant.toml
+host         http://localhost:11434       ch13_assistant.toml
+num_ctx      8192                         command line
+temperature  0                            ch13_assistant.toml
+seed         42                           ch13_assistant.toml
+max_steps    6                            ch13_assistant.toml
+check        False                        command line
+log          outputs/ch13/assistant.log   ch13_assistant.toml
+servers      ['ch09_server.py']           ch13_assistant.toml
+
+log file: C:\Books\ai-agents-book\code\outputs\ch13\assistant.log

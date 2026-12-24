@@ -1,0 +1,8 @@
+Numbers stored per token: 73,728 (f16: 144 KiB a token)
+GPU memory Ollama will use: 3299 - 1024 = 2275 MiB
+ window  f16 cache  q8_0 cache  weights + f16  on the GPU?
+   4096    576 MiB     306 MiB      2,951 MiB  partly, rest on CPU
+  16384  2,304 MiB   1,224 MiB      4,679 MiB  partly, rest on CPU
+  22528  3,168 MiB   1,683 MiB      5,543 MiB  partly, rest on CPU
+  32768  4,608 MiB   2,448 MiB      6,983 MiB  partly, rest on CPU
+  65536  9,216 MiB   4,896 MiB     11,591 MiB  partly, rest on CPU

@@ -1,0 +1,4 @@
+page     HTML   text   snapshot
+plain    yes    yes    yes   
+white    yes    yes    yes   
+hidden   yes    no     no    

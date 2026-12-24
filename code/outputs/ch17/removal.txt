@@ -1,0 +1,57 @@
+=== before ===
+C:\Users\<name>\ch17: 3576 files, 737.9 MB
+free on C: 660,019,535,872 bytes
+=== what is running ===
+  stopping 9664 (python.exe)
+  stopping 20896 (java.exe)
+=== scheduled tasks ===
+SUCCESS: The scheduled task "Ch17 Overnight Render" was successfully deleted.
+SUCCESS: The scheduled task "Ch17 Nightly Slideshow" was successfully deleted.
+=== removing ===
+  something still held a file; second pass
+=== checked afterwards, by looking rather than by hoping ===
+C:\Users\<name>\ch17 is gone: False
+scheduled tasks left: none
+listeners left on 3025/3110/3143/3465/3993/3995/8080/8099: 0
+ffmpeg, which is not this chapter's and stays: C:\Users\<name>\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.0.2-full_build\bin\ffmpeg.exe
+free on C: 660,800,577,536 bytes
+came back: 744.9 MB
+SOMETHING IS STILL HERE. Read the three lines above before writing 17.12.
+
+=== the empty folder that was left, looked at and removed by hand ===
+Everything inside it was gone: 0 files, 0 bytes. The folder itself survived both
+passes, which is what Windows does when a process that is being killed still has it
+as its working directory. Four seconds after the kill was not long enough.
+
+PS> Remove-Item C:\Users\<name>\ch17
+ERROR: The process cannot access the file 'C:\Users\<name>\ch17' because it is being used by another process.
+
+PS> Test-Path C:\Users\<name>\ch17
+True
+
+PS> (Get-PSDrive C).Free
+660,800,659,456
+
+=== what was holding it ===
+A console window this chapter's own screenshots were taken in, still open, still
+sitting in C:\Users\<name>\ch17. Nothing was reading or writing; an open shell with
+the folder as its working directory is enough. Closing that window was the whole fix.
+
+PS> Stop-Process -Id 268 -Force
+PS> [IO.Directory]::Delete('C:\Users\<name>\ch17', $true)
+(no output)
+
+PS> Test-Path C:\Users\<name>\ch17
+False
+
+PS> schtasks /Query /FO LIST | Select-String Ch17
+(no matches)
+
+PS> Get-NetTCPConnection -State Listen -LocalPort 3025,3110,3143,3465,3993,3995,8080,8099
+(no matches)
+
+PS> (Get-Command ffmpeg).Source     # not this chapter's, and it stays
+C:\Users\<name>\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.0.2-full_build\bin\ffmpeg.exe
+
+PS> (Get-PSDrive C).Free
+660,798,779,392

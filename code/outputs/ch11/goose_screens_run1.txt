@@ -1,0 +1,51 @@
+    __( O)>  ● new session · ollama qwen3:4b-instruct
+   \____)    20261026_1 · C:\Users\<name>\agent-lab\goose-demo
+     L L     goose is ready
+
+> Create a file named hello.py that prints Hello from goose, then run it with python and show me the output.
+
+I'll create a Python file that prints "Hello from goose" and then run it to show the output.
+
+  ▸ write
+    path hello.py
+    content: print("Hello from goose")
+
+  Tool approval request
+    {
+      "tool_name": "write",
+      "arguments": {
+        "path": "hello.py",
+        "content": "print(\"Hello from goose\")"
+      }
+    }
+
+*  Goose would like to call the above tool, do you allow?
+|  > Allow (Allow the tool call once)
+|    Always Allow
+|    Deny
+|    Cancel
+
+    Created hello.py (1 lines)
+
+  ▸ shell
+    command: python hello.py
+
+  Tool approval request
+    {
+      "tool_name": "shell",
+      "arguments": {
+        "command": "python hello.py"
+      }
+    }
+
+o  Goose would like to call the above tool, do you allow?
+|  Allow
+|
+    Hello from goose
+I've successfully created the `hello.py` file and executed it. The output is:
+
+Hello from goose
+
+The script has been created and run as requested.
+  ⏱ 1m 29s
+  ━╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌ 3% 4k/128k

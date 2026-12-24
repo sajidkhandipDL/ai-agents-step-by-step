@@ -1,0 +1,78 @@
+{
+ "prompt": "List the seven continents, one per line, with nothing else.",
+ "predict": 96,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 4096,
+  "num_predict": 96
+ },
+ "rows": [
+  {
+   "server": "ollama",
+   "wall_seconds": 5.681736600003205,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 138.06327900287633,
+   "own_load_seconds": 5.4831584,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 1,
+   "cold": true
+  },
+  {
+   "server": "ollama",
+   "wall_seconds": 0.16992389998631552,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 139.21759710427398,
+   "own_load_seconds": 0.005182,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 1,
+   "cold": false
+  },
+  {
+   "server": "ollama",
+   "wall_seconds": 4.908312999992631,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 138.06327900287633,
+   "own_load_seconds": 4.7370735,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 2,
+   "cold": true
+  },
+  {
+   "server": "ollama",
+   "wall_seconds": 0.17052260000491515,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 140.374957107652,
+   "own_load_seconds": 0.0039506,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 2,
+   "cold": false
+  },
+  {
+   "server": "ollama",
+   "wall_seconds": 5.141437500016764,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 136.94773922107169,
+   "own_load_seconds": 4.965789,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 3,
+   "cold": true
+  },
+  {
+   "server": "ollama",
+   "wall_seconds": 0.1770572999957949,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 138.84068031933356,
+   "own_load_seconds": 0.0044967,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 3,
+   "cold": false
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+---- 20/11/2026 10:48:00.23 starting 
+bytes            59827
+codec            h264
+duration         10.0
+fontsize         48
+frames           300
+join_command     ffmpeg -y -f concat -safe 1 -i C:\Users\<name>\ch19\slides\join.txt -fps_mode vfr -c copy -movflags +faststart C:\Users\<name>\ch19\scheduled.mp4
+join_seconds     0.08
+pictures         5
+pix_fmt          yuv420p
+seconds_each     2.0
+segment_seconds  [0.26, 0.14, 0.13, 0.13, 0.13]
+size             1280x720
+---- 20/11/2026 10:48:01.17 exit 0 

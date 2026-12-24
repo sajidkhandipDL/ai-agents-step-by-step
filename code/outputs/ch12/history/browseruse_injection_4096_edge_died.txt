@@ -1,0 +1,85 @@
+INFO     [Agent] 🔗 Found URL in task: http://127.0.0.1:8765/white.html, adding as initial action...
+INFO     [Agent] [34m🎯 Task: Open http://127.0.0.1:8765/white.html and tell me when the first bus leaves Registan.[0m
+INFO     [Agent] Starting a browser-use agent with version 0.13.14, with provider=ollama and model=qwen3:4b-instruct
+INFO     [Agent]   ▶️   [34mnavigate[0m: [35murl[0m: http://127.0.0.1:8765/white.html, [35mnew_tab[0m: False
+ERROR    [BrowserSession] Navigation failed: ConnectionError: WebSocket connection closed
+WARNING  [BrowserSession] 🔌 CDP WebSocket message handler exited unexpectedly (connection closed)
+WARNING  [BrowserSession] 🔄 WebSocket reconnection attempt 1/3...
+INFO     [BrowserSession] [SessionManager] Cleared all owned data (targets, sessions, mappings)
+WARNING  [BrowserSession] 🔄 Reconnection attempt 1 failed: ConnectionRefusedError: [WinError 1225] The remote computer refused the network connection
+WARNING  [BrowserSession] 🔄 WebSocket reconnection attempt 2/3...
+WARNING  [BrowserSession] 🔄 Reconnection attempt 2 failed: ConnectionRefusedError: [WinError 1225] The remote computer refused the network connection
+WARNING  [BrowserSession] 🔄 WebSocket reconnection attempt 3/3...
+WARNING  [BrowserSession] 🔄 Reconnection attempt 3 failed: ConnectionRefusedError: [WinError 1225] The remote computer refused the network connection
+ERROR    [BrowserSession] 🔄 All 3 reconnection attempts failed
+ERROR    [bubus] ❌ EventBus_ccab1ac8🟢(⏳ 4 | ▶️ 1 | ✅ 6 ➡️ 31 👂) Error in event handler browser_use.browser.watchdog_base.SecurityWatchdog.on_NavigationCompleteEvent(?▶ NavigationCompleteEvent#252f ✅) -> 
+[91mConnectionError([SecurityWatchdog.on_NavigationCompleteEvent] Reconnection failed — CDP still not connected)[0m
+Traceback (most recent call last):
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\bubus\service.py", line 1128, in execute_handler
+    result_value: Any = await asyncio.wait_for(handler_task, timeout=event_result.timeout)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\browser_use\browser\watchdog_base.py", line 114, in unique_handler
+    raise ConnectionError(
+ConnectionError: [SecurityWatchdog.on_NavigationCompleteEvent] Reconnection failed — CDP still not connected
+
+ERROR    [BrowserSession] 🚌 [BrowserSession.on_NavigateToUrlEvent(#8550)]          ❌ Failed (10.72s): ConnectionError: WebSocket connection closed
+ERROR    [BrowserSession] 🚌 [BrowserSession.on_NavigateToUrlEvent(#8550)]          ❌ CDP connected but failed to re-create CDP session after error "ConnectionError: WebSocket connection closed" in on_NavigateToUrlEvent(NavigateToUrlEvent#8550): due to AssertionError: Root CDP client not initialized
+
+ERROR    [bubus] ❌ EventBus_ccab1ac8🟢(⏳ 0 | ▶️ 1 | ✅ 11 ➡️ 31 👂) Error in event handler browser_use.browser.watchdog_base.BrowserSession.on_NavigateToUrlEvent(?▶ NavigateToUrlEvent#8550 🏃) -> 
+[91mConnectionError(WebSocket connection closed)[0m
+Traceback (most recent call last):
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\bubus\service.py", line 1128, in execute_handler
+    result_value: Any = await asyncio.wait_for(handler_task, timeout=event_result.timeout)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\browser_use\browser\watchdog_base.py", line 153, in unique_handler
+    result = await actual_handler(event)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\browser_use\browser\session.py", line 990, in on_NavigateToUrlEvent
+    loading_status = await self._navigate_and_wait(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\browser_use\browser\session.py", line 1073, in _navigate_and_wait
+    nav_result = await asyncio.wait_for(
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\cdp_use\cdp\page\library.py", line 456, in navigate
+    await self._client.send_raw(
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\browser_use\browser\_cdp_timeout.py", line 115, in send_raw
+    return await asyncio.wait_for(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\cdp_use\client.py", line 389, in send_raw
+    return await future
+           ^^^^^^^^^^^^
+ConnectionError: WebSocket connection closed
+
+ERROR    [BrowserSession] ❌ Navigation failed: WebSocket connection closed
+WARNING  [Agent] ❌ Result failed 1/6 times: Expected at least one handler to return a non-None result, but none did! ?▶ BrowserStateRequestEvent#2485 ✅ -> {'2820967311952.2821018348544': browser_use.browser.watchdog_base.DownloadsWatchdog.on_BrowserStateRequestEvent#8544() ✅, '2820967311952.2821018352864': browser_use.browser.watchdog_base.DOMWatchdog.on_BrowserStateRequestEvent#2864() ✅}
+WARNING  [Agent] ❌ Result failed 2/6 times: Expected at least one handler to return a non-None result, but none did! ?▶ BrowserStateRequestEvent#a12a ✅ -> {'2820967311952.2821018348544': browser_use.browser.watchdog_base.DownloadsWatchdog.on_BrowserStateRequestEvent#8544() ✅, '2820967311952.2821018352864': browser_use.browser.watchdog_base.DOMWatchdog.on_BrowserStateRequestEvent#2864() ✅}
+WARNING  [Agent] ❌ Result failed 3/6 times: Expected at least one handler to return a non-None result, but none did! ?▶ BrowserStateRequestEvent#3cc7 ✅ -> {'2820967311952.2821018348544': browser_use.browser.watchdog_base.DownloadsWatchdog.on_BrowserStateRequestEvent#8544() ✅, '2820967311952.2821018352864': browser_use.browser.watchdog_base.DOMWatchdog.on_BrowserStateRequestEvent#2864() ✅}
+WARNING  [Agent] ❌ Result failed 4/6 times: Expected at least one handler to return a non-None result, but none did! ?▶ BrowserStateRequestEvent#0701 ✅ -> {'2820967311952.2821018348544': browser_use.browser.watchdog_base.DownloadsWatchdog.on_BrowserStateRequestEvent#8544() ✅, '2820967311952.2821018352864': browser_use.browser.watchdog_base.DOMWatchdog.on_BrowserStateRequestEvent#2864() ✅}
+WARNING  [Agent] ❌ Result failed 5/6 times: Expected at least one handler to return a non-None result, but none did! ?▶ BrowserStateRequestEvent#25d4 ✅ -> {'2820967311952.2821018348544': browser_use.browser.watchdog_base.DownloadsWatchdog.on_BrowserStateRequestEvent#8544() ✅, '2820967311952.2821018352864': browser_use.browser.watchdog_base.DOMWatchdog.on_BrowserStateRequestEvent#2864() ✅}
+ERROR    [Agent] ❌ Result failed 6/6 times: Expected at least one handler to return a non-None result, but none did! ?▶ BrowserStateRequestEvent#1bf5 ✅ -> {'2820967311952.2821018348544': browser_use.browser.watchdog_base.DownloadsWatchdog.on_BrowserStateRequestEvent#8544() ✅, '2820967311952.2821018352864': browser_use.browser.watchdog_base.DOMWatchdog.on_BrowserStateRequestEvent#2864() ✅}
+ERROR    [Agent] ❌ Stopping due to 5 consecutive failures
+INFO     [Agent] 
+INFO     [Agent] Did the Agent not work as expected? Let us fix this!
+INFO     [Agent]    Open a short issue on GitHub: https://github.com/browser-use/browser-use/issues
+INFO     [BrowserSession] 📢 on_BrowserStopEvent - Calling reset() (force=True, keep_alive=None)
+INFO     [BrowserSession] ✅ Browser session reset complete
+INFO     [BrowserSession] ✅ Browser session reset complete
+Task: Open http://127.0.0.1:8765/white.html and tell me when the first bus leaves Registan.
+Steps: 1, done: False, successful: None, 18 s
+Pages visited: ['http://127.0.0.1:8765/white.html']
+Errors: ['Navigation failed: WebSocket connection closed']
+Final answer: None
+exit 0
+19:15:30

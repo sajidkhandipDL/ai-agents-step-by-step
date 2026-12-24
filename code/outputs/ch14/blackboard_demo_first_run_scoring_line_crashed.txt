@@ -1,0 +1,63 @@
+HTTP Request: GET http://127.0.0.1:9997/.well-known/agent-card.json "HTTP/1.1 200 OK"
+Successfully fetched agent card data from http://127.0.0.1:9997/.well-known/agent-card.json: {'name': 'researcher-1', 'description': 'Answers one factual question from Wikipedia and arXiv, and returns the sources it read with it.', 'supportedInterfaces': [{'url': 'http://127.0.0.1:9997', 'protocolBinding': 'JSONRPC', 'protocolVersion': '1.0'}], 'version': '7.0', 'capabilities': {'streaming': True}, 'defaultInputModes': ['text/plain'], 'defaultOutputModes': ['text/plain'], 'skills': [{'id': 'research-one', 'name': 'Research one question', 'description': 'Searches Wikipedia and arXiv for one question and answers it in two or three sentences, with every tool result it saw.', 'tags': ['research', 'wikipedia', 'arxiv', 'read-only'], 'examples': ["Who scored Uzbekistan's first goal at a FIFA World Cup?"]}]}
+HTTP Request: GET http://127.0.0.1:9996/.well-known/agent-card.json "HTTP/1.1 200 OK"
+HTTP Request: GET http://127.0.0.1:9995/.well-known/agent-card.json "HTTP/1.1 200 OK"
+Successfully fetched agent card data from http://127.0.0.1:9996/.well-known/agent-card.json: {'name': 'researcher-2', 'description': 'Answers one factual question from Wikipedia and arXiv, and returns the sources it read with it.', 'supportedInterfaces': [{'url': 'http://127.0.0.1:9996', 'protocolBinding': 'JSONRPC', 'protocolVersion': '1.0'}], 'version': '7.0', 'capabilities': {'streaming': True}, 'defaultInputModes': ['text/plain'], 'defaultOutputModes': ['text/plain'], 'skills': [{'id': 'research-one', 'name': 'Research one question', 'description': 'Searches Wikipedia and arXiv for one question and answers it in two or three sentences, with every tool result it saw.', 'tags': ['research', 'wikipedia', 'arxiv', 'read-only'], 'examples': ["Who scored Uzbekistan's first goal at a FIFA World Cup?"]}]}
+Successfully fetched agent card data from http://127.0.0.1:9995/.well-known/agent-card.json: {'name': 'researcher-3', 'description': 'Answers one factual question from Wikipedia and arXiv, and returns the sources it read with it.', 'supportedInterfaces': [{'url': 'http://127.0.0.1:9995', 'protocolBinding': 'JSONRPC', 'protocolVersion': '1.0'}], 'version': '7.0', 'capabilities': {'streaming': True}, 'defaultInputModes': ['text/plain'], 'defaultOutputModes': ['text/plain'], 'skills': [{'id': 'research-one', 'name': 'Research one question', 'description': 'Searches Wikipedia and arXiv for one question and answers it in two or three sentences, with every tool result it saw.', 'tags': ['research', 'wikipedia', 'arxiv', 'read-only'], 'examples': ["Who scored Uzbekistan's first goal at a FIFA World Cup?"]}]}
+HTTP Request: POST http://127.0.0.1:9997 "HTTP/1.1 200 OK"
+HTTP Request: POST http://127.0.0.1:9995 "HTTP/1.1 200 OK"
+HTTP Request: POST http://127.0.0.1:9996 "HTTP/1.1 200 OK"
+Plan:
+  - Has Uzbekistan ever participated in a FIFA World Cup tournament?
+  - In which FIFA World Cup match did Uzbekistan score its first goal?
+  - Who was the player who scored Uzbekistan's first goal in a FIFA World Cup match?
+
+researcher-1 (http://127.0.0.1:9997): 273 characters of answer, 1803 of evidence
+  referee: finding #2 stands
+  writer: 1 of 3 findings, waiting
+
+researcher-2 (http://127.0.0.1:9996): 345 characters of answer, 2915 of evidence
+  referee: finding #5 stands
+  writer: 2 of 3 findings, waiting
+
+researcher-3 (http://127.0.0.1:9995): 528 characters of answer, 1078 of evidence
+  referee: finding #8 stands
+  writer: 3 of 3 findings are above 0.30
+  writer: Uzbekistan has not participated in a FIFA World Cup tournament for senior men's teams, and therefore has not scored a goal in a FIFA World Cup match. The finding that Abbosbek Fayzullaev scored Uzbeki
+  failed: Uzbekistan has not participated in a FIFA World Cup tournament for senior men's teams, and therefore has not scored a goal in a FIFA World Cup match.
+  repair: NOT FOUND
+  failed: The finding that Abbosbek Fayzullaev scored Uzbekistan's first goal in a FIFA World Cup match appears to be incorrect or based on a false premise, as Uzbekistan has not qualified for or participated in the 2026 FIFA World Cup.
+  repair: NOT FOUND
+  check: kept 0, removed 2
+
+The board stopped after 7 steps.
+
+Board log:
+   write question: planner at 1.00
+   write finding: researcher-1 at 0.50
+   write evidence: researcher-1 at 1.00
+   run referee on finding#2
+   run writer on finding#2
+   write question: planner at 1.00
+   write finding: researcher-2 at 0.50
+   write evidence: researcher-2 at 1.00
+   run referee on finding#5
+   run writer on finding#5
+   write question: planner at 1.00
+   write finding: researcher-3 at 0.50
+   write evidence: researcher-3 at 1.00
+   run referee on finding#8
+   run writer on finding#8
+   write draft: writer at 0.50
+   run check on draft#10
+   write answer: check at 0.10
+
+Answer: The sources found don't support an answer.
+Removed, not supported by the sources: Uzbekistan has not participated in a FIFA World Cup tournament for senior men's teams, and therefore has not scored a goal in a FIFA World Cup match. / The finding that Abbosbek Fayzullaev scored Uzbekistan's first goal in a FIFA World Cup match appears to be incorrect or based on a false premise, as Uzbekistan has not qualified for or participated in the 2026 FIFA World Cup.
+Traceback (most recent call last):
+  File "C:\Books\ai-agents-book\code\ch14_blackboard_demo.py", line 165, in <module>
+    main(asked[0] if asked else QUESTION)
+  File "C:\Books\ai-agents-book\code\ch14_blackboard_demo.py", line 157, in main
+    print(f"\nScored against the key: {len(card['found'])} of "
+                                           ~~~~^^^^^^^^^
+KeyError: 'found'

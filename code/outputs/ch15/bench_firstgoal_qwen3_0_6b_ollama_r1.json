@@ -1,0 +1,79 @@
+{
+ "model": "qwen3:0.6b",
+ "wire": "ollama",
+ "port": 11434,
+ "think": "false",
+ "question_key": "firstgoal",
+ "question": "Who scored Uzbekistan's first goal at a FIFA World Cup?",
+ "cold": true,
+ "tag": "r1",
+ "answer": "The article you used is from the 2026 FIFA World Cup Group J: Group J of the 2026 FIFA World Cup. It mentions that the first goal was scored by Lionel Messi in the final match.",
+ "wall_seconds": 3.5745344000170007,
+ "steps": [
+  {
+   "step": 1,
+   "usage": {
+    "prompt_tokens": 401,
+    "output_tokens": 36,
+    "seconds": 2.1482919,
+    "load_seconds": 1.953884,
+    "prompt_seconds": 0.067744,
+    "write_seconds": 0.120637,
+    "prompt_per_second": 5919.343410486537,
+    "write_per_second": 298.41590888367585
+   },
+   "content": "",
+   "calls": [
+    {
+     "name": "wikipedia_search",
+     "known_tool": true,
+     "arguments_is_object": true,
+     "required_argument": "query",
+     "has_required": true,
+     "required_is_text": true,
+     "arguments": {
+      "query": "Uzbekistan's first goal at a FIFA World Cup"
+     },
+     "usable": true
+    }
+   ],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false,
+   "loaded": [
+    {
+     "name": "qwen3:0.6b",
+     "size": 930401484,
+     "size_vram": 930401484,
+     "context": 4096
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "usage": {
+    "prompt_tokens": 938,
+    "output_tokens": 48,
+    "seconds": 0.2223051,
+    "load_seconds": 0.0057625,
+    "prompt_seconds": 0.042111,
+    "write_seconds": 0.168297,
+    "prompt_per_second": 22274.465104129562,
+    "write_per_second": 285.21007504590096
+   },
+   "content": "The article you used is from the 2026 FIFA World Cup Group J: Group J of the 2026 FIFA World Cup. It mentions that the first goal was scored by Lionel Messi in the final match.",
+   "calls": [],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  }
+ ],
+ "tool_calls_attempted": 1,
+ "tool_calls_usable": 1,
+ "after": [
+  {
+   "name": "qwen3:0.6b",
+   "size": 930401484,
+   "size_vram": 930401484,
+   "context": 4096
+  }
+ ]
+}

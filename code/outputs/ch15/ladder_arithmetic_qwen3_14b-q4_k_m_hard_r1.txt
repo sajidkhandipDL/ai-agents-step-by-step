@@ -1,0 +1,14 @@
+$ -X utf8 ch15_bench.py --model qwen3:14b-q4_K_M --question arithmetic --tag r1 --cold --think false --tools hard
+model: qwen3:14b-q4_K_M  wire: ollama  port: 11434  think: false  tools: hard  question: arithmetic
+Question: What is 30000 * 0.0002057 * 11838.92?
+step 1: read 534 tokens, wrote 57, 13.3 s
+  tool call: {"name": "compute", "arguments": {"round_to": 2, "show_steps": true, "expression": "30000 * 0.0002057 * 11838.92"}}
+  usable: True
+  tool result: 30000 * 0.0002057 * 11838.92 = 73057.97532, rounded to 2 places: 73,057.98 ...
+step 2: read 656 tokens, wrote 44, 0.9 s
+Answer: The result of 30000 * 0.0002057 * 11838.92 is approximately 73,057.98.
+wall: 14.2 s  steps: 2
+tool calls: 1 attempted, 1 usable; push-backs: 0
+wrote outputs\ch15\bench_arithmetic_qwen3_14b_q4_k_m_ollama_hard_r1.json
+
+exit: 0  batch seconds: 18.4

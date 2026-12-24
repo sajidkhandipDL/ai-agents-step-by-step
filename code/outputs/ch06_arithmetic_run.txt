@@ -1,0 +1,16 @@
+What is 1302 * 0.10 + 151 * 0.50? (exact 205.7)
+   in its head: 205.7
+   with calculate: 80.2  WRONG   sent: 1302 * 0.10 + 151 * 0-50
+What is 0.9 to the power of 20? (exact 0.121577)
+   in its head: 0.1216
+   with calculate: 0.12157665459056935   sent: 0.9 ** 20
+What is 30000 * 0.0002057 * 11838.92? (exact 73058)
+   in its head: 7400.0  WRONG
+   with calculate: 73057.98   sent: 30000 * 0.0002057 * 11838.92
+What is (807 - 283) / 1302 * 100? (exact 40.2458)
+   in its head: 40.24
+   with calculate: 40.25   sent: (807 - 283) / 1302 * 100
+What is 2016 - 1966? (exact 50)
+   in its head: 50.0
+   with calculate: 50.0   sent: 2016 - 1966
+Right: in its head 4 of 5, with calculate 4 of 5

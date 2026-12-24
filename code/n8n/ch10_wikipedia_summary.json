@@ -1,0 +1,102 @@
+{
+ "name": "Ch10 Wikipedia summary",
+ "nodes": [
+  {
+   "parameters": {},
+   "id": "a1",
+   "name": "When clicking 'Execute workflow'",
+   "type": "n8n-nodes-base.manualTrigger",
+   "typeVersion": 1,
+   "position": [
+    0,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Tashkent",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "User-Agent",
+       "value": "AIAgentsStepByStep/0.1 (book example code)"
+      }
+     ]
+    },
+    "options": {}
+   },
+   "id": "a2",
+   "name": "Get Wikipedia summary",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.5,
+   "position": [
+    220,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "mode": "manual",
+    "assignments": {
+     "assignments": [
+      {
+       "id": "f1",
+       "name": "title",
+       "value": "={{ $json.title }}",
+       "type": "string"
+      },
+      {
+       "id": "f2",
+       "name": "description",
+       "value": "={{ $json.description }}",
+       "type": "string"
+      },
+      {
+       "id": "f3",
+       "name": "summary",
+       "value": "={{ $json.extract }}",
+       "type": "string"
+      }
+     ]
+    },
+    "options": {}
+   },
+   "id": "a3",
+   "name": "Keep three fields",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.5,
+   "position": [
+    440,
+    0
+   ]
+  }
+ ],
+ "connections": {
+  "When clicking 'Execute workflow'": {
+   "main": [
+    [
+     {
+      "node": "Get Wikipedia summary",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Wikipedia summary": {
+   "main": [
+    [
+     {
+      "node": "Keep three fields",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1"
+ }
+}

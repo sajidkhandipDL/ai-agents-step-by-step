@@ -1,0 +1,71 @@
+--- open_page {'url': 'https://cbu.uz/en/arkhiv-kursov-valyut/'}: 2,310 characters, 913 tokens
+Title: Archives of Exchange Rates - The Central Bank of the Republic of Uzbekistan
+URL: https://cbu.uz/en/arkhiv-kursov-valyut/
+Text, characters 0 to 1,951 of 10,983:
+O’zbekcha
+Ўзбекча
+На русском
+In english
+Main office of the Central Bank
+Call center
+18-00
+Helpline
+(+998 71) 200-00-44
+ABOUT THE BANK
+MONETARY POLICY
+FINАNСIАL STABILITY
+RESEARCH
+PAYMENT SYSTEMS
+CREDIT ORGANIZATIONS
+STATISTICS
+LEGISLATION
+OPEN DATA
+...
+Home
+Archives of Exchange Rates
+Archives of Exchange Rates
+Archives of Exchange Rates
+The dynamics of exchange rates
+Exchange rates informer
+Statement about exchange rates
+For webmasters
+XML format
+CSV format
+JSON format
+XLS
+You can download an archive of exchange rates for the selected period, XLS
+Select period (no more than one month)
+All
+Download
+Exchange rates on 27 October 2026
+October
+2026
+SUN | MON | TUE | WED | THU | FRI | SAT
+SUN: 27; MON: 28; TUE: 29; WED: 30; THU: 1; FRI: 2; SAT: 3
+SUN: 4; MON: 5; TUE: 6; WED: 7; THU: 8; FRI: 9; SAT: 10
+SUN: 11; MON: 12; TUE: 13; WED: 14; THU: 15; FRI: 16; SAT: 17
+SUN: 18; MON: 19; TUE: 20; WED: 21; THU: 22; FRI: 23; SAT: 24
+SUN: 25; MON: 26; TUE: 27; WED: 28; THU: 29; FRI: 30; SAT: 31
+The Сentral Bank of the Republic Uzbekistan fixed the following rates of the foreign currencies to sum since 27 October 2026 to conduct bookkeeping, statistical and other statements on currency transactions as well as calculations of customs and other obligatory payments.
+Rates are fixed without obligations of the Central bank of Republic Uzbekistan to buy or sell currency at the given rate.
+Currencies | Symbol code | Number code | Change | Exchange rate
+Currencies: 1 US Dollar; Symbol code: USD; Number code: 840; Change: +23.04; Exchange rate: 11861.96
+Currencies: 1 Euro; Symbol code: EUR; Number code: 978; Change: +29.34; Exchange rate: 13278.28
+Currencies: 1 Russian Ruble; Symbol code: RUB; Number code: 643; Change: +0.08; Exchange rate: 147.13
+Currencies: 1 Pound Sterling; Symbol code: GBP; Number code: 826; Change: +4.7; Exchange rate: 15833.34
+Currencies: 1 Japan Yen; Symbol code: JPY; Number code: 392; Change: -0.11; Exchange rate: 75.35
+Links, the first 10 of 215:
+[1] On
+[2] O’zbekcha
+[3] Ўзбекча
+[4] На русском
+[5] In english
+[6] (+998 71) 200-00-44
+[7] ABOUT THE BANK
+[8] MONETARY POLICY
+[9] FINАNСIАL STABILITY
+[10] RESEARCH
+--- find_text {'text': 'US Dollar'}: 426 characters, 146 tokens
+At character 1,466: ... bank of Republic Uzbekistan to buy or sell currency at the given rate. Currencies | Symbol code | Number code | Change | Exchange rate Currencies: 1 US Dollar; Symbol code: USD; Number code: 840; Change: +23.04; Exchange rate: 11861.96 Currencies: 1 Euro; Symbol code: EUR; Number code: 978; Change: +29.34; Exchange rate: 13278.28 Currencies: 1 Russian Ruble; Symbol code: RUB; Number code: 643; Ch...
+--- open_page {'url': 'https://example.com/'}: 76 characters, 28 tokens
+Error: this browser only opens pages on en.wikipedia.org, cbu.uz, 127.0.0.1.

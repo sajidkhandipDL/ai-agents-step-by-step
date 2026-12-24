@@ -1,0 +1,5 @@
+1302 * 0.10 + 151 * 0.50   -> 205.70000000000002
+0.9 ** 20                  -> 0.12157665459056935
+0.9^20                     -> Error: only numbers and + - * / ** ( ) are allowed. Expression received: 0.9^20
+1/0                        -> Error: division by zero. Expression received: 1/0
+__import__("os")           -> Error: only numbers and + - * / ** ( ) are allowed. Expression received: __import__("os")

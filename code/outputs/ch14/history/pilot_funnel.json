@@ -1,0 +1,36 @@
+[
+ {
+  "planned": 0,
+  "plan": [],
+  "researchers_used": 0,
+  "evidence_chars": 0,
+  "answer_chars": 0,
+  "draft_chars": 302,
+  "final_chars": 235,
+  "removed": 2,
+  "repairs_not_found": 1,
+  "question": "firstgoal",
+  "side": "solo",
+  "repeat": 1,
+  "right": true,
+  "prompt_tokens": 12496
+ },
+ {
+  "planned": 1,
+  "plan": [
+   "When did Uzbekistan first participate in a FIFA World Cup?"
+  ],
+  "researchers_used": 1,
+  "evidence_chars": 1803,
+  "answer_chars": 489,
+  "draft_chars": 174,
+  "final_chars": 42,
+  "removed": 2,
+  "repairs_not_found": 2,
+  "question": "firstgoal",
+  "side": "team",
+  "repeat": 1,
+  "right": false,
+  "prompt_tokens": 3165
+ }
+]

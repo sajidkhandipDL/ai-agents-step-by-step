@@ -1,0 +1,16 @@
+crewai 1.15.41, in C:\Books\ai-agents-book\.venv-ch14
+
+1. The keyword that looks like an off switch
+   Crew(telemetry=False) raised nothing
+   hasattr(crew, 'telemetry') = False
+   so the keyword is accepted and dropped
+
+2. The environment variable, set before the process starts
+   CREWAI_DISABLE_TELEMETRY=true:
+   Telemetry().ready = False
+   the variable unset:
+   Telemetry().ready = True
+
+3. The same variable, set after CrewAI is imported
+   after setting it and reloading the module, ready = True
+   so the variable has to be set before the process starts

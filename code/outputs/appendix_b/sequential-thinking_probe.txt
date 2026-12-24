@@ -1,0 +1,21 @@
+Sequential Thinking MCP Server running on stdio
+
+┌───────────────────────────────────────────┐
+│ 💭 Thought 1/2                            │
+├───────────────────────────────────────────┤
+│ Count the servers that need no account.   │
+└───────────────────────────────────────────┘
+server: sequential-thinking-server 2.1.1
+start and handshake: 2.64 s
+tools (1):
+  sequentialthinking: A detailed tool for dynamic and reflective problem-solving t
+call: sequentialthinking {'thought': 'Count the servers that need no account.', 'thoughtNumber': 1, 'totalThoughts': 2, 'nextThoughtNeeded': True}
+took: 0.05 s
+result:
+  {
+    "thoughtNumber": 1,
+    "totalThoughts": 2,
+    "nextThoughtNeeded": true,
+    "branches": [],
+    "thoughtHistoryLength": 1
+  }

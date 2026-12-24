@@ -1,0 +1,4 @@
+PS> python -m skills_ref.cli validate ch10_skills_p1/skills/glossary-entry
+Valid skill: ch10_skills_p1\skills\glossary-entry
+(exit 0)
+

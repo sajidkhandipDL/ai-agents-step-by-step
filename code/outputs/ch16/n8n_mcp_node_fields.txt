@@ -1,0 +1,21 @@
+node: mcpClientTool
+node versions: 1, 1.1, 1.2, 1.3, 1.4  default: 1.4
+credential types: httpBearerAuth, httpHeaderAuth, mcpOAuth2Api, httpMultipleHeadersAuth
+  notice | notice | default "" 
+  sseEndpoint | string | default "" 
+    shown for node versions [1]
+  endpointUrl | string | default "" 
+    shown for node versions [{"_cnd":{"gte":1.1}}]
+  serverTransport | options | default "sse" | choices httpStreamable, sse
+    shown for node versions [1.1]
+  serverTransport | options | default "httpStreamable" | choices httpStreamable, sse
+    shown for node versions [{"_cnd":{"gte":1.2}}]
+  authentication | options | default "none" | choices bearerAuth, headerAuth, none
+    shown for node versions [{"_cnd":{"lt":1.2}}]
+  authentication | options | default "none" | choices bearerAuth, headerAuth, mcpOAuth2Api, multipleHeadersAuth, none
+    shown for node versions [{"_cnd":{"gte":1.2}}]
+  credentials | credentials | default "" 
+  include | options | default "all" | choices all, selected, except
+  includeTools | multiOptions | default [] 
+  excludeTools | multiOptions | default [] 
+  options | collection | default {} 

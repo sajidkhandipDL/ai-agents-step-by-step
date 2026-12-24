@@ -1,0 +1,4 @@
+0.562  trip.txt: Lunch is included on both days. Dinner is not, so bring some cash.
+0.540  trip.txt: The bus to Samarkand leaves from the north gate at 6:30 on Friday morn
+0.506  trip.txt: Rooms are shared by two people. Tell Malika before Wednesday if you wa
+Answer: The notes don't say.

@@ -1,0 +1,19 @@
+HTTP Request: GET https://modelcontextprotocol.io/robots.txt "HTTP/1.1 200 OK"
+HTTP Request: GET https://modelcontextprotocol.io/llms.txt "HTTP/1.1 200 OK"
+server: mcp-fetch 2026.11.11
+start and handshake: 0.83 s
+tools (1):
+  fetch: Fetches a URL from the internet and optionally extracts its 
+call: fetch {'url': 'https://modelcontextprotocol.io/llms.txt', 'max_length': 400}
+took: 1.16 s
+result:
+  Content type text/plain; charset=utf-8 cannot be simplified to markdown,
+  Contents of https://modelcontextprotocol.io/llms.txt:
+  # Model Context Protocol
+  
+  - [What is the Model Context Protocol (MCP)?](https://modelcontextprotoc
+  - [Architecture overview](https://modelcontextprotocol.io/docs/2026-07-2
+  - [Understanding MCP servers](https://modelcontextprotocol.io/docs/2026-
+  - [Understanding MCP clients](https://modelcontextpro
+  
+  <error>Content truncated. Call the fetch tool with a start_index of 400 

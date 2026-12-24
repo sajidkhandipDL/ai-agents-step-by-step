@@ -1,0 +1,11 @@
+# Trying an older regex wheel, because 2026.11.18 (built today) was blocked
+== regex==2026.11.15
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: C:\Users\<name>\appendix_b\venv\Scripts\python.exe -m pip install --upgrade pip
+imported ok 2026.11.15
+== regex==2026.9.3
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: C:\Users\<name>\appendix_b\venv\Scripts\python.exe -m pip install --upgrade pip
+imported ok 2026.9.3

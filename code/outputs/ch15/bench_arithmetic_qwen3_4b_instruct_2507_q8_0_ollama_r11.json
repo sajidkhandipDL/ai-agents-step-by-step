@@ -1,0 +1,83 @@
+{
+ "model": "qwen3:4b-instruct-2507-q8_0",
+ "wire": "ollama",
+ "port": 11434,
+ "think": "unset",
+ "tools": "easy",
+ "question_key": "arithmetic",
+ "question": "What is 30000 * 0.0002057 * 11838.92?",
+ "cold": true,
+ "tag": "r11",
+ "answer": "The result of $ 30000 \\times 0.0002057 \\times 11838.92 $ is 73,057.97532.",
+ "wall_seconds": 8.551417200011201,
+ "steps": [
+  {
+   "step": 1,
+   "usage": {
+    "prompt_tokens": 467,
+    "output_tokens": 44,
+    "seconds": 8.0465433,
+    "load_seconds": 7.5261996,
+    "prompt_seconds": 0.095711,
+    "write_seconds": 0.417586,
+    "prompt_per_second": 4879.271975008097,
+    "write_per_second": 105.36751711024795
+   },
+   "content": "",
+   "calls": [
+    {
+     "name": "calculate",
+     "known_tool": true,
+     "arguments_is_object": true,
+     "required_arguments": [
+      "expression"
+     ],
+     "missing": [],
+     "wrong_type": [],
+     "arguments": {
+      "expression": "30000 * 0.0002057 * 11838.92"
+     },
+     "usable": true,
+     "id": "mUPl90GJvYgh9J3Sv8EJyfP0rdiuSWa0"
+    }
+   ],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false,
+   "loaded": [
+    {
+     "name": "qwen3:4b-instruct-2507-q8_0",
+     "size": 4963371580,
+     "size_vram": 4963371580,
+     "context": 4096
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "usage": {
+    "prompt_tokens": 535,
+    "output_tokens": 50,
+    "seconds": 0.5021666,
+    "load_seconds": 0.0040686,
+    "prompt_seconds": 0.016027999,
+    "write_seconds": 0.474621,
+    "prompt_per_second": 33379.08868100129,
+    "write_per_second": 105.34721388223446
+   },
+   "content": "The result of $ 30000 \\times 0.0002057 \\times 11838.92 $ is 73,057.97532.",
+   "calls": [],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  }
+ ],
+ "tool_calls_attempted": 1,
+ "tool_calls_usable": 1,
+ "after": [
+  {
+   "name": "qwen3:4b-instruct-2507-q8_0",
+   "size": 4963371580,
+   "size_vram": 4963371580,
+   "context": 4096
+  }
+ ]
+}

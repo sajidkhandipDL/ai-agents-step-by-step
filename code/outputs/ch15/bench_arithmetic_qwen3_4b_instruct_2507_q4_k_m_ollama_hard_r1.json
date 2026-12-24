@@ -1,0 +1,86 @@
+{
+ "model": "qwen3:4b-instruct-2507-q4_K_M",
+ "wire": "ollama",
+ "port": 11434,
+ "think": "unset",
+ "tools": "hard",
+ "question_key": "arithmetic",
+ "question": "What is 30000 * 0.0002057 * 11838.92?",
+ "cold": true,
+ "tag": "r1",
+ "answer": "The result of $ 30000 \\times 0.0002057 \\times 11838.92 $ is 73,057.98 when rounded to two decimal places.",
+ "wall_seconds": 5.893183000036515,
+ "steps": [
+  {
+   "step": 1,
+   "usage": {
+    "prompt_tokens": 638,
+    "output_tokens": 57,
+    "seconds": 5.4582406,
+    "load_seconds": 4.9018924,
+    "prompt_seconds": 0.134912,
+    "write_seconds": 0.413137,
+    "prompt_per_second": 4729.00853889943,
+    "write_per_second": 137.96876096791138
+   },
+   "content": "",
+   "calls": [
+    {
+     "name": "compute",
+     "known_tool": true,
+     "arguments_is_object": true,
+     "required_arguments": [
+      "expression",
+      "round_to",
+      "show_steps"
+     ],
+     "missing": [],
+     "wrong_type": [],
+     "arguments": {
+      "expression": "30000 * 0.0002057 * 11838.92",
+      "round_to": 2,
+      "show_steps": true
+     },
+     "usable": true
+    }
+   ],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false,
+   "loaded": [
+    {
+     "name": "qwen3:4b-instruct-2507-q4_K_M",
+     "size": 3180247121,
+     "size_vram": 3180247121,
+     "context": 4096
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "usage": {
+    "prompt_tokens": 764,
+    "output_tokens": 53,
+    "seconds": 0.4268716,
+    "load_seconds": 0.0036406,
+    "prompt_seconds": 0.026923,
+    "write_seconds": 0.387975,
+    "prompt_per_second": 28377.22393492553,
+    "write_per_second": 136.60674012500806
+   },
+   "content": "The result of $ 30000 \\times 0.0002057 \\times 11838.92 $ is 73,057.98 when rounded to two decimal places.",
+   "calls": [],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  }
+ ],
+ "tool_calls_attempted": 1,
+ "tool_calls_usable": 1,
+ "after": [
+  {
+   "name": "qwen3:4b-instruct-2507-q4_K_M",
+   "size": 3180247121,
+   "size_vram": 3180247121,
+   "context": 4096
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+97 arms on Ollama's wire under outputs\ch15, over 8 tags and 7 distinct models. 8 arms left out: other wires, and the smoke test
+
+WHAT EACH RUNG COSTS TO LOAD AND TO RUN
+Cold start, num_ctx 4096, temperature 0, seed 42. Memory is what Ollama's
+/api/ps reports; every row had it all in video memory.
+model                          arms    MiB   load s   prompt t/s   write t/s
+qwen3:0.6b                       14    887 1.89-2.00    3467-7058 277.5-303.5
+qwen3:1.7b                       14   1628 2.95-3.45    4579-5487 222.3-231.1
+qwen3:4b-instruct-2507-q4_K_M    15   3033 4.72-5.88    2610-4837 134.5-139.6
+qwen3:8b-q4_K_M                  12   5328 6.72-7.16    2147-2466   92.2-97.3
+qwen3:14b-q4_K_M                 12   9209 11.72-13.02    1323-1540   56.1-57.5
+qwen3:4b-instruct-2507-q8_0      15   4733 7.17-7.80    4879-5789 103.8-107.9
+qwen3:4b-instruct-2507-fp16      13   8330 11.74-13.50     985-1104   61.7-64.1
+qwen3:4b-instruct                 2   3033 4.44-4.69    4316-4475 137.3-137.7
+
+CAN IT FILL IN THE FORM? usable tool calls of attempted
+easy: Chapter 6's three tools, one string argument each.
+hard: ch15_hard_tools.py, the same three asking three or four required arguments.
+model                               easy      hard   arguments left out of the hard calls
+qwen3:0.6b                           8/8      0/21   results x18, extracts x18, show_steps x3
+qwen3:1.7b                           8/8       6/9   extracts x3
+qwen3:4b-instruct-2507-q4_K_M        9/9       6/6   none
+qwen3:8b-q4_K_M                      6/6       6/6   none
+qwen3:14b-q4_K_M                     6/6       6/6   none
+qwen3:4b-instruct-2507-q8_0          9/9       6/6   none
+qwen3:4b-instruct-2507-fp16          7/7       6/6   none
+qwen3:4b-instruct                    2/2         -   not run on this schema

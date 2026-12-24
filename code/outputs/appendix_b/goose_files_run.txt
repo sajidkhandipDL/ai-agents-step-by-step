@@ -1,0 +1,29 @@
+
+    __( O)>  ● new session · ollama qwen3:4b-instruct
+   \____)    20261118_3 · C:\Users\<name>\appendix_b
+     L L     goose is ready
+
+  ────────────────────────────────────────
+  ▸ list_allowed_directories files
+
+Allowed directories:
+C:\Users\<name>\appendix_b\sandbox
+  ────────────────────────────────────────
+  ▸ read_text_file files
+    path: C:\Users\<name>\appendix_b\sandbox\notes.md
+
+# Reading list for the connector appendix
+
+- MCP specification, revision 2026-07-28
+- The seven reference servers in modelcontextprotocol/servers
+- goose extensions, n8n MCP Client Tool
+The bullet points in the `notes.md` file are:
+
+- MCP specification, revision 2026-07-28
+- The seven reference servers in modelcontextprotocol/servers
+- goose extensions, n8n MCP Client Tool
+
+Stats:
+  Time to first token: 0.07s
+  Tokens/sec: 105.26
+  Output tokens: 52

@@ -1,0 +1,31 @@
+{
+ "question": "firstgoal",
+ "tools": "hard",
+ "ladder": [
+  "qwen3:0.6b"
+ ],
+ "arm": "always1",
+ "tag": "r1",
+ "answered_by": null,
+ "answer": "Stopped after 6 steps without an answer.",
+ "rungs_run": 1,
+ "prompt_tokens_total": 4057,
+ "wall_seconds": 7.6,
+ "tried": [
+  {
+   "model": "qwen3:0.6b",
+   "answer": "Stopped after 6 steps without an answer.",
+   "prompt_tokens": 4057,
+   "output_tokens": 321,
+   "model_seconds": 3.5,
+   "wall_seconds": 3.6,
+   "steps": 6,
+   "usable_calls": 0,
+   "attempted_calls": 6,
+   "no_usable_call": true,
+   "never_called_a_tool": false,
+   "out_of_steps": true,
+   "escalate": true
+  }
+ ]
+}

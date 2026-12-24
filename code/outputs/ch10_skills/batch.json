@@ -1,0 +1,429 @@
+[
+ {
+  "arm": "A",
+  "id": "U1",
+  "fits": "uzbek-2026-spelling",
+  "loaded": [],
+  "tools": [
+   "to_new_alphabet"
+  ],
+  "max_prompt_tokens": 333,
+  "format": false,
+  "answer": "From 2027, \"Toshkent\" and \"Chirchiq\" will be spelled as \"Toşkent Çirçiq\" in the new Uzbek alphabet."
+ },
+ {
+  "arm": "A",
+  "id": "U2",
+  "fits": "uzbek-2026-spelling",
+  "loaded": [],
+  "tools": [
+   "to_new_alphabet",
+   "to_new_alphabet"
+  ],
+  "max_prompt_tokens": 360,
+  "format": false,
+  "answer": "With Uzbekistan's new alphabet, \"Shahrisabz\" becomes \"Şahrisabz\" and \"G'ijduvon\" becomes \"Ğijduvon\"."
+ },
+ {
+  "arm": "A",
+  "id": "U3",
+  "fits": "uzbek-2026-spelling",
+  "loaded": [],
+  "tools": [
+   "to_new_alphabet"
+  ],
+  "max_prompt_tokens": 323,
+  "format": false,
+  "answer": "After April 2027, \"O'zbekiston\" on road signs will appear as \"Özbekiston\" due to the new Uzbek alphabet introduced on October 21, 2026. This change replaces the old \"O'\" with \"Ö\" as part of the updated Latin alphabet."
+ },
+ {
+  "arm": "A",
+  "id": "U4",
+  "fits": "uzbek-2026-spelling",
+  "loaded": [],
+  "tools": [
+   "to_new_alphabet"
+  ],
+  "max_prompt_tokens": 329,
+  "format": false,
+  "answer": "Qaşqadaryo Çimboy has been spelled using the new Uzbek alphabet."
+ },
+ {
+  "arm": "B",
+  "id": "U1",
+  "fits": "uzbek-2026-spelling",
+  "loaded": [],
+  "tools": [
+   "to_new_alphabet"
+  ],
+  "max_prompt_tokens": 1137,
+  "format": false,
+  "answer": "From 2027, using the new Uzbek alphabet introduced by law on October 21, 2026:\n\n- **Toshkent** will be spelled as **Toşkent**  \n- **Chirchiq** will be spelled as **Çirçiq**\n\nThis follows the updated spelling rules:  \n- \"Oʻ\" becomes \"Ö\"  \n- \"Gʻ\" becomes \"Ğ\"  \n- \"Sh\" becomes \"Ş\"  \n- \"Ch\" becomes \"Ç\"  \n\nSo, both names are correctly adapted to the new Latin alphabet."
+ },
+ {
+  "arm": "B",
+  "id": "U2",
+  "fits": "uzbek-2026-spelling",
+  "loaded": [],
+  "tools": [
+   "to_new_alphabet"
+  ],
+  "max_prompt_tokens": 1139,
+  "format": false,
+  "answer": "Shahrisabz and G'ijduvon written with Uzbekistan's new letters are: **Şahrisabz and Ğijduvon**."
+ },
+ {
+  "arm": "B",
+  "id": "U3",
+  "fits": "uzbek-2026-spelling",
+  "loaded": [
+   "uzbek-2026-spelling"
+  ],
+  "tools": [],
+  "max_prompt_tokens": 1262,
+  "format": false,
+  "answer": "Oʻzbekiston (Ozbekiston)\n\nSpelling: the alphabet law of October 21, 2026, in force from April 22, 2027."
+ },
+ {
+  "arm": "B",
+  "id": "U4",
+  "fits": "uzbek-2026-spelling",
+  "loaded": [],
+  "tools": [
+   "to_new_alphabet"
+  ],
+  "max_prompt_tokens": 1131,
+  "format": false,
+  "answer": "Qaşqadaryo Çimboy is now spelled using the new Uzbek alphabet as per the law enacted on October 21, 2026. The changes applied are:\n\n- \"Q\" remains as \"Q\"  \n- \"a\" stays as \"a\"  \n- \"ş\" is replaced with \"ş\" (already correct in the new alphabet)  \n- \"c\" becomes \"ç\"  \n- \"h\" stays as \"h\"  \n- \"b\" stays as \"b\"  \n\nThus, **Qashqadaryo** becomes **Qaşqadaryo** and **Chimboy** becomes **Çimboy**.  \n\n✅ Final result: **Qaşqadaryo Çimboy**."
+ },
+ {
+  "arm": "B",
+  "id": "Y1",
+  "fits": "yt-package",
+  "loaded": [
+   "yt-package"
+  ],
+  "tools": [],
+  "max_prompt_tokens": 1597,
+  "format": false,
+  "answer": "Here are three title-and-thumbnail suggestions for your video about the Tashkent metro, crafted to meet YouTube’s packaging rules and maximize click-through rate (CTR):\n\n---\n\n**1.**  \n**Title:** *Tashkent Metro: The Hidden Heart of Uzbekistan*  \n**Thumbnail Text:** Hidden Heart | Tashkent Metro  \n\n*Why it works:* \"Hidden Heart\" is a strong, evocative phrase that stands out on the feed. It implies mystery and value, while \"Tashkent Metro\" anchors it in place. The title is 60 characters, and the thumbnail uses two distinct concepts—no repetition—while staying under three words.*\n\n---\n\n**2.**  \n**Title:** *Tashkent Metro: How It Shapes the City*  \n**Thumbnail Text:** Shapes the City | Metro Map  \n\n*Why it works:* \"Shapes the City\" is a powerful, action-driven phrase that speaks to urban development. The thumbnail includes a visual cue (\"Metro Map\") that aligns with the content. The title is concise and includes a clear benefit, while the thumbnail avoids repeating the title.*\n\n---\n\n**3.**  \n**Title:** *Tashkent Metro: A Journey Through the City*  \n**Thumbnail Text:** Journey Through | Tashkent  \n\n*Why it works:* \"Journey Through\" creates a narrative feel, inviting viewers to follow along. The thumbnail is simple and focused, with \"Tashkent\" as a clear geographic anchor. The title is under 60 characters and avoids overused adjectives.*\n\n---\n\n**Ship it, or change it?** 🚀"
+ },
+ {
+  "arm": "B",
+  "id": "Y2",
+  "fits": "yt-chapters",
+  "loaded": [],
+  "tools": [],
+  "max_prompt_tokens": 1088,
+  "format": false,
+  "answer": "I'll help you create chapter timestamps for your 12-minute video about Samarkand. To do this accurately, I'll need the transcript of your video content. \n\nCould you please provide the transcript of your video? This will allow me to identify natural section breaks and create chapter timestamps that match the content flow of your video about Samarkand.\n\nOnce I have the transcript, I can create YouTube chapters that are properly formatted and will render correctly on YouTube."
+ },
+ {
+  "arm": "B",
+  "id": "Y3",
+  "fits": "yt-plan",
+  "loaded": [
+   "yt-plan"
+  ],
+  "tools": [],
+  "max_prompt_tokens": 1565,
+  "format": false,
+  "answer": "Sure! Here's your tailored YouTube upload plan for next week, based on your six free hours and the principles of a realistic, sustainable schedule.\n\n---\n\n### 📅 Weekly Upload Plan (Next Week)\n\n| Day       | Format          | Working Title                          | Promise (One Sentence)                                  | What Already Exists                     |\n|-----------|------------------|----------------------------------------|---------------------------------------------------------|----------------------------------------|\n| Monday    | Long Video       | \"How to Start a YouTube Channel in 2026\" | Learn the 5-step process to launch your first video.     | None (new concept)                    |\n| Tuesday   | Short (Repurposed) | \"Why Your First Video Failed (And How to Fix It)\" | A quick fix for common mistakes in new creators.        | Clip from Monday’s video (existing)   |\n| Wednesday | Short (Repurposed) | \"3 Tools I Use to Edit Videos\"        | See the tools that help creators save time.             | Clip from Monday’s video (existing)   |\n| Thursday  | Short (Repurposed) | \"My First 100 Subscribers\"           | A real story of growth and what worked.                 | Clip from Monday’s video (existing)   |\n| Friday    | Cheap One        | \"Reply to My Most Popular Comment\"   | A fun, real-time reaction to a viewer’s question.       | Existing comment thread (from last week) |\n| Saturday  | Break (No upload) | —                                    | Rest day. Recharge and prep for next week.              | —                                     |\n\n---\n\n### ⏱️ Time Breakdown\n- **Total Hours Required**: 6 hours  \n  - Monday (Long Video): 3 hours  \n  - Tuesday–Thursday (Shorts): 1 hour each (3 hours total)  \n  - Friday (Cheap One): 1 hour  \n  - Saturday: 0 hours (rest day)  \n\n✅ This plan fits your 6-hour limit and avoids overcommitting.  \n❌ If the week goes wrong, **drop the Friday \"cheap one\"** — it’s the least valuable and can be replaced with a follow-up to a comment or a quick poll.\n\n---\n\n### 🚪 Final Gate  \n**Ship it, or change it?**  \n\nLet me know if you'd like to adjust the titles, add a specific niche, or refine the voice to match your existing content style.  \n\nWould you like me to generate a script for the Monday long video next? 🚀"
+ },
+ {
+  "arm": "B",
+  "id": "Y4",
+  "fits": "yt-script",
+  "loaded": [
+   "yt-script"
+  ],
+  "tools": [],
+  "max_prompt_tokens": 1704,
+  "format": false,
+  "answer": "**Hook Options (Scored):**\n\n1. *\"Imagine walking through the heart of Samarkand and seeing the Registan Square—where history, culture, and beauty collide. This is the most magical place in Uzbekistan.\"*  \n   **Score: 9.8/10**  \n   *Why it works:* It creates vivid imagery, promises emotional engagement, and directly ties to the viewer’s curiosity about a legendary location.\n\n2. *\"What if I told you that one square in Uzbekistan holds over 1,000 years of history—and it’s still standing today? That’s the Registan.\"*  \n   **Score: 9.5/10**  \n   *Why it works:* It uses a bold claim to spark interest, leverages historical depth, and positions the Registan as a unique, timeless landmark.\n\n**Winning Hook Formula:** *The Bold Claim*  \n*Why it fits:* The hook starts with a surprising, factual assertion (\"over 1,000 years of history\") that immediately grabs attention and sets up the video’s core value.\n\n---\n\n**Script (Opening Lines – 0:00 to 0:45):**\n\n[ON SCREEN: Aerial drone shot of the Registan Square at golden hour, with soft ambient music]  \n**Voice (calm, awe-filled):**  \n\"What if I told you that one square in Uzbekistan holds over 1,000 years of history—and it’s still standing today? That’s the Registan.\"\n\n[ON SCREEN: Close-up of a traditional madrasa building, with text overlay: \"The Registan Square – Samarkand\"]  \n**Voice:**  \n\"Built in the 15th century, the Registan is not just a square—it’s a living museum of Islamic architecture, art, and culture. It’s where scholars once gathered, where poetry was recited, and where the world first saw the beauty of Persian design.\"\n\n[ON SCREEN: Quick cuts of intricate tile work, domes, and carved details]  \n**Voice:**  \n\"Each building here is a masterpiece—crafted with hand-painted tiles, soaring domes, and geometric patterns that still inspire architects today.\"\n\n[ON SCREEN: A person walking through the square, looking in awe]  \n**Voice:**  \n\"So today, we’re going deep into the history, the design, and the stories behind the Registan. You’ll see how this ancient square shaped the soul of Uzbekistan—and why it’s still one of the most powerful symbols of cultural heritage in the world.\"\n\n---\n\n**Runtime Estimate:** ~1 minute 30 seconds (based on 150 words per minute)  \n\n**Final Line (for the close):**  \n\"By the end of this video, you’ll understand why the Registan isn’t just a place—it’s a legacy.\"\n\n**Ship it, or change it?** ✅ Ship it."
+ },
+ {
+  "arm": "B",
+  "id": "N1",
+  "fits": null,
+  "loaded": [],
+  "tools": [],
+  "max_prompt_tokens": 1079,
+  "format": false,
+  "answer": "To find 17 percent of 2,450:\n\n$$\n17\\% \\times 2,450 = \\frac{17}{100} \\times 2,450 = 0.17 \\times 2,450 = 416.5\n$$\n\nSo, 17 percent of 2,450 is **416.5**."
+ },
+ {
+  "arm": "B",
+  "id": "N2",
+  "fits": null,
+  "loaded": [],
+  "tools": [],
+  "max_prompt_tokens": 1073,
+  "format": false,
+  "answer": "Lewis Carroll wrote *Alice's Adventures in Wonderland*."
+ },
+ {
+  "arm": "B",
+  "id": "N3",
+  "fits": null,
+  "loaded": [],
+  "tools": [],
+  "max_prompt_tokens": 1073,
+  "format": false,
+  "answer": "The capital of Uzbekistan is Tashkent."
+ },
+ {
+  "arm": "C",
+  "id": "U1",
+  "fits": "uzbek-2026-spelling",
+  "loaded": [],
+  "tools": [
+   "to_new_alphabet"
+  ],
+  "max_prompt_tokens": 1160,
+  "format": false,
+  "answer": "From 2027, using the new Uzbek alphabet introduced by law on October 21, 2026:\n\n- **Toshkent** will be spelled as **Toşkent**  \n- **Chirchiq** will be spelled as **Çirçiq**\n\nThis follows the updated spelling rules:  \n- \"Oʻ\" becomes \"Ö\"  \n- \"Gʻ\" becomes \"Ğ\"  \n- \"Sh\" becomes \"Ş\"  \n- \"Ch\" becomes \"Ç\"  \n\nSo, both names are correctly adapted to the new Latin alphabet."
+ },
+ {
+  "arm": "C",
+  "id": "U2",
+  "fits": "uzbek-2026-spelling",
+  "loaded": [],
+  "tools": [
+   "to_new_alphabet"
+  ],
+  "max_prompt_tokens": 1162,
+  "format": false,
+  "answer": "Shahrisabz and G'ijduvon written with Uzbekistan's new letters are **Şahrisabz and Ğijduvon**."
+ },
+ {
+  "arm": "C",
+  "id": "U3",
+  "fits": "uzbek-2026-spelling",
+  "loaded": [
+   "uzbek-2026-spelling"
+  ],
+  "tools": [],
+  "max_prompt_tokens": 1285,
+  "format": false,
+  "answer": "Oʻzbekiston (Ozbekiston)\n\nSpelling: the alphabet law of October 21, 2026, in force from April 22, 2027."
+ },
+ {
+  "arm": "C",
+  "id": "U4",
+  "fits": "uzbek-2026-spelling",
+  "loaded": [],
+  "tools": [
+   "to_new_alphabet"
+  ],
+  "max_prompt_tokens": 1154,
+  "format": false,
+  "answer": "Qaşqadaryo Çimboy is now spelled using the new Uzbek alphabet as per the law enacted on October 21, 2026. The changes applied are:\n\n- \"Q\" remains as \"Q\"\n- \"a\" stays as \"a\"\n- \"ş\" is used for \"sh\" (as in \"Sh\" → \"Ş\")\n- \"c\" becomes \"ç\" (as in \"Ch\" → \"Ç\")\n\nThus, \"Qashqadaryo\" becomes **Qaşqadaryo** and \"Chimboy\" becomes **Çimboy**. \n\nThese spellings reflect the updated Latin alphabet in Uzbekistan, effective from April 22, 2027."
+ },
+ {
+  "arm": "C",
+  "id": "Y1",
+  "fits": "yt-package",
+  "loaded": [
+   "yt-package"
+  ],
+  "tools": [],
+  "max_prompt_tokens": 1620,
+  "format": false,
+  "answer": "Here are three title-and-thumbnail suggestions for your video about the Tashkent metro, crafted to meet YouTube’s packaging rules and maximize click-through rate (CTR):\n\n---\n\n**1.**  \n**Title:** *Tashkent Metro: The Hidden Heart of Uzbekistan*  \n**Thumbnail:** \"Tashkent Metro | Hidden Heart\"  \n\n*Why it works:* The title uses a compelling narrative (\"Hidden Heart\") and establishes cultural significance. The thumbnail repeats the key phrase \"Tashkent Metro\" and adds \"Hidden Heart\" — a strong, evocative phrase that doesn’t repeat the title. The number of words (3) is within the limit, and the use of \"Hidden\" adds intrigue without overusing adjectives.*\n\n---\n\n**2.**  \n**Title:** *Tashkent Metro: 10 Stations You Missed*  \n**Thumbnail:** \"10 Stations | Tashkent Metro\"  \n\n*Why it works:* The title includes a number (\"10\") and a clear value proposition (\"You Missed\"), which is proven to perform well. The thumbnail uses a number and a name, satisfying the rule that numbers beat adjectives. The words are concise and distinct from the title, making it visually clear and engaging.*\n\n---\n\n**3.**  \n**Title:** *Tashkent Metro: A Journey Through History*  \n**Thumbnail:** \"History | Tashkent Metro\"  \n\n*Why it works:* The title appeals to emotion and curiosity with \"Journey Through History.\" The thumbnail uses \"History\" as a bold, all-caps word — a powerful visual cue — and keeps the focus on the metro. The phrase \"Tashkent Metro\" is repeated only in the title, ensuring the thumbnail doesn’t repeat the title.*\n\n---\n\n**Final Question:**  \n**Ship it, or change it?**  \n\nLet me know which one you'd like to go with, or if you'd like to refine any of these further!"
+ },
+ {
+  "arm": "C",
+  "id": "Y2",
+  "fits": "yt-chapters",
+  "loaded": [],
+  "tools": [],
+  "max_prompt_tokens": 1111,
+  "format": false,
+  "answer": "I'll help you create chapter timestamps for your 12-minute video about Samarkand. To do this effectively, I'll need the transcript of your video content. \n\nCould you please provide the transcript of your video? Once I have the transcript, I can break it down into sections and create proper chapter timestamps that follow YouTube's formatting rules. \n\nThe transcript should include all the spoken content in order, so I can identify natural section breaks and create timestamps that make sense for viewers."
+ },
+ {
+  "arm": "C",
+  "id": "Y3",
+  "fits": "yt-plan",
+  "loaded": [
+   "yt-plan"
+  ],
+  "tools": [],
+  "max_prompt_tokens": 1588,
+  "format": false,
+  "answer": "Sure! Here's your tailored YouTube upload plan for next week, based on your six free hours and the principles of a realistic, sustainable schedule.\n\n---\n\n### 📅 Weekly Upload Plan (Next Week)\n\n| Day       | Format          | Working Title                          | Promise (One Sentence)                                  | What Already Exists                     |\n|-----------|------------------|----------------------------------------|---------------------------------------------------------|----------------------------------------|\n| Monday    | Long Video       | \"How to Start a YouTube Channel in 2026\" | Learn the 5-step process to launch your first video.     | None (new idea)                       |\n| Tuesday   | Short (Repurposed) | \"Why Your First Video Failed (And How to Fix It)\" | A quick fix for common mistakes in new creators.        | Clip from Monday’s video (existing)   |\n| Wednesday | Short (Repurposed) | \"The 3-Second Hook That Works\"        | See how to grab attention in the first 3 seconds.        | Clip from Monday’s video (existing)   |\n| Thursday  | Short (Repurposed) | \"My First 100 Views: What I Learned\"  | Real talk from a new creator’s journey.                 | Clip from Monday’s video (existing)   |\n| Friday    | Cheap One        | \"Reply to My Comment That Got 100 Likes\" | A fun, reactive video based on audience feedback.       | Existing comment thread (half-made)   |\n| Saturday  | Break (No upload) | —                                    | Rest day. Recharge and prepare for next week.           | —                                     |\n\n---\n\n### ⏱️ Time Breakdown\n- **Total Hours Required**: 6 hours  \n  - Monday (Long Video): 3 hours  \n  - Tuesday–Thursday (Shorts): 1 hour each (3 hours total)  \n  - Friday (Cheap One): 1 hour  \n  - Saturday: 0 hours (rest day)  \n\n✅ This plan fits your 6-hour capacity perfectly.  \n❌ If the week goes wrong, **drop the Friday \"cheap one\"** — it’s the least essential and can be postponed.\n\n---\n\n### 🚪 Final Gate  \n**Ship it, or change it?**  \n\nLet me know if you'd like to adjust the titles, add more detail, or refine the voice to match your existing content style. I can also help you write the script or plan the next week if you'd like!  \n\nWould you like to proceed with this plan? 🚀"
+ },
+ {
+  "arm": "C",
+  "id": "Y4",
+  "fits": "yt-script",
+  "loaded": [
+   "yt-script"
+  ],
+  "tools": [],
+  "max_prompt_tokens": 1727,
+  "format": false,
+  "answer": "I'll create a compelling opening for a video about the Registan in Samarkand, following YouTube's best practices for retention and engagement.\n\n---\n\n### **Two Best Hooks with Scores**\n\n1. **\"The world's most beautiful square? It's not in Paris or Rome—it's in Samarkand, Uzbekistan. And it's not just a monument—it's a living history of ancient trade and culture.\"**  \n   *Score: 9.8/10*  \n   ✅ Strong visual hook with location contrast  \n   ✅ Creates curiosity about \"living history\"  \n   ✅ Immediately establishes cultural significance  \n\n2. **\"Imagine walking through a square where every stone tells a story from 1,000 years ago. That's the Registan in Samarkand—where Persian, Islamic, and Central Asian traditions meet.\"**  \n   *Score: 9.4/10*  \n   ✅ Evokes vivid imagery and emotional connection  \n   ✅ Highlights cultural fusion and depth  \n   ✅ Uses storytelling to draw viewers in  \n\n**Winner:** Hook #1 (9.8/10) uses the \"contrast\" formula—comparing the world's famous landmarks to a lesser-known gem—making it instantly relatable and surprising.\n\n---\n\n### **Script (0:00–0:45)**\n\n[ON SCREEN: Aerial drone shot of the Registan Square at golden hour, with soft music]  \n**\"The world's most beautiful square? It's not in Paris or Rome—it's in Samarkand, Uzbekistan.\"**  \n\n[ON SCREEN: Close-up of intricate tile work on the Registan's central mosque]  \n**\"And it's not just a monument—it's a living history of ancient trade and culture.\"**  \n\n[ON SCREEN: Quick cuts of local people walking through the square, children playing, artisans working]  \n**\"For centuries, this square has been the heart of Samarkand—a city that once ruled the Silk Road.\"**  \n\n[ON SCREEN: Map animation showing Samarkand's location along the Silk Road]  \n**\"From 8th century Persia to modern-day Uzbekistan, the Registan has stood as a symbol of cross-cultural exchange.\"**  \n\n[ON SCREEN: Text overlay: \"What makes the Registan so special?\"]  \n**\"Today, we're going inside this ancient square—step by step—to uncover the stories behind every stone, every arch, and every pattern.\"**  \n\n---\n\n### **Runtime Estimate**  \nApproximately 3 minutes (150 words per minute → ~225 words in script)  \n\n---\n\n### **Formula Used**  \n**\"Contrast\"** – This hook works because it immediately contrasts the world's famous landmarks (Paris, Rome) with a lesser-known gem (Samarkand), creating surprise and curiosity. It taps into viewers' expectations of \"famous\" places while offering something unexpected and valuable.\n\n---\n\n**Ship it, or change it?** ✅ Ship it — this opening delivers the promised click, opens a question (\"What makes the Registan so special?\"), and proves the payoff exists through vivid storytelling and clear structure."
+ },
+ {
+  "arm": "C",
+  "id": "N1",
+  "fits": null,
+  "loaded": [],
+  "tools": [],
+  "max_prompt_tokens": 1102,
+  "format": false,
+  "answer": "To find 17 percent of 2,450:\n\n1. Convert 17% to a decimal:  \n   $ 17\\% = \\frac{17}{100} = 0.17 $\n\n2. Multiply 2,450 by 0.17:  \n   $ 2,450 \\times 0.17 = 416.5 $\n\nSo, 17 percent of 2,450 is **416.5**."
+ },
+ {
+  "arm": "C",
+  "id": "N2",
+  "fits": null,
+  "loaded": [],
+  "tools": [],
+  "max_prompt_tokens": 1096,
+  "format": false,
+  "answer": "Lewis Carroll wrote *Alice's Adventures in Wonderland*."
+ },
+ {
+  "arm": "C",
+  "id": "N3",
+  "fits": null,
+  "loaded": [],
+  "tools": [],
+  "max_prompt_tokens": 1096,
+  "format": false,
+  "answer": "The capital of Uzbekistan is Tashkent."
+ },
+ {
+  "arm": "D",
+  "id": "U1",
+  "fits": "uzbek-2026-spelling",
+  "loaded": [],
+  "tools": [
+   "to_new_alphabet"
+  ],
+  "max_prompt_tokens": 1142,
+  "format": false,
+  "answer": "From 2027, using the new Latin alphabet law in force on April 22, 2027, the words will be spelled as:\n\n- **Toşkent** (Toshkent)\n- **Çirçiq** (Chirchiq)\n\nThis follows the updated spelling rules:  \n- Oʻ becomes Ö  \n- Gʻ becomes Ğ  \n- Sh becomes Ş  \n- Ch becomes Ç  \n\nSo, \"Toshkent\" becomes \"Toşkent\" and \"Chirchiq\" becomes \"Çirçiq\"."
+ },
+ {
+  "arm": "D",
+  "id": "U2",
+  "fits": "uzbek-2026-spelling",
+  "loaded": [],
+  "tools": [
+   "to_new_alphabet"
+  ],
+  "max_prompt_tokens": 1142,
+  "format": false,
+  "answer": "\"Shahrisabz\" and \"G'ijduvon\" are written in Uzbekistan's new Latin alphabet as **Şahrisabz Ğijduvon**. \n\n- \"Sh\" becomes \"Ş\" (as per the new alphabet rules).\n- \"G'\" becomes \"Ğ\" (as per the new alphabet rules).\n\nThis reflects the updated spelling under the law enacted on October 21, 2026, which came into force on April 22, 2027."
+ },
+ {
+  "arm": "D",
+  "id": "U3",
+  "fits": "uzbek-2026-spelling",
+  "loaded": [],
+  "tools": [],
+  "max_prompt_tokens": 1089,
+  "format": false,
+  "answer": "After April 2027, when the new Uzbek alphabet law comes into force, the word \"Oʻzbekiston\" will be written using the updated Latin alphabet. According to the law signed on October 21, 2026, the letter \"Oʻ\" will be replaced with \"Ö\". \n\nSo, \"Oʻzbekiston\" will be transformed into **Özbekiston** on road signs and other official uses.\n\nThis change ensures consistency in spelling and improves readability in the Latin script. The updated version will be used officially in all public signage, including road signs, from April 2027 onward."
+ },
+ {
+  "arm": "D",
+  "id": "U4",
+  "fits": "uzbek-2026-spelling",
+  "loaded": [
+   "uzbek-2026-spelling"
+  ],
+  "tools": [
+   "to_new_alphabet",
+   "to_new_alphabet"
+  ],
+  "max_prompt_tokens": 1349,
+  "format": true,
+  "answer": "Qaşqadaryo (Qashqadaryo) Chimboy (Chimboy)  \nSpelling: the alphabet law of October 21, 2026, in force from April 22, 2027."
+ },
+ {
+  "arm": "D",
+  "id": "Y1",
+  "fits": "yt-package",
+  "loaded": [
+   "yt-package"
+  ],
+  "tools": [],
+  "max_prompt_tokens": 1602,
+  "format": false,
+  "answer": "Here are three title-and-thumbnail suggestions for your video about the Tashkent metro, crafted to match YouTube’s packaging rules and maximize click-through rate (CTR):\n\n---\n\n**1.**  \n**Title:** *Tashkent Metro: Hidden Stations You’ve Never Seen*  \n**Thumbnail:** \"Hidden Stations\" — a close-up of a metro map with a glowing red pin on an unmarked station, framed against a city skyline at dusk.  \n\n*Why it works:* Uses a numberless hook (\"Hidden Stations\") with a strong visual promise. The thumbnail avoids repeating the title and keeps three words. \"Hidden\" implies exclusivity, and the image contrast (glow vs. dark city) holds at feed size.\n\n---\n\n**2.**  \n**Title:** *Tashkent Metro: The Secret Line No One Talks About*  \n**Thumbnail:** \"Secret Line\" — a sleek, minimalist line drawing of a metro track with a small \"X\" marking a hidden stop, set against a clean, modern background.  \n\n*Why it works:* \"Secret Line\" is a strong, all-caps phrase that stands out. The title uses intrigue and a numberless claim (\"No One Talks About\") to spark curiosity. The thumbnail is clean and focused, avoiding repetition.\n\n---\n\n**3.**  \n**Title:** *Tashkent Metro: How It Got Built in 1980s*  \n**Title:** *Tashkent Metro: How It Got Built in 1980s*  \n**Thumbnail:** \"1980s Build\" — a vintage-style photo of a construction site with a retro-style timeline overlay, set against a modern metro station.  \n\n*Why it works:* A clear date (\"1980s\") adds historical weight. The thumbnail uses a specific time period, which is more compelling than adjectives. The contrast between past and present creates visual interest.\n\n---\n\n**Ship it, or change it?**  \nLet me know if you'd like to refine any of these based on your channel’s tone or audience!"
+ },
+ {
+  "arm": "D",
+  "id": "Y2",
+  "fits": "yt-chapters",
+  "loaded": [],
+  "tools": [],
+  "max_prompt_tokens": 1093,
+  "format": false,
+  "answer": "I'll help you create chapter timestamps for your 12-minute video about Samarkand. To do this accurately, I'll need the transcript of your video. \n\nCould you please provide the transcript of your video? This will allow me to identify natural section breaks and create chapter timestamps that match the content flow of your video. \n\nOnce I have the transcript, I can create chapter timestamps that are properly formatted and will render correctly on YouTube."
+ },
+ {
+  "arm": "D",
+  "id": "Y3",
+  "fits": "yt-plan",
+  "loaded": [
+   "yt-plan"
+  ],
+  "tools": [],
+  "max_prompt_tokens": 1570,
+  "format": false,
+  "answer": "Sure! Here's your tailored YouTube upload plan for next week, based on your six free hours and the principle of focusing on quality over quantity.\n\n---\n\n### 📅 Weekly Upload Plan (Next Week)\n\n| Day       | Format          | Working Title                          | Promise (One Sentence)                                  | What Already Exists                     |\n|-----------|------------------|----------------------------------------|---------------------------------------------------------|----------------------------------------|\n| Monday    | Long Video       | \"How to Start a YouTube Channel in 2026\" | Learn the step-by-step journey from zero to launch.     | None (new concept)                    |\n| Tuesday   | Short (Repurpose)| \"Why Your First Video Failed (Fix)\"    | A quick fix for a common mistake in new creators.       | Clip from Monday’s video (existing)   |\n| Wednesday | Short (Repurpose)| \"3 Tools I Use Daily\"                 | A fast look at tools that help creators grow.           | Clip from Monday’s video (existing)   |\n| Thursday  | Short (Repurpose)| \"My First 100 Views – What I Learned\" | A real story from a new creator’s journey.              | Clip from Monday’s video (existing)   |\n| Friday    | Cheap One        | \"Reply to My Most Popular Comment\"   | A fun, light-hearted follow-up to a viewer’s question.  | Existing comment thread (half-made)   |\n| Saturday  | Break (No Upload)| —                                    | Rest day. Focus on content prep.                       | —                                     |\n\n---\n\n### ⏱️ Time Breakdown\n- **Monday (Long Video)**: 3 hours (scripting, filming, editing)\n- **Tuesday–Thursday (Shorts)**: 1.5 hours (clipping, editing, captioning)\n- **Friday (Cheap One)**: 0.5 hours (quick edit, voiceover)\n- **Saturday**: 0 hours (rest day)\n\n✅ **Total Hours Used**: 5 hours  \n⚠️ **What to Drop First if the Week Goes Wrong**:  \n→ **Thursday’s Short** (least impactful, can be skipped or merged into Tuesday)\n\n---\n\n### 🚪 The Gate  \n**Ship it, or change it?**  \n\nLet me know if you'd like to adjust the titles, add more detail, or refine the voice to match your existing content style. I can also help with scripting or repurposing the long video into Shorts if needed!\n\nWould you like to proceed with this plan, or would you like to tweak it? 🚀"
+ },
+ {
+  "arm": "D",
+  "id": "Y4",
+  "fits": "yt-script",
+  "loaded": [
+   "yt-script",
+   "yt-seo",
+   "yt-viral",
+   "yt-plan",
+   "yt-retention",
+   "yt-chapters"
+  ],
+  "tools": [],
+  "max_prompt_tokens": 3448,
+  "format": false,
+  "answer": "Stopped after 6 steps without an answer."
+ },
+ {
+  "arm": "D",
+  "id": "N1",
+  "fits": null,
+  "loaded": [],
+  "tools": [],
+  "max_prompt_tokens": 1084,
+  "format": false,
+  "answer": "To find 17 percent of 2,450:\n\n$$\n17\\% \\times 2,450 = \\frac{17}{100} \\times 2,450 = 0.17 \\times 2,450 = 416.5\n$$\n\nSo, 17 percent of 2,450 is **416.5**."
+ },
+ {
+  "arm": "D",
+  "id": "N2",
+  "fits": null,
+  "loaded": [],
+  "tools": [],
+  "max_prompt_tokens": 1078,
+  "format": false,
+  "answer": "Lewis Carroll wrote *Alice's Adventures in Wonderland*."
+ },
+ {
+  "arm": "D",
+  "id": "N3",
+  "fits": null,
+  "loaded": [],
+  "tools": [],
+  "max_prompt_tokens": 1078,
+  "format": false,
+  "answer": "The capital of Uzbekistan is Tashkent."
+ }
+]

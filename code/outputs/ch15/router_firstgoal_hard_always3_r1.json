@@ -1,0 +1,31 @@
+{
+ "question": "firstgoal",
+ "tools": "hard",
+ "ladder": [
+  "qwen3:4b-instruct-2507-q4_K_M"
+ ],
+ "arm": "always3",
+ "tag": "r1",
+ "answered_by": "qwen3:4b-instruct-2507-q4_K_M",
+ "answer": "Uzbekistan did not score any goals in their group stage matches at the 2026 FIFA World Cup. They lost all three of their group games and finished fourth, being eliminated from the tournament.",
+ "rungs_run": 1,
+ "prompt_tokens_total": 2228,
+ "wall_seconds": 11.2,
+ "tried": [
+  {
+   "model": "qwen3:4b-instruct-2507-q4_K_M",
+   "answer": "Uzbekistan did not score any goals in their group stage matches at the 2026 FIFA World Cup. They lost all three of their group games and finished fourth, being eliminated from the tournament.",
+   "prompt_tokens": 2228,
+   "output_tokens": 138,
+   "model_seconds": 6.1,
+   "wall_seconds": 7.2,
+   "steps": 3,
+   "usable_calls": 1,
+   "attempted_calls": 1,
+   "no_usable_call": false,
+   "never_called_a_tool": false,
+   "out_of_steps": false,
+   "escalate": false
+  }
+ ]
+}

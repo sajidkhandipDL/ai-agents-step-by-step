@@ -1,0 +1,42 @@
+﻿Question: Who scored Uzbekistan's first goal at a FIFA World Cup?
+python.exe : Traceback (most recent call last):
+At line:2 char:1
++ & ..\.venv-ch13\Scripts\python.exe -X utf8 ch13_agno_mcp.py > outputs ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\agno\tools\mcp\mcp.py", line 45, in _import_fastmcp
+    import fastmcp
+ModuleNotFoundError: No module named 'fastmcp'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Books\ai-agents-book\code\ch13_agno_mcp.py", line 68, in <module>
+    print("Answer:", asyncio.run(research(question, date(2026, 11, 13))))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 691, in 
+run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\code\ch13_agno_mcp.py", line 38, in research
+    async with MCPTools(server_params=SERVER, transport="stdio") as tools:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\agno\tools\mcp\mcp.py", line 883, in __aenter__
+    await self._connect()
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\agno\tools\mcp\mcp.py", line 831, in _connect
+    self._session_context = _build_fastmcp_client(
+                            ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\agno\tools\mcp\mcp.py", line 181, in _build_fastmcp_client
+    _import_fastmcp()
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\agno\tools\mcp\mcp.py", line 47, in _import_fastmcp
+    raise ImportError(_FASTMCP_INSTALL_HINT)
+ImportError: `fastmcp` not installed. MCPTools builds its connections with it. Please install using `pip install 
+'fastmcp>=4.0.0,<5'`

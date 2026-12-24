@@ -1,0 +1,12 @@
+﻿bytes            59827
+codec            h264
+duration         10.0
+fontsize         48
+frames           300
+join_command     ffmpeg -y -f concat -safe 1 -i C:\Users\<name>\ch17\slides\join.txt -fps_mode vfr -c copy -movflags +faststart C:\Users\<name>\ch17\week.mp4
+join_seconds     0.05
+pictures         5
+pix_fmt          yuv420p
+seconds_each     2.0
+segment_seconds  [0.34, 0.14, 0.14, 0.16, 0.13]
+size             1280x720

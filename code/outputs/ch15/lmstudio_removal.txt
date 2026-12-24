@@ -1,0 +1,41 @@
+Removing LM Studio 0.4.28+2 from this PC, 2026-11-17.
+Every command and its result, nothing edited.
+
+What was on disk, after the app had been launched and used:
+  the program          474 files, 770.1 MiB
+  the installer cache  1 files, 596.7 MiB
+  the working folder   5,256 files, 7282.2 MiB
+  free on C:           693,485,543,424 bytes
+
+Note: the program folder measured 3,110 files and 2,043.8 MiB straight
+after the install and before the first launch. The app moves its
+inference engines into the working folder and deletes the bundled
+copies, which is what settings.json's autoDeleteExtensionPacks does.
+
+taskkill /IM "LM Studio.exe" /F -> exit 128: ERROR: The process "LM Studio.exe" not found.
+
+The uninstall string in HKCU is: "C:\Users\<name>\AppData\Local\Programs\LM Studio\Uninstall LM Studio.exe" /currentuser
+  running it with /S (silent) -> exit 0: (no output)
+
+After the uninstaller:
+  the program          absent
+  the installer cache  1 files, 596.7 MiB
+  the working folder   5,256 files, 7282.2 MiB
+  winget list -> exit 0: Name               Id                   Version  Source -------------------------------------------------------- LM Studio 0.4.28+2 ElementLabs.LMStudio 0.4.28+2 winget
+
+The working folder holds the models and the engines, so it is removed
+separately and deliberately. Nothing in it is lost: the GGUF file this
+chapter imported is a copy of an Ollama blob that is still on disk, and
+the two models it downloaded can be downloaded again.
+  removed the installer cache: absent
+  removed the working folder: absent
+
+Afterwards:
+  the program          absent
+  the installer cache  absent
+  the working folder   absent
+  free on C:           702,314,954,752 bytes
+
+And the check that matters, that nothing else was touched:
+  ollama list -> exit 0
+  NAME                             ID              SIZE      MODIFIED           qwen3:8b-q4_K_M                  500a1f067a9f    5.2 GB    40 minutes ago        qwen3:4b-instruct-2507-q8_0      aa7252f68dda    4.3 GB    About an hour ago     qwen3:1.7b          

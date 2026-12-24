@@ -1,0 +1,73 @@
+{
+ "prompt": "Count from 1 to 120. Put each number on its own line, with nothing else on the line and no commentary.",
+ "rows": [
+  {
+   "arm": "gpu",
+   "repeat": 1,
+   "num_gpu": null,
+   "wall_seconds": 7.72,
+   "output_tokens": 372,
+   "write_per_second": 136.72,
+   "load_seconds": 4.95,
+   "prompt_per_second": 790.6,
+   "loaded": [
+    {
+     "name": "qwen3:4b-instruct",
+     "size": 3180247121,
+     "size_vram": 3180247121
+    }
+   ]
+  },
+  {
+   "arm": "gpu",
+   "repeat": 2,
+   "num_gpu": null,
+   "wall_seconds": 7.73,
+   "output_tokens": 372,
+   "write_per_second": 140.21,
+   "load_seconds": 5.03,
+   "prompt_per_second": 867.7,
+   "loaded": [
+    {
+     "name": "qwen3:4b-instruct",
+     "size": 3180247121,
+     "size_vram": 3180247121
+    }
+   ]
+  },
+  {
+   "arm": "cpu",
+   "repeat": 1,
+   "num_gpu": 0,
+   "wall_seconds": 20.47,
+   "output_tokens": 372,
+   "write_per_second": 21.4,
+   "load_seconds": 2.82,
+   "prompt_per_second": 142.5,
+   "loaded": [
+    {
+     "name": "qwen3:4b-instruct",
+     "size": 3186108660,
+     "size_vram": 0
+    }
+   ]
+  },
+  {
+   "arm": "cpu",
+   "repeat": 2,
+   "num_gpu": 0,
+   "wall_seconds": 19.55,
+   "output_tokens": 372,
+   "write_per_second": 21.32,
+   "load_seconds": 1.81,
+   "prompt_per_second": 131.4,
+   "loaded": [
+    {
+     "name": "qwen3:4b-instruct",
+     "size": 3186108660,
+     "size_vram": 0
+    }
+   ]
+  }
+ ]
+}

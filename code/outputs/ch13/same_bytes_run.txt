@@ -1,0 +1,22 @@
+﻿The request under test: langgraph_02_api_chat.json, 3227 bytes, sha 95abb738d54d42d4
+model qwen3:4b-instruct, options {'num_ctx': 4096, 'temperature': 0.0, 'seed': 42}, stream True
+
+what came before             round   read  wrote  sha256 of the reply
+nothing, model just unloaded     1    852    177  4bfc51d51100d2f6
+nothing, model just unloaded     2    852    177  4bfc51d51100d2f6
+nothing, model just unloaded     3    852    177  4bfc51d51100d2f6
+the step 1 request               1    852    194  87a4b0fb3aadf17c
+the step 1 request               2    852    194  87a4b0fb3aadf17c
+the step 1 request               3    852    194  87a4b0fb3aadf17c
+
+each group repeatable: [True, True]
+the two groups agree:  False
+
+
+Two different requests, each asked with nothing before it:
+
+request                             bytes   read  wrote  sha256 of the reply
+langgraph_02_api_chat.json           3227    852    177  4bfc51d51100d2f6
+hand loop_02_api_chat.json           3409    843    177  4bfc51d51100d2f6
+
+same reply from both: True

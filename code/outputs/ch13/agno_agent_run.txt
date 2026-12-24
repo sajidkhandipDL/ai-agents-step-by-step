@@ -1,0 +1,19 @@
+﻿Question: Find two recent arXiv papers on language model agents in agent-based simulation. Give their titles, authors, and dates.
+step 1: read 471 tokens, wrote 27, 3.9 s
+  tool call: {"name": "arxiv_search", "arguments": "{\"query\": \"language model agents in agent-based simulation\"}"}
+step 2: read 870 tokens, wrote 228, 1.8 s
+  tool result: ComAgent: Multi-LLM based Agentic AI Empowered Intelligent Wireless Networks (Haoyun Li, Ming Xiao, Kezhi Wang et al., 2026-01-27) http://arxiv.org/ab ...
+Answer: Here are two recent arXiv papers on language model agents in agent-based simulation:
+
+1. **Title**: ComAgent: Multi-LLM based Agentic AI Empowered Intelligent Wireless Networks  
+   **Authors**: Haoyun Li, Ming Xiao, Kezhi Wang et al.  
+   **Date**: January 27, 2026  
+   **Link**: http://arxiv.org/abs/2601.19607v1  
+
+2. **Title**: Embodied AI-Enhanced Vehicular Networks: An Integrated Large Language Models and Reinforcement Learning Method  
+   **Authors**: Ruichen Zhang, Changyuan Zhao, Hongyang Du et al.  
+   **Date**: January 2, 2025  
+   **Link**: http://arxiv.org/abs/2501.01141v1  
+
+(Note: While these papers involve language models and agent-based systems, they focus on wireless networks and vehicular networks rather than direct agent-based simulation. However, they are the most relevant matches based on the query.)
+Total time: 10.6 s

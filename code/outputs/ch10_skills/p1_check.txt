@@ -1,0 +1,7 @@
+PS> python ch10_skills_p1_check.py ch10_skills_p1/skills ch10_skills_library/skills ch10_skills_broken/skills
+glossary-entry: ok
+uzbek-2026-spelling: ok
+no-desc: description has 0 characters (1-1024)
+Upper-Name: name 'Upper-Name': 1-64 lowercase letters, digits, single hyphens
+wrong-folder: name 'right-name' differs from its folder 'wrong-folder'
+(exit 1)

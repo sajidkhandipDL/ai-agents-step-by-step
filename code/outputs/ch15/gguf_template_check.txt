@@ -1,0 +1,18 @@
+GGUF metadata read from sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9
+  file size      2,497,280,480 bytes
+  GGUF version   3
+  tensor count   398
+  metadata pairs 33
+
+  general.architecture
+    key at byte 32, value 5 bytes
+    begins: qwen3
+
+  general.name
+    key at byte 348, value 22 bytes
+    begins: Qwen3 4B Instruct 2507
+
+  tokenizer.chat_template
+    key at byte 1075, value 4,040 bytes
+    begins: {%- if tools %}     {{- '<|im_start|>system\n' }}     {%- if messages[0].role == 'system' %}         {{- messa
+

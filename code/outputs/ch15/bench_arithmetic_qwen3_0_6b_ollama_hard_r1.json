@@ -1,0 +1,87 @@
+{
+ "model": "qwen3:0.6b",
+ "wire": "ollama",
+ "port": 11434,
+ "think": "false",
+ "tools": "hard",
+ "question_key": "arithmetic",
+ "question": "What is 30000 * 0.0002057 * 11838.92?",
+ "cold": true,
+ "tag": "r1",
+ "answer": "The provided tools do not support arithmetic operations in this context. However, if you have a specific question or need help with a calculation, please let me know!",
+ "wall_seconds": 2.3035668999655172,
+ "steps": [
+  {
+   "step": 1,
+   "usage": {
+    "prompt_tokens": 534,
+    "output_tokens": 30,
+    "seconds": 2.161984,
+    "load_seconds": 1.974745,
+    "prompt_seconds": 0.075661,
+    "write_seconds": 0.102334,
+    "prompt_per_second": 7057.7972799725085,
+    "write_per_second": 293.1576992983759
+   },
+   "content": "",
+   "calls": [
+    {
+     "name": "compute",
+     "known_tool": true,
+     "arguments_is_object": true,
+     "required_arguments": [
+      "expression",
+      "round_to",
+      "show_steps"
+     ],
+     "missing": [
+      "show_steps"
+     ],
+     "wrong_type": [],
+     "arguments": {
+      "expression": "(2+3)*4",
+      "round_to": 2
+     },
+     "usable": false
+    }
+   ],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false,
+   "loaded": [
+    {
+     "name": "qwen3:0.6b",
+     "size": 930401484,
+     "size_vram": 930401484,
+     "context": 4096
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "usage": {
+    "prompt_tokens": 594,
+    "output_tokens": 33,
+    "seconds": 0.1333745,
+    "load_seconds": 0.003898,
+    "prompt_seconds": 0.010066,
+    "write_seconds": 0.11521,
+    "prompt_per_second": 59010.530498708526,
+    "write_per_second": 286.43346931689956
+   },
+   "content": "The provided tools do not support arithmetic operations in this context. However, if you have a specific question or need help with a calculation, please let me know!",
+   "calls": [],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  }
+ ],
+ "tool_calls_attempted": 1,
+ "tool_calls_usable": 0,
+ "after": [
+  {
+   "name": "qwen3:0.6b",
+   "size": 930401484,
+   "size_vram": 930401484,
+   "context": 4096
+  }
+ ]
+}

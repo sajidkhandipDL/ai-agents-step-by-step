@@ -1,0 +1,14 @@
+$ -X utf8 ch15_bench.py --model qwen3:0.6b --question arithmetic --tag r2 --cold --think false --tools hard
+model: qwen3:0.6b  wire: ollama  port: 11434  think: false  tools: hard  question: arithmetic
+Question: What is 30000 * 0.0002057 * 11838.92?
+step 1: read 534 tokens, wrote 30, 2.1 s
+  tool call: {"name": "compute", "arguments": {"expression": "(2+3)*4", "round_to": 2}}
+  usable: False
+  tool result: Error: bad arguments for compute: compute() missing 1 required positional argument: 'show_steps' ...
+step 2: read 594 tokens, wrote 33, 0.1 s
+Answer: The provided tools do not support arithmetic operations in this context. However, if you have a specific question or need help with a calculation, please let me know!
+wall: 2.3 s  steps: 2
+tool calls: 1 attempted, 0 usable; push-backs: 0
+wrote outputs\ch15\bench_arithmetic_qwen3_0_6b_ollama_hard_r2.json
+
+exit: 0  batch seconds: 6.5

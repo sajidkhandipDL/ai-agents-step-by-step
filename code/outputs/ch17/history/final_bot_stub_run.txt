@@ -1,0 +1,4 @@
+stand-in Bot API on http://127.0.0.1:8099 (not Telegram)
+getMe        as application/json         {}
+sendMessage  as application/json         {"chat_id": "100200300", "text": "Overnight run: 1 video ready, 1 upload waiting for you", "disable_notification": false}
+sendMessage  as application/json         {"chat_id": "100200300"}

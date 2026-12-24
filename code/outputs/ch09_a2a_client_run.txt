@@ -1,0 +1,6 @@
+Agent Card: Research Assistant | Answers factual questions from Wikipedia and arXiv, and removes any sentence its sources don't support.
+Skills: ['research']
+task           TASK_STATE_SUBMITTED   
+status_update  TASK_STATE_WORKING     Researching
+artifact_update                        Abbosbek Fayzullaev scored Uzbekistan's first goal at a FIFA World Cup during their opening match against Colombia on 17 June 2026, making it 1–1 in the 60th minute. This goal marked Uzbekistan's first-ever goal in a FIFA World Cup finals m
+status_update  TASK_STATE_COMPLETED   

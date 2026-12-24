@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "E:\Research\ai-agents-book\code\ch12_browseruse_run.py", line 60, in <module>
+    asyncio.run(main(sys.argv[1] if len(sys.argv) > 1 else "rate"))
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "E:\Research\ai-agents-book\code\ch12_browseruse_run.py", line 36, in main
+    browser = Browser(executable_path=EDGE, headless=True, user_agent=USER_AGENT,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\browser_use\browser\session.py", line 419, in __init__
+    resolved_browser_profile = BrowserProfile(**profile_kwargs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\pydantic\main.py", line 263, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pydantic_core._pydantic_core.ValidationError: 1 validation error for BrowserProfile
+args.0
+  Value error, Invalid CLI argument: about:blank (should start with --, e.g. --some-key="some value here") [type=value_error, input_value='about:blank', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error

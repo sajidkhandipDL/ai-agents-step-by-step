@@ -1,0 +1,18 @@
+inbox run 20261120T044306Z
+total 2.5 s
+  read: 0.1 s in 1 call(s)
+  decide: 1.57 s in 12 call(s)
+  draft: 0.66 s in 3 call(s)
+  send: 0.13 s in 3 call(s)
+  mark_read: 0.01 s in 1 call(s)
+read 12, replied 3, filed 9
+trays newsletter 2, other 2, question 3, render 5
+  filed: one more video please (cap of 3 replies reached)
+  filed: Video of the final, plus a question (cap of 3 replies reached)
+  filed: What format do you need? (tray question is filed, not answered)
+  filed: Who holds the rights? (tray question is filed, not answered)
+  filed: Did you get my folder? (tray question is filed, not answered)
+  filed: This week in video: 7 tips (tray newsletter is filed, not answered)
+  filed: December meetup announced (tray newsletter is filed, not answered)
+  filed: Invoice 4471 for your storage (tray other is filed, not answered)
+  filed: Your parcel was delivered (tray other is filed, not answered)

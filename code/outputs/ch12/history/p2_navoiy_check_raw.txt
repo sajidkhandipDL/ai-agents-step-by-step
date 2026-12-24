@@ -1,0 +1,13 @@
+Exception ignored in: <function BaseSubprocessTransport.__del__ at 0x000001E60A222980>
+Traceback (most recent call last):
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_subprocess.py", line 126, in __del__
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_subprocess.py", line 104, in close
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 109, in close
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 799, in call_soon
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 545, in _check_closed
+RuntimeError: Event loop is closed
+Tools from MCP: ['search_passages', 'arxiv_search', 'calculate', 'open_page', 'read_more', 'find_text', 'follow_link']
+Question: Open https://en.wikipedia.org/wiki/Regions_of_Uzbekistan and tell me the population of Navoiy Region.
+Draft: The population of Navoiy Region in Uzbekistan is 1,118,595 (as of 2026).
+Answer: The population of Navoiy Region in Uzbekistan is 1,118,595 (as of 2026).
+Total time: 64 s

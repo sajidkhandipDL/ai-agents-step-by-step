@@ -1,0 +1,65 @@
+{
+ "question": "firstgoal",
+ "tools": "hard",
+ "ladder": [
+  "qwen3:0.6b",
+  "qwen3:1.7b",
+  "qwen3:4b-instruct-2507-q4_K_M"
+ ],
+ "arm": "router",
+ "tag": "checked1",
+ "answered_by": "qwen3:4b-instruct-2507-q4_K_M",
+ "answer": "The provided article does not mention who scored Uzbekistan's first goal at a FIFA World Cup. This information is not available in the retrieved content.",
+ "rungs_run": 3,
+ "prompt_tokens_total": 10719,
+ "wall_seconds": 73.6,
+ "tried": [
+  {
+   "model": "qwen3:0.6b",
+   "answer": "Stopped after 6 steps without an answer.",
+   "prompt_tokens": 5616,
+   "output_tokens": 786,
+   "model_seconds": 8.8,
+   "wall_seconds": 8.8,
+   "steps": 6,
+   "usable_calls": 0,
+   "attempted_calls": 0,
+   "no_usable_call": false,
+   "never_called_a_tool": true,
+   "out_of_steps": true,
+   "escalate": true
+  },
+  {
+   "model": "qwen3:1.7b",
+   "answer": "The first goal scored by Uzbekistan in a FIFA World Cup was by Muhammad Khattab in the 2022 FIFA World Cup. This information is extracted from the article \"Uzbekistan national football team\" on Wikipedia.",
+   "prompt_tokens": 2766,
+   "output_tokens": 211,
+   "model_seconds": 7.5,
+   "wall_seconds": 8.6,
+   "steps": 4,
+   "usable_calls": 1,
+   "attempted_calls": 2,
+   "no_usable_call": false,
+   "never_called_a_tool": false,
+   "out_of_steps": false,
+   "escalate": true,
+   "supported": 0
+  },
+  {
+   "model": "qwen3:4b-instruct-2507-q4_K_M",
+   "answer": "The provided article does not mention who scored Uzbekistan's first goal at a FIFA World Cup. This information is not available in the retrieved content.",
+   "prompt_tokens": 2337,
+   "output_tokens": 111,
+   "model_seconds": 11.1,
+   "wall_seconds": 12.3,
+   "steps": 3,
+   "usable_calls": 1,
+   "attempted_calls": 1,
+   "no_usable_call": false,
+   "never_called_a_tool": false,
+   "out_of_steps": false,
+   "escalate": false,
+   "supported": 1
+  }
+ ]
+}

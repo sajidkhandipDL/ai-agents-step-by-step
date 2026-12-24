@@ -1,0 +1,26 @@
+One local question, every socket recorded. Ollama is 127.0.0.1:11434 and localhost:11434.
+
+What this can and cannot show: it records the sockets this
+process opens while the run is going on. Agno sends its
+telemetry with post_in_background, on a thread of its own, so
+a send that starts after the run has finished is not caught
+here. The destination is in agno/api/settings.py:
+  api_url: str = "https://os-api.agno.com"
+AGNO_TELEMETRY in this window: unset
+
+hand loop
+  addresses touched: 127.0.0.1:11434, ::1:11434, localhost:11434
+  anywhere but Ollama: nothing
+
+LangGraph
+  addresses touched: 127.0.0.1:11434, ::1:11434, localhost:11434
+  anywhere but Ollama: nothing
+
+Agno, telemetry=False
+  addresses touched: 127.0.0.1:11434, ::1:11434, localhost:11434
+  anywhere but Ollama: nothing
+
+Agno, telemetry left on
+  addresses touched: 127.0.0.1:11434, ::1:11434, localhost:11434
+  anywhere but Ollama: nothing
+

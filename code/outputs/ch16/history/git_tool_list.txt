@@ -1,0 +1,17 @@
+server: mcp-git 2026.11.11
+start and handshake: 0.78 s
+tools (14):
+  git_status: Shows the working tree status
+  git_diff_unstaged: Shows changes in the working directory that are not yet stag
+  git_diff_staged: Shows changes that are staged for commit
+  git_diff: Shows differences between branches or commits, or across a r
+  git_commit: Records changes to the repository
+  git_add: Adds file contents to the staging area
+  git_reset: Unstages all staged changes
+  git_log: Shows the commit logs
+  git_create_branch: Creates a new branch from an optional base branch or commit
+  git_checkout: Switches branches
+  git_merge: Merges a branch into the current branch. Fast-forward only u
+  git_show: Shows the contents of a commit, or of a file or directory gi
+  git_branch: List Git branches
+  git_remote: Lists the repository's remotes with their fetch and push URL

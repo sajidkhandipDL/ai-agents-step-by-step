@@ -1,0 +1,46 @@
+{
+ "prompt": "List the seven continents, one per line, with nothing else.",
+ "which": "short",
+ "predict": 400,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 4096,
+  "num_predict": 400
+ },
+ "rows": [
+  {
+   "server": "lmstudio",
+   "wall_seconds": 0.2778219999745488,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 116.0710628012727,
+   "own_first_token_seconds": 0.060238,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 1,
+   "cold": false
+  },
+  {
+   "server": "lmstudio",
+   "wall_seconds": 0.17507880000630394,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 116.39929064902874,
+   "own_first_token_seconds": 0.010442,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 2,
+   "cold": false
+  },
+  {
+   "server": "lmstudio",
+   "wall_seconds": 0.18421869998564944,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 116.85133760413515,
+   "own_first_token_seconds": 0.01056,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 3,
+   "cold": false
+  }
+ ]
+}

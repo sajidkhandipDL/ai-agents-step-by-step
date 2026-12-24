@@ -1,0 +1,25 @@
+== 1. A question of your own
+step 1: read 215 tokens, wrote 36, 33.9 s
+  check: answered without searching, so the answer is sent back
+step 2: read 274 tokens, wrote 27, 0.5 s
+  tool call: {"name": "wikipedia_search", "arguments": {"query": "Dune novel author and publication year"}}
+  tool result: Dune Messiah: Dune Messiah is a 1969 science fiction novel by American writer Frank Herbert, the second in his Dune series of six novels. A sequel to  ...
+step 3: read 831 tokens, wrote 35, 0.7 s
+Answer: The novel *Dune* was written by Frank Herbert and first published in 1965. (Source: Wikipedia article on "Dune (novel)")
+
+== 2. MAX_STEPS = 2
+step 1: read 212 tokens, wrote 48, 0.6 s
+  check: answered without searching, so the answer is sent back
+step 2: read 283 tokens, wrote 27, 0.4 s
+  tool call: {"name": "wikipedia_search", "arguments": {"query": "2026 FIFA World Cup"}}
+  tool result: 2026 FIFA World Cup: The 2026 FIFA World Cup was the 23rd FIFA World Cup, the quadrennial international men's soccer championship contested by the nat ...
+Answer: Stopped after 2 steps without an answer.
+
+== 3. Five articles instead of three
+step 1: read 212 tokens, wrote 48, 0.8 s
+  check: answered without searching, so the answer is sent back
+step 2: read 283 tokens, wrote 27, 0.5 s
+  tool call: {"name": "wikipedia_search", "arguments": {"query": "2026 FIFA World Cup"}}
+  tool result: 2026 FIFA World Cup: The 2026 FIFA World Cup was the 23rd FIFA World Cup, the quadrennial international men's soccer championship contested by the nat ...
+step 3: read 1152 tokens, wrote 60, 0.6 s
+Answer: The 2026 FIFA World Cup was won by Spain, who defeated Argentina in the final held on July 19, 2026. This victory marked Spain's second World Cup title. (Source: Wikipedia article on "2026 FIFA World Cup final")

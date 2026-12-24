@@ -1,0 +1,41 @@
+70 arms on Ollama's wire under outputs\ch15, 6 models. 8 arms left out: other wires, and the smoke test
+
+WHAT EACH RUNG COSTS TO LOAD AND TO RUN
+Cold start, num_ctx 4096, temperature 0, seed 42. Memory is what Ollama's
+/api/ps reports; every row had it all in video memory.
+model                          arms    MiB   load s   prompt t/s   write t/s
+qwen3:0.6b                       14    887 1.89-2.00    3467-7058 277.5-303.5
+qwen3:1.7b                       14   1628 2.95-3.45    4579-5487 222.3-231.1
+qwen3:4b-instruct-2507-q4_K_M    14   3033 4.72-5.88    2610-4837 134.5-139.2
+qwen3:8b-q4_K_M                  12   5328 6.72-7.16    2147-2466   92.2-97.3
+qwen3:4b-instruct-2507-q8_0      14   4733 7.17-7.80    5365-5789 103.8-107.9
+qwen3:4b-instruct                 2   3033 4.44-4.69    4316-4475 137.3-137.7
+
+CAN IT FILL IN THE FORM? usable tool calls of attempted
+easy: Chapter 6's three tools, one string argument each.
+hard: ch15_hard_tools.py, the same three with three required arguments.
+model                               easy      hard   arguments left out of the hard calls
+qwen3:0.6b                           8/8      0/21   results x18, extracts x18, show_steps x3
+qwen3:1.7b                           8/8       6/9   extracts x3
+qwen3:4b-instruct-2507-q4_K_M        8/8       6/6   none
+qwen3:8b-q4_K_M                      6/6       6/6   none
+qwen3:4b-instruct-2507-q8_0          8/8       6/6   none
+qwen3:4b-instruct                    2/2         -   none
+
+ONE GGUF FILE, THREE WAYS TO RUN IT ON ONE CARD
+file                   server    state runs  out tok      wall s   its own t/s
+long_r1                ollama    cold     3      372   7.44-7.73   138.5-139.5
+long_r1                ollama    warm     3      372   2.69-2.73   139.5-140.0
+long_r1                lmstudio  warm     3      372   2.32-2.86   157.4-162.6
+long_rocm              lmstudio  warm     3      372   3.22-5.09   116.8-117.1
+r1                     ollama    cold     3       18   4.91-5.68   136.9-138.1
+r1                     ollama    warm     3       18   0.17-0.18   138.8-140.4
+short_r1               ollama    cold     3       18   5.15-5.40   137.6-141.8
+short_r1               ollama    warm     3       18   0.16-0.17   139.9-142.2
+short_r1               lmstudio  warm     3       18   0.14-1.16   142.3-153.1
+short_rocm             lmstudio  warm     3       18   0.18-0.28   116.1-116.9
+
+THE SAME MODEL WITH THE GPU TURNED OFF (num_gpu 0)
+arm    runs  out tok      wall s   prompt t/s   write t/s   load s VRAM
+gpu       2      372   7.72-7.73      791-868 136.7-140.2 4.95-5.03 3033 MiB
+cpu       2      372 19.55-20.47      131-142   21.3-21.4 1.81-2.82 0 MiB

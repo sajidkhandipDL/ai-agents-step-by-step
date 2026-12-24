@@ -1,0 +1,26 @@
+You:   Oʻzbekiston Respublikasining poytaxti Toshkent shahri.
+Agent: Özbekiston Respublikasining poytaxti Toşkent şahri.
+(4.9 s over HTTP)
+Execution 23: success, 2026-10-26 18:05:49.731 to 2026-10-26 18:05:54.580
+  When chat message received: 1 ms
+  Simple Memory: 0 ms, 0 ms
+  Ollama Chat Model: 3163 ms, 1354 ms
+  Uzbek alphabet (MCP): 49 ms
+  AI Agent: 1392 ms
+  tool call: Uzbek_alphabet__MCP__to_new_alphabet {"text": "Oʻzbekiston Respublikasining poytaxti Toshkent shahri.", "tool": "Uzbek_alphabet__MCP__to_new_alphabet"}
+    result: [{"response":[{"type":"text","text":"Özbekiston Respublikasining poytaxti Toşkent şahri."}],"structuredContent":{"result":"Özbekiston Respublikasining poytaxti Toşkent şahri."}}]
+  answer: Özbekiston Respublikasining poytaxti Toşkent şahri.
+
+You:   Endi buni ham yozing: Chorsu bozori va Choʻlpon koʻchasi.
+Agent: Çorsu bozori va Çölpon köçasi.
+(3.8 s over HTTP)
+Execution 24: success, 2026-10-26 18:05:54.651 to 2026-10-26 18:05:58.417
+  When chat message received: 1 ms
+  Simple Memory: 1 ms, 1 ms
+  Ollama Chat Model: 2614 ms, 979 ms
+  Uzbek alphabet (MCP): 22 ms
+  AI Agent: 1015 ms
+  tool call: Uzbek_alphabet__MCP__to_new_alphabet {"text": "Chorsu bozori va Choʻlpon koʻchasi.", "tool": "Uzbek_alphabet__MCP__to_new_alphabet"}
+    result: [{"response":[{"type":"text","text":"Çorsu bozori va Çölpon köçasi."}],"structuredContent":{"result":"Çorsu bozori va Çölpon köçasi."}}]
+  answer: Çorsu bozori va Çölpon köçasi.
+

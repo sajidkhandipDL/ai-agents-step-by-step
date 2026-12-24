@@ -1,0 +1,29 @@
+Passage 1 became 1024 numbers, starting 0.044, -0.032, -0.006, -0.065, 0.067
+
+bare sentences, English question:
+   0.602  Bhutan, South Sudan, Gibraltar and Kosovo made their FIFA Wo
+   0.557  On 5 June 2025, they qualified for the finals for the first 
+   0.501  The group consisted of Portugal, DR Congo, Uzbekistan, and C
+   0.382  AlphaGo won all but the fourth game; all games were won by r
+   0.360  Shakey the Robot was the first general-purpose mobile robot 
+
+bare sentences, Uzbek question:
+   0.551  On 5 June 2025, they qualified for the finals for the first 
+   0.531  Bhutan, South Sudan, Gibraltar and Kosovo made their FIFA Wo
+   0.440  AlphaGo won all but the fourth game; all games were won by r
+   0.432  The group consisted of Portugal, DR Congo, Uzbekistan, and C
+   0.419  Shakey the Robot was the first general-purpose mobile robot 
+
+title in front, English question:
+   0.766  On 5 June 2025, they qualified for the finals for the first 
+   0.565  Bhutan, South Sudan, Gibraltar and Kosovo made their FIFA Wo
+   0.487  The group consisted of Portugal, DR Congo, Uzbekistan, and C
+   0.351  Shakey the Robot was the first general-purpose mobile robot 
+   0.313  AlphaGo won all but the fourth game; all games were won by r
+
+title in front, Uzbek question:
+   0.634  On 5 June 2025, they qualified for the finals for the first 
+   0.470  Bhutan, South Sudan, Gibraltar and Kosovo made their FIFA Wo
+   0.410  Shakey the Robot was the first general-purpose mobile robot 
+   0.408  The group consisted of Portugal, DR Congo, Uzbekistan, and C
+   0.373  AlphaGo won all but the fourth game; all games were won by r

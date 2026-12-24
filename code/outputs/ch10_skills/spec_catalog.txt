@@ -1,0 +1,77 @@
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\academy-guide
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\academy-guide
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\algorithmic-art
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\algorithmic-art
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\brand-guidelines
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\brand-guidelines
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\canvas-design
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\canvas-design
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\claude-api
+Validation failed for C:\Users\<name>\ch10s\anthropics-skills\skills\claude-api:
+  - Description exceeds 1024 character limit (1068 chars)
+(exit 1)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\discernment-nudge
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\discernment-nudge
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\doc-coauthoring
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\doc-coauthoring
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\docx
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\docx
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\frontend-design
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\frontend-design
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\internal-comms
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\internal-comms
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\mcp-builder
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\mcp-builder
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\pdf
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\pdf
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\pptx
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\pptx
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\skill-creator
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\skill-creator
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\slack-gif-creator
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\slack-gif-creator
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\theme-factory
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\theme-factory
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\web-artifacts-builder
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\web-artifacts-builder
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\webapp-testing
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\webapp-testing
+(exit 0)
+
+PS> python -m skills_ref.cli validate C:\Users\<name>\ch10s\anthropics-skills\skills\xlsx
+Valid skill: C:\Users\<name>\ch10s\anthropics-skills\skills\xlsx
+(exit 0)
+

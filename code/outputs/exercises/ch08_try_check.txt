@@ -1,0 +1,3 @@
+supported:  A late book costs 500 so'm a day.
+removed:    Notebook computers can be borrowed for up to six hours.
+removed:    The library has a cafe on the second floor.

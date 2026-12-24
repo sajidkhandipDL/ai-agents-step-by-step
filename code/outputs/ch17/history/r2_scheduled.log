@@ -1,0 +1,36 @@
+---- 20/11/2026 13:07:20.81 starting 
+pipeline run 20261120T080720Z
+total 0.83 s
+  read_mail: 0.06 s in 1 call(s)
+  render: 0.75 s in 1 call(s)
+  prepare_upload: 0.0 s in 1 call(s)
+  report: 0.02 s in 1 call(s)
+A render request from lola@club.test came in: Lock test, please render
+
+Rendered 5 pictures into pipeline.mp4: 10.0 seconds, 300 frames, 1280x720, 59827 bytes.
+ffmpeg took 0.60 s over 5 segments and 0.11 s to join them.
+
+The upload request is built and NOT sent. It is a POST to
+  https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status
+with 59827 bytes of video behind it, and it is missing one line:
+  Authorization: Bearer <token>
+Supplying that line means signing in, so it is yours to do. The whole request is saved as pipeline_upload_request_20261120T080720Z.json.
+---- 20/11/2026 13:07:21.74 exit 0 
+---- 20/11/2026 13:10:00.94 starting 
+pipeline run 20261120T081001Z
+total 2.57 s
+  read_mail: 1.72 s in 1 call(s)
+  render: 0.81 s in 1 call(s)
+  prepare_upload: 0.0 s in 1 call(s)
+  report: 0.04 s in 1 call(s)
+A render request from lola@club.test came in: Five pictures from Saturday, please render
+
+Rendered 5 pictures into pipeline.mp4: 10.0 seconds, 300 frames, 1280x720, 59827 bytes.
+ffmpeg took 0.62 s over 5 segments and 0.10 s to join them.
+
+The upload request is built and NOT sent. It is a POST to
+  https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status
+with 59827 bytes of video behind it, and it is missing one line:
+  Authorization: Bearer <token>
+Supplying that line means signing in, so it is yours to do. The whole request is saved as pipeline_upload_request_20261120T081001Z.json.
+---- 20/11/2026 13:10:03.60 exit 0 

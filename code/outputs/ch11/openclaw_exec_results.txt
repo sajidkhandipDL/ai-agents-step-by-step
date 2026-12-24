@@ -1,0 +1,23 @@
+OpenClaw 2026.10.7, tool calls and results from its trajectory exports (times in UTC), October 26-27, 2026.
+
+Run 1: gateway started without Python on its PATH
+21:04:25 call   write {"path": "$WORKSPACE_DIR\\openclaw-ws\\hello.md", "content": "1. Start with the basics: Learn the syntax, ...
+21:04:25 result write ok: Successfully wrote 342 bytes to $WORKSPACE_DIR\openclaw-ws\hello.md
+21:04:46 call   read {"path": "$WORKSPACE_DIR\\openclaw-ws\\hello.md"}
+21:04:46 result read ok: 1. Start with the basics: Learn the syntax, data types, and control structures like loops and conditionals.
+21:06:59 call   exec {"command": "python --version", "title": "Check installed Python version"}
+21:07:00 result exec failed: Exec denied (SYSTEM_RUN_DENIED: approval requires a resolved executable): python --version
+21:08:28 call   exec {"command": "python --version", "title": "Check installed Python version", "ask": "approved"}
+21:08:28 result exec failed: Exec denied (SYSTEM_RUN_DENIED: approval requires a resolved executable): python --version
+
+Run 2: Python on the gateway's PATH, Edge dashboard connected
+21:18:36 call   exec {"command": "python --version", "title": "Check Python version", "yieldMs": 10000, "awaitResults": true}
+21:19:03 result exec ok: Python 3.12.10
+21:20:34 call   read {"path": "hello.md"}
+21:20:34 result read ok: 1. Start with the basics: Learn the syntax, data types, and control structures like loops and conditionals.
+
+Run 3: after the session restart
+21:33:08 call   exec {"command": "Remove-Item hello.md", "title": "Remove hello.md file"}
+21:33:08 result exec failed: Exec denied (SYSTEM_RUN_DENIED: approval requires a resolved executable): Remove-Item hello.md
+21:38:40 call   exec {"command": "cmd /c del hello.md", "title": "Delete hello.md file", "ask": "system"}
+21:38:41 result exec failed: exec denied: Headless runs cannot wait for interactive exec approval.

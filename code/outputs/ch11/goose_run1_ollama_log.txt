@@ -1,0 +1,26 @@
+Ollama 0.40.11 server log, goose session 1 (qwen3:4b-instruct, Ollama's default 4096-token context, goose's eight default extensions), October 27, 2026. Lines kept: each request and each slot's prompt size.
+slot      release: id  0 | task 0 | stop processing: n_tokens = 195, truncated = 0
+[GIN] 2026/10/27 - 01:35:52 | 200 |   14.54s |       127.0.0.1 | POST     "/v1/chat/completions"
+[GIN] 2026/10/27 - 01:36:44 | 200 |  12.16ms |       127.0.0.1 | POST     "/api/show"
+[GIN] 2026/10/27 - 01:36:44 | 200 |  11.02ms |       127.0.0.1 | POST     "/api/show"
+slot   operator(): id  0 | task 22 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 423
+slot      release: id  0 | task 22 | stop processing: n_tokens = 428, truncated = 0
+[GIN] 2026/10/27 - 01:36:45 | 200 | 900.09ms |       127.0.0.1 | POST     "/v1/chat/completions"
+slot   operator(): id  0 | task 29 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3753
+[GIN] 2026/10/27 - 01:36:53 | 200 |    9.53s |       127.0.0.1 | POST     "/v1/chat/completions"
+slot      release: id  0 | task 29 | stop processing: n_tokens = 3819, truncated = 0
+slot   operator(): id  0 | task 104 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3839
+slot      release: id  0 | task 104 | stop processing: n_tokens = 3877, truncated = 0
+[GIN] 2026/10/27 - 01:37:39 | 200 |    5.26s |       127.0.0.1 | POST     "/v1/chat/completions"
+slot   operator(): id  0 | task 144 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3894
+slot      release: id  0 | task 144 | stop processing: n_tokens = 3926, truncated = 0
+[GIN] 2026/10/27 - 01:38:13 | 200 |    3.66s |       127.0.0.1 | POST     "/v1/chat/completions"
+slot   operator(): id  0 | task 178 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 4015
+slot      release: id  0 | task 178 | stop processing: n_tokens = 2070, truncated = 1
+[GIN] 2026/10/27 - 01:38:55 | 200 |    9.08s |       127.0.0.1 | POST     "/v1/chat/completions"
+slot   operator(): id  0 | task 280 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 4048
+slot      release: id  0 | task 280 | stop processing: n_tokens = 4088, truncated = 0
+[GIN] 2026/10/27 - 01:39:46 | 200 |    7.27s |       127.0.0.1 | POST     "/v1/chat/completions"
+slot   operator(): id  0 | task 329 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 4051
+slot      release: id  0 | task 329 | stop processing: n_tokens = 2063, truncated = 1
+[GIN] 2026/10/27 - 01:40:28 | 200 |    5.43s |       127.0.0.1 | POST     "/v1/chat/completions"

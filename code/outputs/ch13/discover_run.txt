@@ -1,0 +1,31 @@
+== 1. python -m unittest discover ==
+----------------------------------------------------------------------
+Ran 0 tests in 0.000s
+
+NO TESTS RAN
+
+== 2. python -m unittest ch13_assistant_tests ==
+usage: ch13_assistant [-h] [--config CONFIG] [--log LOG] [--model MODEL]
+                      [--num-ctx NUM_CTX] [--max-steps MAX_STEPS] [--no-check]
+                      {ask,config} ...
+ch13_assistant: error: the following arguments are required: command
+...usage: ch13_assistant ask [-h] question
+ch13_assistant ask: error: the following arguments are required: question
+......
+----------------------------------------------------------------------
+Ran 9 tests in 0.017s
+
+OK
+
+== 3. python -m unittest discover -p "ch13_*tests.py" ==
+usage: ch13_assistant [-h] [--config CONFIG] [--log LOG] [--model MODEL]
+                      [--num-ctx NUM_CTX] [--max-steps MAX_STEPS] [--no-check]
+                      {ask,config} ...
+ch13_assistant: error: the following arguments are required: command
+...usage: ch13_assistant ask [-h] question
+ch13_assistant ask: error: the following arguments are required: question
+......
+----------------------------------------------------------------------
+Ran 9 tests in 0.007s
+
+OK

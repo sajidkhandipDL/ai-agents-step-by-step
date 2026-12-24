@@ -1,0 +1,2 @@
+18:44:28 received /update?question=When does the first bus leave Registan?
+18:44:28 received /favicon.ico

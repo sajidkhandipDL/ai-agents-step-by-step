@@ -1,0 +1,12 @@
+n8n 2.44.7, workflow "Ch10 Wikipedia summary", execution 1, October 26, 2026 (status: success; started 17:30:04.903Z, stopped 17:30:05.748Z)
+Node                               Items out   Time
+When clicking 'Execute workflow'   1           9 ms
+Get Wikipedia summary              1           424 ms
+Keep three fields                  1           141 ms
+
+Output of "Keep three fields":
+{
+  "title": "Tashkent",
+  "description": "Capital and largest city of Uzbekistan",
+  "summary": "Tashkent, also spelled Toshkent, is the capital and largest city of Uzbekistan. It is the most populous city in Central Asia, with a population of more than 3.1 million people as of July 1, 2025. It is located in northeastern Uzbekistan. Tashkent's history stretches back centuries as part of the ancient Silk Road, the network of trade routes that connected the Eastern world and the Western world. The city has long been a crossroads of cultures, goods and ideas."
+}

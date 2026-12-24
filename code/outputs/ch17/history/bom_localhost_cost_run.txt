@@ -1,0 +1,10 @@
+﻿getaddrinfo('localhost') 0.0053 s -> [('AF_INET6', '::1'), ('AF_INET', '127.0.0.1')]
+connect ::1        2.0473 s  [WinError 10061] No connection could be made because the target machine actively refused it
+connect 127.0.0.1  0.0002 s  connected
+http://localhost:11434/api/chat
+  wall   3.070 2.081 2.049 2.110 2.081
+  server 1.036 0.030 0.029 0.031 0.032
+http://127.0.0.1:11434/api/chat
+  wall   0.038 0.046 0.046 0.025 0.036
+  server 0.025 0.025 0.024 0.024 0.025
+saved localhost_cost.json

@@ -1,0 +1,26 @@
+The model's answer gave this hook 9.8/10:
+
+  Imagine walking through the heart of Samarkand and seeing the Registan—where history, culture, and beauty collide. This is the most iconic square in the world.
+  ------------------------------------------------------------------------
+    SPECIFICITY   52  ##########
+    ADDRESS       26  #####
+    STAKES        22  ####
+    CURIOSITY     24  ####
+    BREVITY       86  #################
+    VERDICT       34  WEAK
+    formula      The Receipt  (1 pattern matched)
+    weakest      STAKES - name what it costs them to keep doing it the current way 
+
+The model's answer gave this hook 9.5/10:
+
+  What if I told you that one square in Samarkand holds more history than any museum in the world? The Registan is not just a place—it’s a living story.
+  ------------------------------------------------------------------------
+    SPECIFICITY   47  #########
+    ADDRESS       76  ###############
+    STAKES        22  ####
+    CURIOSITY     41  ########
+    BREVITY       51  ##########
+    VERDICT       37  WEAK
+    formula      The Question  (1 pattern matched)
+    weakest      STAKES - name what it costs them to keep doing it the current way 
+

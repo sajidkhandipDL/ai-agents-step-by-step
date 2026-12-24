@@ -1,0 +1,7 @@
+Prompt: Suggest one name for a research assistant program. Reply with the name only.
+Most likely first tokens:
+  'Research'    31.4%
+  'In'          20.0%
+  'Ins'          9.7%
+  'Bright'       9.1%
+  'Intel'        7.4%

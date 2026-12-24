@@ -1,0 +1,16 @@
+$ -X utf8 ch15_bench.py --model qwen3:1.7b --question arithmetic --tag r2 --cold --think false --tools easy
+model: qwen3:1.7b  wire: ollama  port: 11434  think: false  tools: easy  question: arithmetic
+Question: What is 30000 * 0.0002057 * 11838.92?
+step 1: read 418 tokens, wrote 44, 3.7 s
+  tool call: {"name": "calculate", "arguments": {"expression": "30000 * 0.0002057 * 11838.92"}}
+  usable: True
+  tool result: 73057.97532 ...
+step 2: read 485 tokens, wrote 72, 0.4 s
+Answer: The result of the calculation is approximately 73,057.98. This was obtained by multiplying 30,000 by 0.0002057 and then by 11,838.92. 
+
+This information is based on the calculation function used to perform the arithmetic operation.
+wall: 4.1 s  steps: 2
+tool calls: 1 attempted, 1 usable; push-backs: 0
+wrote outputs\ch15\bench_arithmetic_qwen3_1_7b_ollama_r2.json
+
+exit: 0  batch seconds: 8.3

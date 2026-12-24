@@ -1,0 +1,28 @@
+Using an approximate input token count for model 'qwen3:4b-instruct': assuming one token per four characters because a native token count is unavailable.
+The context window of model 'qwen3:4b-instruct' is unknown, so CrewAI assumes 8,192 tokens (6,963 usable). If the model's window is different, pass it as LLM(model=..., context_window_size=<tokens>).
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'qwen3:4b-instruct': assuming one token per four characters because a native token count is unavailable.
+question: Who scored Uzbekistan's first goal at a FIFA World Cup?
+model: ollama/qwen3:4b-instruct at http://127.0.0.1:11434
+telemetry: CREWAI_DISABLE_TELEMETRY=true, set before start
+
+
+┌───────────────────────────── Execution Traces ──────────────────────────────┐
+│                                                                             │
+│  🔍 Detailed execution traces are available!                                │
+│                                                                             │
+│  View insights including:                                                   │
+│    • Agent decision-making process                                          │
+│    • Task execution flow and timing                                         │
+│    • Tool usage details                                                     │
+│                                                                             │
+│  These traces are stored locally and may contain prompts, inputs, and       │
+│  outputs. Sharing uploads them to CrewAI.                                   │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+Share this execution trace with CrewAI? [y/N] (20s timeout): 
+kickoff returned after 6 s
+
+answer:
+Rizvan Kholmatov scored Uzbekistan's first goal at a FIFA World Cup during their match against Japan in the 2022 FIFA World Cup. The goal was scored in the 78th minute.
+
+usage_metrics: total_tokens=694 prompt_tokens=500 cached_prompt_tokens=10 completion_tokens=194 reasoning_tokens=0 cache_creation_tokens=0 successful_requests=4

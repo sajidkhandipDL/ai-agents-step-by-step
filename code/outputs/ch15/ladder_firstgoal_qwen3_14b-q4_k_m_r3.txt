@@ -1,0 +1,14 @@
+$ -X utf8 ch15_bench.py --model qwen3:14b-q4_K_M --question firstgoal --tag r3 --cold --think false --tools easy
+model: qwen3:14b-q4_K_M  wire: ollama  port: 11434  think: false  tools: easy  question: firstgoal
+Question: Who scored Uzbekistan's first goal at a FIFA World Cup?
+step 1: read 401 tokens, wrote 33, 13.3 s
+  tool call: {"name": "wikipedia_search", "arguments": {"query": "Who scored Uzbekistan's first goal at a FIFA World Cup?"}}
+  usable: True
+  tool result: 2026 FIFA World Cup Group K: Group K of the 2026 FIFA World Cup took place from June 17 to 27, 2026. The group consisted of Portugal, DR Congo, Uzbeki ...
+step 2: read 942 tokens, wrote 20, 0.7 s
+Answer: The information provided does not mention who scored Uzbekistan's first goal at a FIFA World Cup.
+wall: 15.2 s  steps: 2
+tool calls: 1 attempted, 1 usable; push-backs: 0
+wrote outputs\ch15\bench_firstgoal_qwen3_14b_q4_k_m_ollama_r3.json
+
+exit: 0  batch seconds: 19.4

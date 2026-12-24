@@ -1,0 +1,61 @@
+Memory breakdowns printed by Ollama while this chapter's runs loaded each model. Read out of
+%LOCALAPPDATA%\Ollama\server.log by ch15_memory_log.py, which attaches each line to the
+model that was loading when the server printed it. Nothing is edited.
+
+  total = free + (self = weights + context + compute) + unaccounted
+
+model                       num_ctx   self  weights  context  compute  layers  kv  head
+qwen3:0.6b                     4096    887      409      448       30      28   8   128
+qwen3:1.7b                     4096   1627     1123      448       56      28   8   128
+qwen3:4b-instruct              4096   3032     2375      576       81      36   8   128
+qwen3:4b-instruct-2507-q8_0    4096   4733     4076      576       81      36   8   128
+qwen3:8b-q4_K_M                4096   5327     4643      576      108      36   8   128
+qwen3:4b-instruct             32768   7201     2375     4608      218      36   8   128
+qwen3:4b-instruct-2507-fp16    4096   8329     7672      576       81      36   8   128
+qwen3:14b-q4_K_M               4096   9209     8423      640      146      40   8   128
+
+The server's own lines, in the same order:
+  common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16140 + ( 887 =   409 +     448 +      30)
+  common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16140 + (1627 =  1123 +     448 +      56)
+  common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16140 + (3032 =  2375 +     576 +      81)
+  common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16140 + (4733 =  4076 +     576 +      81)
+  common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16140 + (5327 =  4643 +     576 +     108)
+  common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16140 + (7201 =  2375 +    4608 +     218)
+  common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16140 + (8329 =  7672 +     576 +      81)
+  common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16140 + (9209 =  8423 +     640 +     146)
+
+And the shape lines each of those loads printed, which the cache
+arithmetic uses. The log rotates, so they are kept here rather than
+left in it:
+  qwen3:0.6b at num_ctx 4096:
+    print_info: n_layer               = 28
+    print_info: n_head_kv             = 8
+    print_info: n_embd_head_k         = 128
+  qwen3:1.7b at num_ctx 4096:
+    print_info: n_layer               = 28
+    print_info: n_head_kv             = 8
+    print_info: n_embd_head_k         = 128
+  qwen3:4b-instruct at num_ctx 4096:
+    print_info: n_layer               = 36
+    print_info: n_head_kv             = 8
+    print_info: n_embd_head_k         = 128
+  qwen3:4b-instruct-2507-q8_0 at num_ctx 4096:
+    print_info: n_layer               = 36
+    print_info: n_head_kv             = 8
+    print_info: n_embd_head_k         = 128
+  qwen3:8b-q4_K_M at num_ctx 4096:
+    print_info: n_layer               = 36
+    print_info: n_head_kv             = 8
+    print_info: n_embd_head_k         = 128
+  qwen3:4b-instruct at num_ctx 32768:
+    print_info: n_layer               = 36
+    print_info: n_head_kv             = 8
+    print_info: n_embd_head_k         = 128
+  qwen3:4b-instruct-2507-fp16 at num_ctx 4096:
+    print_info: n_layer               = 36
+    print_info: n_head_kv             = 8
+    print_info: n_embd_head_k         = 128
+  qwen3:14b-q4_K_M at num_ctx 4096:
+    print_info: n_layer               = 40
+    print_info: n_head_kv             = 8
+    print_info: n_embd_head_k         = 128

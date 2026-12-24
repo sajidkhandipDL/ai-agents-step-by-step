@@ -1,0 +1,102 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 189, in _run_module_as_main
+  File "<frozen runpy>", line 148, in _get_module_details
+  File "<frozen runpy>", line 112, in _get_module_details
+  File "C:\Users\<name>\ch16b\gitenv\Lib\site-packages\mcp_server_git\__init__.py", line 7, in <module>
+    from .server import serve
+  File "C:\Users\<name>\ch16b\gitenv\Lib\site-packages\mcp_server_git\server.py", line 37, in <module>
+    from mcp.server.context import CallNext, HandlerResult, ServerRequestContext
+  File "C:\Users\<name>\ch16b\gitenv\Lib\site-packages\mcp\__init__.py", line 1, in <module>
+    from mcp_types import (
+  File "C:\Users\<name>\ch16b\gitenv\Lib\site-packages\mcp_types\__init__.py", line 8, in <module>
+    from mcp_types._types import (
+  File "C:\Users\<name>\ch16b\gitenv\Lib\site-packages\mcp_types\_types.py", line 13, in <module>
+    from pydantic import (
+  File "C:\Users\<name>\ch16b\gitenv\Lib\site-packages\pydantic\__init__.py", line 5, in <module>
+    from ._migration import getattr_migration
+  File "C:\Users\<name>\ch16b\gitenv\Lib\site-packages\pydantic\_migration.py", line 5, in <module>
+    from pydantic.warnings import PydanticDeprecatedSince20
+  File "C:\Users\<name>\ch16b\gitenv\Lib\site-packages\pydantic\warnings.py", line 5, in <module>
+    from .version import version_short
+  File "C:\Users\<name>\ch16b\gitenv\Lib\site-packages\pydantic\version.py", line 7, in <module>
+    from pydantic_core import __version__ as __pydantic_core_version__
+  File "C:\Users\<name>\ch16b\gitenv\Lib\site-packages\pydantic_core\__init__.py", line 8, in <module>
+    from ._pydantic_core import (
+ImportError: DLL load failed while importing _pydantic_core: An Application Control policy has blocked this file.
+  + Exception Group Traceback (most recent call last):
+  |   File "C:\Books\ai-agents-book\code\ch16_connect.py", line 73, in <module>
+  |     sys.exit(main())
+  |              ^^^^^^
+  |   File "C:\Books\ai-agents-book\code\ch16_connect.py", line 68, in main
+  |     asyncio.run(run(command, options.tool, json.loads(options.args),
+  |   File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 195, in run
+  |     return runner.run(main)
+  |            ^^^^^^^^^^^^^^^^
+  |   File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+  |     return self._loop.run_until_complete(task)
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 691, in run_until_complete
+  |     return future.result()
+  |            ^^^^^^^^^^^^^^^
+  |   File "C:\Books\ai-agents-book\code\ch16_connect.py", line 33, in run
+  |     async with Client(server) as client:
+  |                ^^^^^^^^^^^^^^
+  |   File "C:\Books\ai-agents-book\.venv\Lib\site-packages\mcp\client\client.py", line 458, in __aenter__
+  |     async with AsyncExitStack() as exit_stack:
+  |                ^^^^^^^^^^^^^^^^
+  |   File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 754, in __aexit__
+  |     raise exc_details[1]
+  |   File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 737, in __aexit__
+  |     cb_suppress = await cb(*exc_details)
+  |                   ^^^^^^^^^^^^^^^^^^^^^^
+  |   File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 231, in __aexit__
+  |     await self.gen.athrow(value)
+  |   File "C:\Books\ai-agents-book\.venv\Lib\site-packages\mcp\client\stdio.py", line 201, in stdio_client
+  |     async with anyio.create_task_group() as tg:
+  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "C:\Books\ai-agents-book\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 847, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Exception Group Traceback (most recent call last):
+    |   File "C:\Books\ai-agents-book\.venv\Lib\site-packages\mcp\client\stdio.py", line 205, in stdio_client
+    |     yield read_stream, write_stream
+    |   File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 737, in __aexit__
+    |     cb_suppress = await cb(*exc_details)
+    |                   ^^^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\Books\ai-agents-book\.venv\Lib\site-packages\mcp\client\session.py", line 514, in __aexit__
+    |     result = await self._task_group.__aexit__(exc_type, exc_val, exc_tb)
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\Books\ai-agents-book\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 847, in __aexit__
+    |     raise BaseExceptionGroup(
+    | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+    +-+---------------- 1 ----------------
+      | Traceback (most recent call last):
+      |   File "C:\Books\ai-agents-book\.venv\Lib\site-packages\mcp\client\_probe.py", line 70, in negotiate_auto
+      |     raw = await session.send_discover(version)
+      |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |   File "C:\Books\ai-agents-book\.venv\Lib\site-packages\mcp\client\session.py", line 752, in send_discover
+      |     raw = await self._dispatcher.send_raw_request(data["method"], data.get("params"), opts)
+      |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |   File "C:\Books\ai-agents-book\.venv\Lib\site-packages\mcp\shared\jsonrpc_dispatcher.py", line 461, in send_raw_request
+      |     raise MCPError(code=outcome.code, message=outcome.message, data=outcome.data)
+      | mcp.shared.exceptions.MCPError: Connection closed
+      | 
+      | During handling of the above exception, another exception occurred:
+      | 
+      | Traceback (most recent call last):
+      |   File "C:\Books\ai-agents-book\.venv\Lib\site-packages\mcp\client\client.py", line 465, in __aenter__
+      |     await negotiate_auto(session)
+      |   File "C:\Books\ai-agents-book\.venv\Lib\site-packages\mcp\client\_probe.py", line 81, in negotiate_auto
+      |     await session.initialize()  # every other rpc-error → legacy (the denylist)
+      |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |   File "C:\Books\ai-agents-book\.venv\Lib\site-packages\mcp\client\session.py", line 654, in initialize
+      |     result = await self.send_request(
+      |              ^^^^^^^^^^^^^^^^^^^^^^^^
+      |   File "C:\Books\ai-agents-book\.venv\Lib\site-packages\mcp\client\session.py", line 586, in send_request
+      |     raw = await self._dispatcher.send_raw_request(method, data.get("params"), opts)
+      |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |   File "C:\Books\ai-agents-book\.venv\Lib\site-packages\mcp\shared\jsonrpc_dispatcher.py", line 340, in send_raw_request
+      |     raise MCPError(code=CONNECTION_CLOSED, message="Connection closed")
+      | mcp.shared.exceptions.MCPError: Connection closed
+      +------------------------------------

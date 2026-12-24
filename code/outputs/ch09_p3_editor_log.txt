@@ -1,0 +1,13 @@
+INFO:     Started server process [29420]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9998 (Press CTRL+C to quit)
+INFO:     127.0.0.1:65375 - "GET /.well-known/agent-card.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65388 - "GET /.well-known/agent-card.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65388 - "GET /.well-known/agent-card.json HTTP/1.1" 200 OK
+tool call: {"name": "to_new_alphabet", "arguments": {"text": "Toshkent — Oʻzbekistonning poytaxti va eng yirik shahri, aholisi boʻyicha Markaziy Osiyodagi eng yirik qadimiy shaharlardan biri. Oʻzbekistonning shimoli-sharqiy qismida, Qozogʻiston bilan chegaraga yaqin qismda joylashgan boʻlib, maydoni 631.29 km2 ni tashkil etadi."}}
+INFO:     127.0.0.1:65388 - "POST / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59456 - "GET /.well-known/agent-card.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59456 - "GET /.well-known/agent-card.json HTTP/1.1" 200 OK
+tool call: {"name": "to_new_alphabet", "arguments": {"text": "Toshkent — Oʻzbekistonning poytaxti va eng yirik shahri, aholisi boʻyicha Markaziy Osiyodagi eng yirik qadimiy shaharlardan biri. Oʻzbekistonning shimoli-sharqiy qismida, Qozogʻiston bilan chegaraga yaqin qismda joylashgan boʻlib, maydoni 631.29 km2 ni tashkil etadi."}}
+INFO:     127.0.0.1:59456 - "POST / HTTP/1.1" 200 OK

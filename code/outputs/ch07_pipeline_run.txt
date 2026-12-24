@@ -1,0 +1,19 @@
+1. Search: 10 articles, 0.7 s
+      2026 FIFA World Cup Group K
+      2026 FIFA World Cup
+      2024 FIFA Futsal World Cup
+      2026 FIFA World Cup qualification
+      2026 FIFA World Cup Group J
+      Uzbekistan national football team
+      2026 FIFA World Cup Group C
+      2026 Uzbekistan Super League
+      2026 FIFA World Cup squads
+      Uzbekistan at the FIFA World Cup
+2. Read in full and split: 354 paragraphs of 80+ characters, 5.9 s
+3. Embed: 354 vectors of 1024 numbers, 33.6 s
+4. Rank by cosine similarity: 2.2 s
+5. Hand the top 4 to the model:
+   0.831  Uzbekistan at the FIFA World Cup: On 17 June 2026, Abbosbek Fayzul
+   0.771  Uzbekistan at the FIFA World Cup: Uzbekistan appeared in the FIFA 
+   0.770  Uzbekistan national football team: Uzbekistan were unbeaten throug
+   0.753  Uzbekistan national football team: In their final game against Chi

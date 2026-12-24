@@ -1,0 +1,4 @@
+http://arxiv.org/abs/2405.16887v2 | A Large Language Model-based multi-agent manufacturing system for intelligent shopfloor
+  published 2024-05-27 | first authors: Zhen Zhao, Dunbing Tang, Changchun Liu
+http://arxiv.org/abs/2312.11970v1 | Large Language Models Empowered Agent-based Modeling and Simulation: A Survey and Perspectives
+  published 2023-12-19 | first authors: Chen Gao, Xiaochong Lan, Nian Li

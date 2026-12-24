@@ -1,0 +1,72 @@
+{"at": "2026-11-20T04:40:42+00:00", "run": "20261120T044042Z", "kind": "start", "pid": 7608, "approve": false}
+{"at": "2026-11-20T04:40:42+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "read"}
+{"at": "2026-11-20T04:40:42+00:00", "run": "20261120T044042Z", "kind": "read", "messages": 12}
+{"at": "2026-11-20T04:40:42+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "read", "seconds": 0.05}
+{"at": "2026-11-20T04:40:42+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "decide"}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "decide", "seconds": 0.99}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "labelled", "uid": "1", "subject": "Can you cut last week's five photos?", "tray": "render", "said": "render", "seconds": 0.991}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "draft"}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "draft", "seconds": 0.25}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "draft_rejected", "uid": "1", "why": ["price"], "draft": "The pictures and captions have been queued for rendering. The video will be sent back when done\u2014no date, no time, no pri"}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "drafted", "uid": "1", "words": 20, "seconds": 0.251, "rejected": ["price"]}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "send"}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "prepared", "action": "reply to lola@club.test", "to": "lola@club.test", "words": 20}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "send", "seconds": 0.0}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "decide"}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "decide", "seconds": 0.08}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "labelled", "uid": "2", "subject": "Re-render with bigger captions", "tray": "render", "said": "render", "seconds": 0.083}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "draft"}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "draft", "seconds": 0.24}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "draft_rejected", "uid": "2", "why": ["price"], "draft": "Pictures and captions are queued for rendering. The video will be sent back when done\u2014no date, no time, no price."}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "drafted", "uid": "2", "words": 20, "seconds": 0.238, "rejected": ["price"]}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "send"}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "prepared", "action": "reply to team@fergana-news.test", "to": "team@fergana-news.test", "words": 20}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "send", "seconds": 0.0}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "decide"}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "decide", "seconds": 0.05}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "labelled", "uid": "3", "subject": "Slideshow for Friday", "tray": "render", "said": "render", "seconds": 0.054}
+{"at": "2026-11-20T04:40:43+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "draft"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "draft", "seconds": 0.24}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "draft_rejected", "uid": "3", "why": ["price"], "draft": "The pictures and captions are queued for rendering. The video will be sent back when done\u2014no date, no time, no price."}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "drafted", "uid": "3", "words": 20, "seconds": 0.243, "rejected": ["price"]}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "send"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "prepared", "action": "reply to sardor@school.test", "to": "sardor@school.test", "words": 20}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "send", "seconds": 0.0}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "decide"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "decide", "seconds": 0.06}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "labelled", "uid": "4", "subject": "one more video please", "tray": "render", "said": "render", "seconds": 0.055}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "filed", "uid": "4", "tray": "render", "why": "cap of 3 replies reached"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "decide"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "decide", "seconds": 0.04}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "labelled", "uid": "5", "subject": "Video of the final, plus a question", "tray": "render", "said": "render", "seconds": 0.037}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "filed", "uid": "5", "tray": "render", "why": "cap of 3 replies reached"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "decide"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "decide", "seconds": 0.04}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "labelled", "uid": "6", "subject": "What format do you need?", "tray": "question", "said": "question", "seconds": 0.035}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "filed", "uid": "6", "tray": "question", "why": "tray question is filed, not answered"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "decide"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "decide", "seconds": 0.05}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "labelled", "uid": "7", "subject": "Who holds the rights?", "tray": "question", "said": "question", "seconds": 0.051}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "filed", "uid": "7", "tray": "question", "why": "tray question is filed, not answered"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "decide"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "decide", "seconds": 0.03}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "labelled", "uid": "8", "subject": "Did you get my folder?", "tray": "question", "said": "question", "seconds": 0.034}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "filed", "uid": "8", "tray": "question", "why": "tray question is filed, not answered"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "decide"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "decide", "seconds": 0.04}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "labelled", "uid": "9", "subject": "This week in video: 7 tips", "tray": "newsletter", "said": "newsletter", "seconds": 0.037}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "filed", "uid": "9", "tray": "newsletter", "why": "tray newsletter is filed, not answered"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "decide"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "decide", "seconds": 0.07}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "labelled", "uid": "10", "subject": "December meetup announced", "tray": "newsletter", "said": "newsletter", "seconds": 0.068}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "filed", "uid": "10", "tray": "newsletter", "why": "tray newsletter is filed, not answered"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "decide"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "decide", "seconds": 0.04}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "labelled", "uid": "11", "subject": "Invoice 4471 for your storage", "tray": "other", "said": "other", "seconds": 0.038}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "filed", "uid": "11", "tray": "other", "why": "tray other is filed, not answered"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_start", "stage": "decide"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "stage_end", "stage": "decide", "seconds": 0.05}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "labelled", "uid": "12", "subject": "Your parcel was delivered", "tray": "other", "said": "other", "seconds": 0.05}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "filed", "uid": "12", "tray": "other", "why": "tray other is filed, not answered"}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "report", "total_seconds": 2.33, "prepared": 3}
+{"at": "2026-11-20T04:40:44+00:00", "run": "20261120T044042Z", "kind": "end", "status": "ok", "detail": ""}

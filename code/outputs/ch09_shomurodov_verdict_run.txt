@@ -1,0 +1,8 @@
+Claim: Eldor Shomurodov scored Uzbekistan's first goal at a FIFA World Cup in the first half of their match against DR Congo during the 2026 FIFA World Cup.
+Evidence: 2026 FIFA World Cup Group K: Uzbekistan scored an early lead against the determined DR Congo team by Eldor Shomurodov in the first half, though a costly mistake in the second half resulted in Yoane Wissa to score an equalizer. 2026 FIFA World Cup Group K: The goal was Uzbekistan's first-ever goal at a World Cup finals. Uzbekistan at the FIFA World Cup: On 17 June 2026, Abbosbek Fayzullaev scored Uzbekistan's first-ever FIFA World Cup goal, coming in the 60th minute of their opening match against Colombia in Mexico City.
+Verdict: False
+
+Claim: This goal marked Uzbekistan's first-ever goal at a World Cup finals.
+Evidence: 2026 FIFA World Cup Group K: The goal was Uzbekistan's first-ever goal at a World Cup finals. Uzbekistan at the FIFA World Cup: On 17 June 2026, Abbosbek Fayzullaev scored Uzbekistan's first-ever FIFA World Cup goal, coming in the 60th minute of their opening match against Colombia in Mexico City. Uzbekistan at the FIFA World Cup: Uzbekistan appeared in the FIFA World Cup for the first time in 2026.
+Verdict: True
+

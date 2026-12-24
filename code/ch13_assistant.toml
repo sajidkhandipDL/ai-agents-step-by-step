@@ -1,0 +1,23 @@
+# From the book "AI Agents, Step by Step", Volume 1
+# by Sajid Khan, Ahmed Aziz, and Hamidreza Namazi
+# Settings for ch13_assistant.py. Every line is optional: anything left
+# out keeps the program's built-in default. The command line beats this
+# file, and this file beats the default.
+
+model = "qwen3:4b-instruct"
+host = "http://localhost:11434"
+num_ctx = 4096
+temperature = 0
+seed = 42
+max_steps = 6
+check = true
+log = "outputs/ch13/assistant.log"
+
+# The MCP servers the agent takes its tools from, started in this order.
+# Chapter 9's server gives search_passages, arxiv_search and calculate.
+# Chapter 12's browser server goes in the same list once Playwright is
+# installed again (Appendix A.8). Each server here is started with the
+# same Python that runs ch13_assistant.py, and A.8 installs Playwright
+# into the book's .venv, not into .venv-ch13:
+#   servers = ["ch09_server.py", "ch12_browser_server.py"]
+servers = ["ch09_server.py"]

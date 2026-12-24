@@ -1,0 +1,30 @@
+{
+  "source": {
+    "timezone": "Asia/Tashkent",
+    "datetime": "2026-10-26T12:00:00+05:00",
+    "day_of_week": "Monday",
+    "is_dst": false
+  },
+  "target": {
+    "timezone": "America/New_York",
+    "datetime": "2026-10-26T03:00:00-04:00",
+    "day_of_week": "Monday",
+    "is_dst": true
+  },
+  "time_difference": "-9.0h"
+}
+{
+  "source": {
+    "timezone": "Asia/Tashkent",
+    "datetime": "2026-10-26T20:15:00+05:00",
+    "day_of_week": "Monday",
+    "is_dst": false
+  },
+  "target": {
+    "timezone": "America/New_York",
+    "datetime": "2026-10-26T11:15:00-04:00",
+    "day_of_week": "Monday",
+    "is_dst": true
+  },
+  "time_difference": "-9.0h"
+}

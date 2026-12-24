@@ -1,0 +1,12 @@
+OpenHands (Agent Canvas automation service): 10/27/2026 2:51:03 AM, event 3077
+  Code Integrity determined that a process (...\Python312\python.exe) attempted to load
+  ...\site-packages\sqlalchemy\util\_collections_cy.cp312-win_amd64.pyd that did not meet
+  the Enterprise signing level requirements or violated code integrity policy (Policy
+  ID:{0283ac0f-fff1-49ae-ada1-8a933130cad6}).
+
+Hermes Agent (installer's dependency stage): 10/27/2026 2:59:40 AM, event 3077
+  Code Integrity determined that a process
+  (...\cpython-3.14.9-windows-x86_64-none\python.exe) attempted to load
+  ...\cpython-3.14.9-windows-x86_64-none\DLLs\libcrypto-3-x64.dll that did not meet the
+  Enterprise signing level requirements or violated code integrity policy (Policy
+  ID:{0283ac0f-fff1-49ae-ada1-8a933130cad6}).

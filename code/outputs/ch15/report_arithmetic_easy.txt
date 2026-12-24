@@ -1,0 +1,145 @@
+105 saved arms in outputs\ch15, of which 25 shown: arithmetic, easy
+
+SPEED AND MEMORY (first call of each arm, cold)
+model                          q           set   r    load s prompt t/s  write t/s     MiB  VRAM MiB    ctx
+qwen3:0.6b                     arithmetic  easy  r1     1.98     3466.7      290.0     887       887   4096
+qwen3:0.6b                     arithmetic  easy  r2     1.95     6080.9      284.4     887       887   4096
+qwen3:0.6b                     arithmetic  easy  r3     1.95     6214.7      286.9     887       887   4096
+qwen3:14b-q4_K_M               arithmetic  easy  r1    12.20     1323.1       56.8    9209      9209   4096
+qwen3:14b-q4_K_M               arithmetic  easy  r2    11.72     1476.3       57.2    9209      9209   4096
+qwen3:14b-q4_K_M               arithmetic  easy  r3    11.79     1474.7       56.9    9209      9209   4096
+qwen3:1.7b                     arithmetic  easy  r1     3.22     4579.0      228.0    1628      1628   4096
+qwen3:1.7b                     arithmetic  easy  r2     3.45     4947.5      228.8    1628      1628   4096
+qwen3:1.7b                     arithmetic  easy  r3     2.95     5110.3      224.8    1628      1628   4096
+qwen3:4b-instruct-2507-fp16    arithmetic  easy  r1    12.30      984.7       61.7    8330      8330   4096
+qwen3:4b-instruct-2507-fp16    arithmetic  easy  r11   13.50     1032.3       63.9    8330      8330   4096
+qwen3:4b-instruct-2507-fp16    arithmetic  easy  r2    11.85     1077.0       63.6    8330      8330   4096
+qwen3:4b-instruct-2507-fp16    arithmetic  easy  r3    11.74     1071.9       63.5    8330      8330   4096
+qwen3:4b-instruct-2507-q4_K_M  arithmetic  easy  r1     5.88     2609.9      134.6    3033      3033   4096
+qwen3:4b-instruct-2507-q4_K_M  arithmetic  easy  r11    5.60     4026.0      139.6    3033      3033   4096
+qwen3:4b-instruct-2507-q4_K_M  arithmetic  easy  r2     5.11     4414.2      134.5    3033      3033   4096
+qwen3:4b-instruct-2507-q4_K_M  arithmetic  easy  r3     4.72     4477.6      138.1    3033      3033   4096
+qwen3:4b-instruct-2507-q8_0    arithmetic  easy  r1     7.21     5364.5      105.3    4733      4733   4096
+qwen3:4b-instruct-2507-q8_0    arithmetic  easy  r11    7.53     4879.3      105.4    4733      4733   4096
+qwen3:4b-instruct-2507-q8_0    arithmetic  easy  r2     7.48     5523.0      104.6    4733      4733   4096
+qwen3:4b-instruct-2507-q8_0    arithmetic  easy  r3     7.47     5528.3      104.8    4733      4733   4096
+qwen3:4b-instruct              arithmetic  easy  smoke    5.17     4128.5      133.6    3033      3033   4096
+qwen3:8b-q4_K_M                arithmetic  easy  r1     6.98     2366.8       96.6    5328      5328   4096
+qwen3:8b-q4_K_M                arithmetic  easy  r2     6.73     2371.5       96.8    5328      5328   4096
+qwen3:8b-q4_K_M                arithmetic  easy  r3     6.75     2358.4       96.2    5328      5328   4096
+
+AGENT WORK (the whole run)
+model                          q           set   r        steps calls usable prose push  prompt  model s  wall s  facts right
+qwen3:0.6b                     arithmetic  easy  r1           2     1      1     0    0     903      2.3     2.4    1/1 True
+qwen3:0.6b                     arithmetic  easy  r2           2     1      1     0    0     903      2.3     2.3    1/1 True
+qwen3:0.6b                     arithmetic  easy  r3           2     1      1     0    0     903      2.3     2.3    1/1 True
+qwen3:14b-q4_K_M               arithmetic  easy  r1           2     1      1     0    0     903     13.7    13.7    1/1 True
+qwen3:14b-q4_K_M               arithmetic  easy  r2           2     1      1     0    0     903     13.2    13.2    1/1 True
+qwen3:14b-q4_K_M               arithmetic  easy  r3           2     1      1     0    0     903     13.3    13.3    1/1 True
+qwen3:1.7b                     arithmetic  easy  r1           2     1      1     0    0     903      3.9     3.9    1/1 True
+qwen3:1.7b                     arithmetic  easy  r2           2     1      1     0    0     903      4.1     4.1    1/1 True
+qwen3:1.7b                     arithmetic  easy  r3           2     1      1     0    0     903      3.6     3.6    1/1 True
+qwen3:4b-instruct-2507-fp16    arithmetic  easy  r1           2     1      1     0    0    1002     14.4    14.4    1/1 True
+qwen3:4b-instruct-2507-fp16    arithmetic  easy  r11          2     1      1     0    0    1002     15.5    15.6    1/1 True
+qwen3:4b-instruct-2507-fp16    arithmetic  easy  r2           2     1      1     0    0    1002     13.9    13.9    1/1 True
+qwen3:4b-instruct-2507-fp16    arithmetic  easy  r3           2     1      1     0    0    1002     13.8    13.8    1/1 True
+qwen3:4b-instruct-2507-q4_K_M  arithmetic  easy  r1           2     1      1     0    0    1002      6.8     6.8    1/1 True
+qwen3:4b-instruct-2507-q4_K_M  arithmetic  easy  r11          2     1      1     0    0    1002      6.5     6.5    1/1 True
+qwen3:4b-instruct-2507-q4_K_M  arithmetic  easy  r2           2     1      1     0    0    1002      6.0     6.0    1/1 True
+qwen3:4b-instruct-2507-q4_K_M  arithmetic  easy  r3           2     1      1     0    0    1002      5.6     5.6    1/1 True
+qwen3:4b-instruct-2507-q8_0    arithmetic  easy  r1           2     1      1     0    0    1002      8.2     8.3    1/1 True
+qwen3:4b-instruct-2507-q8_0    arithmetic  easy  r11          2     1      1     0    0    1002      8.5     8.6    1/1 True
+qwen3:4b-instruct-2507-q8_0    arithmetic  easy  r2           2     1      1     0    0    1002      8.5     8.6    1/1 True
+qwen3:4b-instruct-2507-q8_0    arithmetic  easy  r3           2     1      1     0    0    1002      8.5     8.5    1/1 True
+qwen3:4b-instruct              arithmetic  easy  smoke        2     1      1     0    0    1002      6.1     6.1    1/1 True
+qwen3:8b-q4_K_M                arithmetic  easy  r1           2     1      1     0    0     903      8.2     8.2    1/1 True
+qwen3:8b-q4_K_M                arithmetic  easy  r2           2     1      1     0    0     903      7.9     7.9    1/1 True
+qwen3:8b-q4_K_M                arithmetic  easy  r3           2     1      1     0    0     903      7.9     8.0    1/1 True
+
+TOOL CALLS BY MODEL AND TOOL SET: usable of attempted
+model                               easy      hard   which arguments the hard set left out
+qwen3:0.6b                           3/3         -   
+qwen3:1.7b                           3/3         -   
+qwen3:14b-q4_K_M                     3/3         -   
+qwen3:4b-instruct                    1/1         -   
+qwen3:4b-instruct-2507-fp16          4/4         -   
+qwen3:4b-instruct-2507-q4_K_M        4/4         -   
+qwen3:4b-instruct-2507-q8_0          4/4         -   
+qwen3:8b-q4_K_M                      3/3         -   
+
+ANSWERS, in full, so a verdict can be read rather than trusted
+
+--- bench_arithmetic_qwen3_0_6b_ollama_r1.json
+The result of the calculation is approximately 73,057.98.
+
+--- bench_arithmetic_qwen3_0_6b_ollama_r2.json
+The result of the calculation is approximately 73,057.98.
+
+--- bench_arithmetic_qwen3_0_6b_ollama_r3.json
+The result of the calculation is approximately 73,057.98.
+
+--- bench_arithmetic_qwen3_14b_q4_k_m_ollama_r1.json
+The result of the calculation is approximately 73,057.98.
+
+--- bench_arithmetic_qwen3_14b_q4_k_m_ollama_r2.json
+The result of the calculation is approximately 73,057.98.
+
+--- bench_arithmetic_qwen3_14b_q4_k_m_ollama_r3.json
+The result of the calculation is approximately 73,057.98.
+
+--- bench_arithmetic_qwen3_1_7b_ollama_r1.json
+The result of the calculation is approximately 73,057.98. This was obtained by multiplying 30,000 by 0.0002057 and then by 11,838.92. This information is based on the calculation function used to perform the arithmetic operation.
+
+--- bench_arithmetic_qwen3_1_7b_ollama_r2.json
+The result of the calculation is approximately 73,057.98. This was obtained by multiplying 30,000 by 0.0002057 and then by 11,838.92. This information is based on the calculation function used to perform the arithmetic operation.
+
+--- bench_arithmetic_qwen3_1_7b_ollama_r3.json
+The result of the calculation is approximately 73,057.98. This was obtained by multiplying 30,000 by 0.0002057 and then by 11,838.92. This information is based on the calculation function used to perform the arithmetic operation.
+
+--- bench_arithmetic_qwen3_4b_instruct_2507_fp16_ollama_r1.json
+The result of $ 30000 \times 0.0002057 \times 11838.92 $ is 73,057.97532.
+
+--- bench_arithmetic_qwen3_4b_instruct_2507_fp16_ollama_r11.json
+The result of $ 30000 \times 0.0002057 \times 11838.92 $ is 73,057.97532.
+
+--- bench_arithmetic_qwen3_4b_instruct_2507_fp16_ollama_r2.json
+The result of $ 30000 \times 0.0002057 \times 11838.92 $ is 73,057.97532.
+
+--- bench_arithmetic_qwen3_4b_instruct_2507_fp16_ollama_r3.json
+The result of $ 30000 \times 0.0002057 \times 11838.92 $ is 73,057.97532.
+
+--- bench_arithmetic_qwen3_4b_instruct_2507_q4_k_m_ollama_r1.json
+The result of $ 30000 \times 0.0002057 \times 11838.92 $ is 73,057.98 (rounded to two decimal places).
+
+--- bench_arithmetic_qwen3_4b_instruct_2507_q4_k_m_ollama_r11.json
+The result of $ 30000 \times 0.0002057 \times 11838.92 $ is 73,057.98 (rounded to two decimal places).
+
+--- bench_arithmetic_qwen3_4b_instruct_2507_q4_k_m_ollama_r2.json
+The result of $ 30000 \times 0.0002057 \times 11838.92 $ is 73,057.98 (rounded to two decimal places).
+
+--- bench_arithmetic_qwen3_4b_instruct_2507_q4_k_m_ollama_r3.json
+The result of $ 30000 \times 0.0002057 \times 11838.92 $ is 73,057.98 (rounded to two decimal places).
+
+--- bench_arithmetic_qwen3_4b_instruct_2507_q8_0_ollama_r1.json
+The result of $ 30000 \times 0.0002057 \times 11838.92 $ is 73,057.97532.
+
+--- bench_arithmetic_qwen3_4b_instruct_2507_q8_0_ollama_r11.json
+The result of $ 30000 \times 0.0002057 \times 11838.92 $ is 73,057.97532.
+
+--- bench_arithmetic_qwen3_4b_instruct_2507_q8_0_ollama_r2.json
+The result of $ 30000 \times 0.0002057 \times 11838.92 $ is 73,057.97532.
+
+--- bench_arithmetic_qwen3_4b_instruct_2507_q8_0_ollama_r3.json
+The result of $ 30000 \times 0.0002057 \times 11838.92 $ is 73,057.97532.
+
+--- bench_arithmetic_qwen3_4b_instruct_ollama_smoke.json
+The result of $ 30000 \times 0.0002057 \times 11838.92 $ is 73,057.98 (rounded to two decimal places).
+
+--- bench_arithmetic_qwen3_8b_q4_k_m_ollama_r1.json
+The result of $30000 \times 0.0002057 \times 11838.92$ is approximately 73057.98.
+
+--- bench_arithmetic_qwen3_8b_q4_k_m_ollama_r2.json
+The result of $30000 \times 0.0002057 \times 11838.92$ is approximately 73057.98.
+
+--- bench_arithmetic_qwen3_8b_q4_k_m_ollama_r3.json
+The result of $30000 \times 0.0002057 \times 11838.92$ is approximately 73057.98.

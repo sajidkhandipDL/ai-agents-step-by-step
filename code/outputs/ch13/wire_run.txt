@@ -1,0 +1,28 @@
+﻿
+===== hand loop =====
+step 1: read 462 tokens, wrote 26, 1.2 s
+  tool call: {"name": "arxiv_search", "arguments": {"query": "language model agents agent-based simulation"}}
+  tool result: Large Language Models Empowered Agent-based Modeling and Simulation: A Survey and Perspectives (Chen Gao, Xiaochong Lan, Nian Li et al., 2023-12-19) h ...
+step 2: read 843 tokens, wrote 177, 1.4 s
+Answer: Here are two recent arXiv papers on language model agents in agent-based simulation:  1. **Title**: Large Language Models Empowered Agent-based Modeling and Simulation: A Survey and Perspectives       ...
+
+===== langgraph =====
+step 1: read 471 tokens, wrote 26, 0.3 s
+  tool call: {"name": "arxiv_search", "arguments": {"query": "language model agents agent-based simulation"}}
+  tool result: Large Language Models Empowered Agent-based Modeling and Simulation: A Survey and Perspectives (Chen Gao, Xiaochong Lan, Nian Li et al., 2023-12-19) h ...
+step 2: read 852 tokens, wrote 177, 1.4 s
+Answer: Here are two recent arXiv papers on language model agents in agent-based simulation:  1. **Title**: Large Language Models Empowered Agent-based Modeling and Simulation: A Survey and Perspectives       ...
+
+===== agno =====
+step 1: read 471 tokens, wrote 27, 2.4 s
+  tool call: {"name": "arxiv_search", "arguments": "{\"query\": \"language model agents in agent-based simulation\"}"}
+step 2: read 870 tokens, wrote 215, 3.9 s
+  tool result: ComAgent: Multi-LLM based Agentic AI Empowered Intelligent Wireless Networks (Haoyun Li, Ming Xiao, Kezhi Wang et al., 2026-01-27) http://arxiv.org/ab ...
+Answer: Here are two recent arXiv papers on language model agents in agent-based simulation:  1. **Title**: ComAgent: Multi-LLM based Agentic AI Empowered Intelligent Wireless Networks      **Authors**: Haoyu ...
+
+What the first request carried:
+
+agent | path | requests | system chars | tools | tool schema chars | options | whole body chars
+hand loop | /api/chat | 2 | 190 | 3 | 1184 | {"num_ctx": 4096, "seed": 42, "temperature": 0} | 1693
+langgraph | /api/chat | 2 | 190 | 3 | 1190 | {"num_ctx": 4096, "seed": 42, "temperature": 0.0} | 1626
+agno | /api/chat | 2 | 190 | 3 | 1190 | {"num_ctx": 4096, "seed": 42, "temperature": 0} | 1625

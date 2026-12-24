@@ -1,0 +1,81 @@
+Ollama 0.40.11 server log, OpenClaw run 1 (qwen3:4b-instruct, num_ctx 16384 pinned in openclaw.json), October 27, 2026.
+cmn  common_param:   - CUDA0   : NVIDIA GeForce RTX 3050 Laptop GPU (4095 MiB, 3299 MiB free)
+common_memory_breakdown_print: | memory breakdown [MiB]          | total   free    self   model   context   compute    unaccounted |
+common_memory_breakdown_print: |   - CUDA0 (RTX 3050 Laptop GPU) |  4095 = 3299 + (4772 =  2375 +    2304 +      93) +       -3977 |
+common_memory_breakdown_print: |   - Host                        |                  340 =   304 +       0 +      36                |
+common_params_fit_impl: projected to use 4772 MiB of device memory vs. 3299 MiB of free device memory
+common_params_fit_impl: cannot meet free memory target of 1024 MiB, need to reduce device memory by 2497 MiB
+common_memory_breakdown_print: | memory breakdown [MiB]          | total   free    self   model   context   compute    unaccounted |
+common_memory_breakdown_print: |   - CUDA0 (RTX 3050 Laptop GPU) |  4095 = 3299 + ( 121 =     0 +       0 +     121) +         674 |
+common_memory_breakdown_print: |   - Host                        |                 4715 =  2375 +    2304 +      36                |
+common_memory_breakdown_print: | memory breakdown [MiB]          | total   free    self   model   context   compute    unaccounted |
+common_memory_breakdown_print: |   - CUDA0 (RTX 3050 Laptop GPU) |  4095 = 3299 + (4772 =  2375 +    2304 +      93) +       -3977 |
+common_memory_breakdown_print: |   - Host                        |                  340 =   304 +       0 +      36                |
+common_memory_breakdown_print: | memory breakdown [MiB]          | total   free    self   model   context   compute    unaccounted |
+common_memory_breakdown_print: |   - CUDA0 (RTX 3050 Laptop GPU) |  4095 = 3299 + (2377 =  1231 +    1024 +     121) +       -1581 |
+common_memory_breakdown_print: |   - Host                        |                 2764 =  1448 +    1280 +      36                |
+common_memory_breakdown_print: | memory breakdown [MiB]          | total   free    self   model   context   compute    unaccounted |
+common_memory_breakdown_print: |   - CUDA0 (RTX 3050 Laptop GPU) |  4095 = 3299 + (2259 =  1177 +     960 +     121) +       -1463 |
+common_memory_breakdown_print: |   - Host                        |                 2882 =  1502 +    1344 +      36                |
+common_params_fit_impl:   - CUDA0 (NVIDIA GeForce RTX 3050 Laptop GPU): 16 layers,   2259 MiB used,   1040 MiB free
+llama_prepare_model_devices: using device CUDA0 (NVIDIA GeForce RTX 3050 Laptop GPU) (0000:01:00.0) - 3299 MiB free
+load_tensors:        CUDA0 model buffer size =  1177.62 MiB
+llama_kv_cache:      CUDA0 KV buffer size =   960.00 MiB
+sched_reserve:      CUDA0 compute buffer size =   121.63 MiB
+[GIN] 2026/10/27 - 02:03:03 | 500 |   12.85s |       127.0.0.1 | POST     "/api/chat"
+cmn  common_param:   - CUDA0   : NVIDIA GeForce RTX 3050 Laptop GPU (4095 MiB, 3299 MiB free)
+common_memory_breakdown_print: | memory breakdown [MiB]          | total   free    self   model   context   compute    unaccounted |
+common_memory_breakdown_print: |   - CUDA0 (RTX 3050 Laptop GPU) |  4095 = 3299 + (4772 =  2375 +    2304 +      93) +       -3977 |
+common_memory_breakdown_print: |   - Host                        |                  340 =   304 +       0 +      36                |
+common_params_fit_impl: projected to use 4772 MiB of device memory vs. 3299 MiB of free device memory
+common_params_fit_impl: cannot meet free memory target of 1024 MiB, need to reduce device memory by 2497 MiB
+common_memory_breakdown_print: | memory breakdown [MiB]          | total   free    self   model   context   compute    unaccounted |
+common_memory_breakdown_print: |   - CUDA0 (RTX 3050 Laptop GPU) |  4095 = 3299 + ( 121 =     0 +       0 +     121) +         674 |
+common_memory_breakdown_print: |   - Host                        |                 4715 =  2375 +    2304 +      36                |
+common_memory_breakdown_print: | memory breakdown [MiB]          | total   free    self   model   context   compute    unaccounted |
+common_memory_breakdown_print: |   - CUDA0 (RTX 3050 Laptop GPU) |  4095 = 3299 + (4772 =  2375 +    2304 +      93) +       -3977 |
+common_memory_breakdown_print: |   - Host                        |                  340 =   304 +       0 +      36                |
+common_memory_breakdown_print: | memory breakdown [MiB]          | total   free    self   model   context   compute    unaccounted |
+common_memory_breakdown_print: |   - CUDA0 (RTX 3050 Laptop GPU) |  4095 = 3299 + (2377 =  1231 +    1024 +     121) +       -1581 |
+common_memory_breakdown_print: |   - Host                        |                 2764 =  1448 +    1280 +      36                |
+common_memory_breakdown_print: | memory breakdown [MiB]          | total   free    self   model   context   compute    unaccounted |
+common_memory_breakdown_print: |   - CUDA0 (RTX 3050 Laptop GPU) |  4095 = 3299 + (2259 =  1177 +     960 +     121) +       -1463 |
+common_memory_breakdown_print: |   - Host                        |                 2882 =  1502 +    1344 +      36                |
+common_params_fit_impl:   - CUDA0 (NVIDIA GeForce RTX 3050 Laptop GPU): 16 layers,   2259 MiB used,   1040 MiB free
+llama_prepare_model_devices: using device CUDA0 (NVIDIA GeForce RTX 3050 Laptop GPU) (0000:01:00.0) - 3299 MiB free
+load_tensors:        CUDA0 model buffer size =  1177.62 MiB
+llama_context:  CUDA_Host  output buffer size =     0.58 MiB
+llama_kv_cache:      CUDA0 KV buffer size =   960.00 MiB
+sched_reserve:      CUDA0 compute buffer size =   121.63 MiB
+slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 12700
+slot print_timing: id  0 | task 0 | prompt eval time =   17378.55 ms / 12700 tokens (    1.37 ms per token,   730.79 tokens per second)
+slot      release: id  0 | task 0 | stop processing: n_tokens = 12813, truncated = 0
+[GIN] 2026/10/27 - 02:04:25 | 200 |    1m10s |       127.0.0.1 | POST     "/api/chat"
+slot   operator(): id  0 | task 139 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 12855
+slot print_timing: id  0 | task 139 | prompt eval time =     676.00 ms /    42 tokens (   16.10 ms per token,    62.13 tokens per second)
+slot      release: id  0 | task 139 | stop processing: n_tokens = 12893, truncated = 0
+[GIN] 2026/10/27 - 02:04:46 | 200 |   18.71s |       127.0.0.1 | POST     "/api/chat"
+slot   operator(): id  0 | task 179 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 12974
+slot print_timing: id  0 | task 179 | prompt eval time =     681.26 ms /    81 tokens (    8.41 ms per token,   118.90 tokens per second)
+slot      release: id  0 | task 179 | stop processing: n_tokens = 13084, truncated = 0
+[GIN] 2026/10/27 - 02:05:40 | 200 |    53.8s |       127.0.0.1 | POST     "/api/chat"
+slot   operator(): id  0 | task 291 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 6936
+slot print_timing: id  0 | task 291 | prompt eval time =    8366.80 ms /  6884 tokens (    1.22 ms per token,   822.78 tokens per second)
+slot      release: id  0 | task 291 | stop processing: n_tokens = 6999, truncated = 0
+[GIN] 2026/10/27 - 02:06:32 | 200 |   29.73s |       127.0.0.1 | POST     "/api/chat"
+slot   operator(): id  0 | task 369 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 13179
+slot print_timing: id  0 | task 369 | prompt eval time =    1751.49 ms /   570 tokens (    3.07 ms per token,   325.44 tokens per second)
+slot      release: id  0 | task 369 | stop processing: n_tokens = 13208, truncated = 0
+[GIN] 2026/10/27 - 02:06:59 | 200 |   21.96s |       127.0.0.1 | POST     "/api/chat"
+slot   operator(): id  0 | task 401 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 13242
+slot print_timing: id  0 | task 401 | prompt eval time =     608.60 ms /    34 tokens (   17.90 ms per token,    55.87 tokens per second)
+slot      release: id  0 | task 401 | stop processing: n_tokens = 13322, truncated = 0
+[GIN] 2026/10/27 - 02:07:41 | 200 |   41.45s |       127.0.0.1 | POST     "/api/chat"
+slot   operator(): id  0 | task 483 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 11623
+slot print_timing: id  0 | task 483 | prompt eval time =   11750.18 ms /  8122 tokens (    1.45 ms per token,   691.22 tokens per second)
+slot      release: id  0 | task 483 | stop processing: n_tokens = 11658, truncated = 0
+[GIN] 2026/10/27 - 02:08:27 | 200 |   27.45s |       127.0.0.1 | POST     "/api/chat"
+slot   operator(): id  0 | task 535 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 11692
+slot print_timing: id  0 | task 535 | prompt eval time =     575.98 ms /    34 tokens (   16.94 ms per token,    59.03 tokens per second)
+slot      release: id  0 | task 535 | stop processing: n_tokens = 11871, truncated = 0
+[GIN] 2026/10/27 - 02:09:50 | 200 |    1m20s |       127.0.0.1 | POST     "/api/chat"

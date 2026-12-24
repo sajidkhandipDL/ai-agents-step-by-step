@@ -1,0 +1,14 @@
+45ed866 Fix the wording in README.md
+351443e Print a header, use units.label, and name the warmest day
+9869fcb Add units.py, which turns Celsius into Fahrenheit
+155eab6 First version: read the CSV and print each day
+
+commit 45ed866  Fix the wording in README.md
+
+1	1	README.md
+commit 351443e  Print a header, use units.label, and name the warmest day
+
+14	2	report.py
+commit 9869fcb  Add units.py, which turns Celsius into Fahrenheit
+
+6	0	units.py

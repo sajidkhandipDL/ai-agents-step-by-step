@@ -1,0 +1,24 @@
+
+=== Who won the 2026 FIFA World Cup? ===
+step 1: read 458 tokens, wrote 77
+  push-back: no tool used yet, asking again
+step 2: read 562 tokens, wrote 52
+  push-back: no tool used yet, asking again
+step 3: read 641 tokens, wrote 52
+  push-back: no tool used yet, asking again
+step 4: read 720 tokens, wrote 52
+  push-back: no tool used yet, asking again
+step 5: read 799 tokens, wrote 52
+  push-back: no tool used yet, asking again
+step 6: read 878 tokens, wrote 52
+  push-back: no tool used yet, asking again
+Stopped: GraphRecursionError: Recursion limit of 12 reached without hitting a stop condition. You can increase the limit by setting the `recursion_lim
+(10.2 s)
+
+=== What is 30000 * 0.0002057 * 11838.92? ===
+step 1: read 476 tokens, wrote 44
+  tool result: 73057.97532 ...
+step 2: read 544 tokens, wrote 49
+(2 model calls, 0 push-backs)
+Answer: The result of $ 30000 \times 0.0002057 \times 11838.92 $ is 73057.97532.
+(3.0 s)

@@ -1,0 +1,53 @@
+HTTP Request: GET http://127.0.0.1:9997/.well-known/agent-card.json "HTTP/1.1 200 OK"
+HTTP Request: GET http://127.0.0.1:9996/.well-known/agent-card.json "HTTP/1.1 200 OK"
+HTTP Request: GET http://127.0.0.1:9995/.well-known/agent-card.json "HTTP/1.1 200 OK"
+Successfully fetched agent card data from http://127.0.0.1:9997/.well-known/agent-card.json: {'name': 'researcher-1', 'description': 'Answers one factual question from Wikipedia and arXiv, and returns the sources it read with it.', 'supportedInterfaces': [{'url': 'http://127.0.0.1:9997', 'protocolBinding': 'JSONRPC', 'protocolVersion': '1.0'}], 'version': '7.0', 'capabilities': {'streaming': True}, 'defaultInputModes': ['text/plain'], 'defaultOutputModes': ['text/plain'], 'skills': [{'id': 'research-one', 'name': 'Research one question', 'description': 'Searches Wikipedia and arXiv for one question and answers it in two or three sentences, with every tool result it saw.', 'tags': ['research', 'wikipedia', 'arxiv', 'read-only'], 'examples': ["Who scored Uzbekistan's first goal at a FIFA World Cup?"]}]}
+Successfully fetched agent card data from http://127.0.0.1:9995/.well-known/agent-card.json: {'name': 'researcher-3', 'description': 'Answers one factual question from Wikipedia and arXiv, and returns the sources it read with it.', 'supportedInterfaces': [{'url': 'http://127.0.0.1:9995', 'protocolBinding': 'JSONRPC', 'protocolVersion': '1.0'}], 'version': '7.0', 'capabilities': {'streaming': True}, 'defaultInputModes': ['text/plain'], 'defaultOutputModes': ['text/plain'], 'skills': [{'id': 'research-one', 'name': 'Research one question', 'description': 'Searches Wikipedia and arXiv for one question and answers it in two or three sentences, with every tool result it saw.', 'tags': ['research', 'wikipedia', 'arxiv', 'read-only'], 'examples': ["Who scored Uzbekistan's first goal at a FIFA World Cup?"]}]}
+Successfully fetched agent card data from http://127.0.0.1:9996/.well-known/agent-card.json: {'name': 'researcher-2', 'description': 'Answers one factual question from Wikipedia and arXiv, and returns the sources it read with it.', 'supportedInterfaces': [{'url': 'http://127.0.0.1:9996', 'protocolBinding': 'JSONRPC', 'protocolVersion': '1.0'}], 'version': '7.0', 'capabilities': {'streaming': True}, 'defaultInputModes': ['text/plain'], 'defaultOutputModes': ['text/plain'], 'skills': [{'id': 'research-one', 'name': 'Research one question', 'description': 'Searches Wikipedia and arXiv for one question and answers it in two or three sentences, with every tool result it saw.', 'tags': ['research', 'wikipedia', 'arxiv', 'read-only'], 'examples': ["Who scored Uzbekistan's first goal at a FIFA World Cup?"]}]}
+HTTP Request: POST http://127.0.0.1:9996 "HTTP/1.1 200 OK"
+HTTP Request: POST http://127.0.0.1:9995 "HTTP/1.1 200 OK"
+HTTP Request: POST http://127.0.0.1:9997 "HTTP/1.1 200 OK"
+Plan:
+  - Has Uzbekistan ever participated in a FIFA World Cup tournament?
+  - In which FIFA World Cup tournament did Uzbekistan score its first goal?
+  - Who scored Uzbekistan's first goal in a FIFA World Cup match?
+
+researcher-1 (http://127.0.0.1:9997): 273 characters of answer, 1803 of evidence
+  referee: finding #2 stands
+  writer: 1 of 3 findings, waiting
+
+researcher-2 (http://127.0.0.1:9996): 353 characters of answer, 1365 of evidence
+  referee: finding #5 stands
+  writer: 2 of 3 findings, waiting
+
+researcher-3 (http://127.0.0.1:9995): 40 characters of answer, 0 of evidence
+  referee: finding #8 shares no word with its question ['cup', 'fifa', 'first', 'goal', 'match', 'scored', 'uzbekistan', 'world']
+  writer: 2 of 3 findings are above 0.30
+  writer: Uzbekistan scored its first goal at a FIFA World Cup in the 2026 FIFA World Cup during their opening match against Colombia. The goal was scored by Abbosbek Fayzullaev in the 60th minute.
+  check: kept 2, removed 0
+
+The board stopped after 7 steps.
+
+Board log:
+   write question: planner at 1.00
+   write finding: researcher-1 at 0.50
+   write evidence: researcher-1 at 1.00
+   run referee on finding#2
+   run writer on finding#2
+   write question: planner at 1.00
+   write finding: researcher-2 at 0.50
+   write evidence: researcher-2 at 1.00
+   run referee on finding#5
+   run writer on finding#5
+   write question: planner at 1.00
+   write finding: researcher-3 at 0.20
+   run referee on finding#8
+   revise finding#8: 0.20 -> 0.10 by referee
+   run writer on finding#8
+   write draft: writer at 0.50
+   run check on draft#9
+   write answer: check at 0.90
+
+Answer: Uzbekistan scored its first goal at a FIFA World Cup in the 2026 FIFA World Cup during their opening match against Colombia. The goal was scored by Abbosbek Fayzullaev in the 60th minute.
+
+Scored against the key: 2 of 3 facts, right: False, contradictions: none, no answer: False

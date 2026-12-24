@@ -1,0 +1,89 @@
+PS> claude plugin marketplace add anthropics/skills
+Adding marketplace…SSH not configured, cloning via HTTPS: https://github.com/anthropics/skills.git
+Refreshing marketplace cache (timeout: 120s)…
+Cloning repository (timeout: 120s): https://github.com/anthropics/skills.git
+Clone complete, validating marketplace…
+Cleaning up old marketplace cache…
+✔ Successfully added marketplace: anthropic-agent-skills (declared in user settings)
+(exit 0)
+
+PS> claude plugin install document-skills@anthropic-agent-skills -s project
+Installing plugin "document-skills@anthropic-agent-skills"...✔ Successfully installed plugin: document-skills@anthropic-agent-skills (scope: project)
+(exit 0)
+
+PS> claude plugin install example-skills@anthropic-agent-skills -s project
+Installing plugin "example-skills@anthropic-agent-skills"...✔ Successfully installed plugin: example-skills@anthropic-agent-skills (scope: project)
+(exit 0)
+
+PS> claude plugin details document-skills@anthropic-agent-skills
+document-skills
+  Description: Collection of document processing suite including Excel, Word, PowerPoint, and PDF capabilities
+  Source: document-skills@anthropic-agent-skills
+
+Component inventory
+  Skills (4)  docx, pdf, pptx, xlsx
+  Agents (0)
+  Hooks (0)
+  MCP servers (0)
+  LSP servers (0)
+
+Projected token cost
+  Always-on:   ~759 tok   added to every session
+
+Per-component (rounded)
+  component  always-on  on-invoke
+  xlsx            ~240      ~2.2k
+  docx            ~210      ~1.7k
+  pptx            ~190      ~6.9k
+  pdf             ~110        ~2k
+
+  On-invoke cost is paid each time a skill or agent fires.
+  Token counts are estimates and may differ from actual usage.
+(exit 0)
+
+PS> claude plugin details example-skills@anthropic-agent-skills
+example-skills
+  Description: Collection of example skills demonstrating various capabilities including skill creation, MCP building, visual design, algorithmic art, internal communications, web testing, artifact building, Slack GIFs, and theme styling
+  Source: example-skills@anthropic-agent-skills
+
+Component inventory
+  Skills (12)  algorithmic-art, brand-guidelines, canvas-design, doc-coauthoring, frontend-design, internal-comms, mcp-builder, skill-creator, slack-gif-creator, theme-factory, web-artifacts-builder, webapp-testing
+  Agents (0)
+  Hooks (0)
+  MCP servers (0)
+  LSP servers (0)
+
+Projected token cost
+  Always-on:   ~939 tok   added to every session
+
+Per-component (rounded)
+  component              always-on  on-invoke
+  algorithmic-art              ~90      ~4.9k
+  brand-guidelines             ~70       ~500
+  canvas-design                ~80      ~2.9k
+  doc-coauthoring             ~120      ~3.9k
+  frontend-design              ~60      ~2.3k
+  internal-comms               ~90       ~280
+  mcp-builder                  ~80      ~2.8k
+  skill-creator                ~90      ~8.3k
+  slack-gif-creator            ~70      ~1.9k
+  theme-factory                ~70       ~710
+  web-artifacts-builder        ~80       ~690
+  webapp-testing               ~60       ~920
+
+  On-invoke cost is paid each time a skill or agent fires.
+  Token counts are estimates and may differ from actual usage.
+(exit 0)
+
+PS> claude plugin uninstall document-skills@anthropic-agent-skills -s project
+✔ Successfully uninstalled plugin: document-skills (scope: project)
+(exit 0)
+
+PS> claude plugin uninstall example-skills@anthropic-agent-skills -s project
+✔ Successfully uninstalled plugin: example-skills (scope: project)
+(exit 0)
+
+PS> claude plugin marketplace remove anthropic-agent-skills
+✔ Successfully removed marketplace: anthropic-agent-skills
+(exit 0)
+

@@ -1,0 +1,31 @@
+{
+ "question": "firstgoal",
+ "tools": "hard",
+ "ladder": [
+  "qwen3:1.7b"
+ ],
+ "arm": "always2",
+ "tag": "r1",
+ "answered_by": "qwen3:1.7b",
+ "answer": "The first goal scored by Uzbekistan in a FIFA World Cup was by Muhammad Khattab in the 2022 FIFA World Cup. This information is extracted from the article \"Uzbekistan national football team\" on Wikipedia.",
+ "rungs_run": 1,
+ "prompt_tokens_total": 2670,
+ "wall_seconds": 9.4,
+ "tried": [
+  {
+   "model": "qwen3:1.7b",
+   "answer": "The first goal scored by Uzbekistan in a FIFA World Cup was by Muhammad Khattab in the 2022 FIFA World Cup. This information is extracted from the article \"Uzbekistan national football team\" on Wikipedia.",
+   "prompt_tokens": 2670,
+   "output_tokens": 217,
+   "model_seconds": 4.2,
+   "wall_seconds": 5.4,
+   "steps": 4,
+   "usable_calls": 1,
+   "attempted_calls": 2,
+   "no_usable_call": false,
+   "never_called_a_tool": false,
+   "out_of_steps": false,
+   "escalate": false
+  }
+ ]
+}

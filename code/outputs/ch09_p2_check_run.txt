@@ -1,0 +1,14 @@
+Tools:     ['to_new_alphabet']
+Resources: ['alphabet://changes']
+Prompts:   ['rewrite_for_2026']
+Resource text:
+1995 alphabet -> 2026 alphabet
+Oʻ oʻ -> Ö ö
+Gʻ gʻ -> Ğ ğ
+Sh sh -> Ş ş
+Ch ch -> Ç ç
+Signed into law on October 21, 2026: 28 letters and one apostrophe,
+replacing 26 letters and the three letter combinations Sh, Ch, and Ng.
+Prompt message: Rewrite this Uzbek text in the 2026 Latin alphabet. Call the to_new_alphabet tool; don't convert it yourself.
+
+Toshkent shahri

@@ -1,0 +1,24 @@
+Question: Who scored Uzbekistan's first goal at a FIFA World Cup?
+Plan:
+  - When did Uzbekistan first participate in a FIFA World Cup?
+  referee: STOP. The plan asks for a different kind of answer.
+    question word dropped: who
+    subject matter dropped with it: goal, scored
+    kept 5 of 7 content words
+
+Question: Who won the 2026 FIFA World Cup, and who scored Uzbekistan's first goal in that tournament?
+Plan:
+  - Who won the 2026 FIFA World Cup?
+  - Who scored Uzbekistan's first goal in the 2026 FIFA World Cup?
+  referee: check this one. The question word survives and these words do not: tournament
+    a plan may spell out what the question pointed at, so work may start.
+    kept 9 of 10 content words
+
+Question: When did Uzbekistan first qualify for a FIFA World Cup, and who were its group opponents?
+Plan:
+  - When did Uzbekistan first qualify for a FIFA World Cup?
+  - What was the group stage format for Uzbekistan's first World Cup qualification?
+  - Who were Uzbekistan's group opponents in their first FIFA World Cup tournament?
+  referee: the plan keeps the question word and all 8 content words. Work may start.
+    kept 8 of 8 content words
+

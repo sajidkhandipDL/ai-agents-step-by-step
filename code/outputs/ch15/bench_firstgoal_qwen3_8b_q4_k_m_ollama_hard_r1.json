@@ -1,0 +1,89 @@
+{
+ "model": "qwen3:8b-q4_K_M",
+ "wire": "ollama",
+ "port": 11434,
+ "think": "false",
+ "tools": "hard",
+ "question_key": "firstgoal",
+ "question": "Who scored Uzbekistan's first goal at a FIFA World Cup?",
+ "cold": true,
+ "tag": "r1",
+ "answer": "Uzbekistan's first goal at a FIFA World Cup was scored by Abdulhamid Muminov against Portugal in their group stage match on June 17, 2026. This information is derived from the article about Uzbekistan at the FIFA World Cup.",
+ "wall_seconds": 12.220666100038216,
+ "steps": [
+  {
+   "step": 1,
+   "usage": {
+    "prompt_tokens": 516,
+    "output_tokens": 48,
+    "seconds": 9.9857373,
+    "load_seconds": 9.2611184,
+    "prompt_seconds": 0.222475,
+    "write_seconds": 0.497526,
+    "prompt_per_second": 2319.361726036633,
+    "write_per_second": 96.47737002689306
+   },
+   "content": "",
+   "calls": [
+    {
+     "name": "search_articles",
+     "known_tool": true,
+     "arguments_is_object": true,
+     "required_arguments": [
+      "query",
+      "results",
+      "language",
+      "extracts"
+     ],
+     "missing": [],
+     "wrong_type": [],
+     "arguments": {
+      "extracts": true,
+      "query": "Uzbekistan's first goal at a FIFA World Cup",
+      "results": 5,
+      "language": "en"
+     },
+     "usable": true,
+     "id": "call_n74krl07"
+    }
+   ],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false,
+   "loaded": [
+    {
+     "name": "qwen3:8b-q4_K_M",
+     "size": 5586592726,
+     "size_vram": 5586592726,
+     "context": 4096
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "usage": {
+    "prompt_tokens": 1339,
+    "output_tokens": 56,
+    "seconds": 0.8912167,
+    "load_seconds": 0.0097046,
+    "prompt_seconds": 0.268278,
+    "write_seconds": 0.603172,
+    "prompt_per_second": 4991.09133063464,
+    "write_per_second": 92.84250595186779
+   },
+   "content": "Uzbekistan's first goal at a FIFA World Cup was scored by Abdulhamid Muminov against Portugal in their group stage match on June 17, 2026. This information is derived from the article about Uzbekistan at the FIFA World Cup.",
+   "calls": [],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  }
+ ],
+ "tool_calls_attempted": 1,
+ "tool_calls_usable": 1,
+ "after": [
+  {
+   "name": "qwen3:8b-q4_K_M",
+   "size": 5586592726,
+   "size_vram": 5586592726,
+   "context": 4096
+  }
+ ]
+}

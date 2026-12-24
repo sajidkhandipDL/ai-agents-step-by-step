@@ -1,0 +1,15 @@
+﻿ 1  want render     got None       403 words  server  4.19 s  wall  4.21 s  Can you cut last week's five p
+ 2  want render     got render     377 words  server  3.80 s  wall  3.82 s  Re-render with bigger captions
+ 3  want render     got None       331 words  server  3.47 s  wall  3.49 s  Slideshow for Friday
+ 4  want render     got other      435 words  server  4.49 s  wall  4.51 s  one more video please
+ 5  want render     got question   412 words  server  4.38 s  wall  4.38 s  Video of the final, plus a que
+ 6  want question   got None       257 words  server  2.78 s  wall  2.78 s  What format do you need?
+ 7  want question   got None       444 words  server  4.28 s  wall  4.29 s  Who holds the rights?
+ 8  want question   got other      295 words  server  3.09 s  wall  3.09 s  Did you get my folder?
+ 9  want newsletter got newsletter 403 words  server  4.33 s  wall  4.34 s  This week in video: 7 tips
+10  want newsletter got newsletter 440 words  server  4.58 s  wall  4.58 s  December meetup announced
+11  want other      got None       450 words  server  4.69 s  wall  4.70 s  Invoice 4471 for your storage
+12  want other      got None       486 words  server  5.23 s  wall  5.23 s  Your parcel was delivered
+
+free: 3 of 12 labels right, 6 of 12 replies had a label, 49.42 s total
+saved labels_free.json

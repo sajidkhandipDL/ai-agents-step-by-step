@@ -1,0 +1,55 @@
+file                          lines   code
+
+The hand-built agent, Chapters 3 to 12
+  ch03_client.py                 34     26
+  ch03_tools.py                  52     38
+  ch03_agent.py                  48     40
+  ch05_agent.py                  26     13
+  ch06_tools.py                 102     78
+  ch06_agent.py                  64     52
+  ch07_tools.py                  75     55
+  ch07_agent.py                  17     12
+  ch07_embeddings.py             35     19
+  ch08_check.py                  94     57
+  ch08_agent.py                 112     79
+  ch09_agent.py                  75     49
+  ch12_agent.py                  64     38
+                             ------ ------
+  total                         798    556
+
+Its two MCP servers
+  ch09_server.py                 51     32
+  ch12_browser_server.py        175    131
+                             ------ ------
+  total                         226    163
+
+The same agent, as a LangGraph graph
+  ch13_langgraph_agent.py       132     73
+                             ------ ------
+  total                         132     73
+
+The same agent, with Agno
+  ch13_agno_agent.py            114     55
+                             ------ ------
+  total                         114     55
+
+Version 6, packaged as a program
+  ch13_assistant.py             193    136
+  ch13_assistant_tests.py       152    101
+                             ------ ------
+  total                         345    237
+
+
+group                                       lines   code
+The hand-built agent, Chapters 3 to 12        798    556
+Its two MCP servers                           226    163
+The same agent, as a LangGraph graph          132     73
+The same agent, with Agno                     114     55
+Version 6, packaged as a program              345    237
+
+
+Section 13.6, counted the same way on both sides
+  hand loop, the loop alone                  52 code lines
+  hand loop, with its tool descriptions      79 code lines
+  LangGraph, wrappers included               73 code lines
+  Agno, wrappers included                    55 code lines

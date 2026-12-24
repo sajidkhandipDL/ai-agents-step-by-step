@@ -1,0 +1,20 @@
+main [ref_1]
+ main [ref_2]
+  generic "Set up owner account" [ref_3]
+  label [ref_4]
+   generic "Email" [ref_5]
+  textbox [ref_6] type="email"
+  label [ref_7]
+   generic "First Name" [ref_8]
+  textbox [ref_9] type="text"
+  label [ref_10]
+   generic "Last Name" [ref_11]
+  textbox [ref_12] type="text"
+  label [ref_13]
+   generic "Password" [ref_14]
+  textbox [ref_15] type="password"
+  generic "8+ characters, at least 1 number and 1 capital letter" [ref_16]
+  checkbox "I want to receive security and product updates" [ref_17] type="button"
+  label "I want to receive security and product updates" [ref_18]
+  button [ref_19] type="button"
+   generic "Next" [ref_20]

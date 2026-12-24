@@ -1,0 +1,8 @@
+loose: all:language model agents agent-based simulation
+   2013-11-20  A Methodology to Engineer and Validate Dynamic Multi-level Mul
+   2026-04-03  From Model-Based Screening to Data-Driven Surrogates: A Multi-
+   2026-02-04  Learning the Value Systems of Agents with Preference-based and
+every word: all:language AND all:model AND all:agents AND all:agent-based AND all:simulation
+   2023-12-19  Large Language Models Empowered Agent-based Modeling and Simul
+   2024-05-27  A Large Language Model-based multi-agent manufacturing system 
+   2025-06-23  TRIZ Agents: A Multi-Agent LLM Approach for TRIZ-Based Innovat

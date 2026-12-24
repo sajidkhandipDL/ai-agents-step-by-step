@@ -1,0 +1,6 @@
+get_current_time: Get current time in a specific timezone
+   timezone: IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Use 'Asia/Tashkent' as local timezone if no timezone provided by the user.
+convert_time: Convert time between timezones
+   source_timezone: Source IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Use 'Asia/Tashkent' as local timezone if no source timezone provided by the user.
+   time: Time to convert in 24-hour format (HH:MM)
+   target_timezone: Target IANA timezone name (e.g., 'Asia/Tokyo', 'America/San_Francisco'). Use 'Asia/Tashkent' as local timezone if no target timezone provided by the user.

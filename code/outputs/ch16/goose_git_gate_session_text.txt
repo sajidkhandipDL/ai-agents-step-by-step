@@ -1,0 +1,299 @@
+Help improve gooseWould you like to help improve goose by sharing anonymous usage data?
+This helps us understand how goose is used and identify areas for improvement.What we collect:
+  • Operating system, version, and architecture
+  • goose version and install method
+  • Provider and model used
+  • Extensions and tool usage counts (names only)
+  • Session metrics (duration, interaction count, token usage)
+  • Error types (e.g., "rate_limit", "auth" - no details)We never collect your conversations, code, tool arguments, error messages,
+or any personal data. You can change this anytime with 'goose configure'.*  Share anonymous usage data to help improve goose?
+|  > Yes  /   No 
+—  o  Share anonymous usage data to help improve goose?
+|  No
+|
+•  Telemetry disabled. You can enable it anytime in settings.
+|  
+
+    __( O)>  ● new session · ollama qwen3:4b-instruct
+   \____)    20261120_1 · C:\Users\<name>\ch16b
+     L L     goose is ready
+  ⏳ loading extensions in background...
+  ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌ 0% 0/128k
+> Enter to send · Ctrl+J newline
+> Read the last three commits in the repository C:\Users\<name>\ch16b\demo-repo and tell me which file changed most. Do not change anything.
+  ✓ extensions readyo  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+o  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+O  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+•  Parsing possibilities...  (Ctrl+C to interrupt)                                                                                                              
+  ────────────────────────────────────────
+  ▸ git_log git
+    repo_path: C:\Users\<name>\ch16b\demo-repo
+    max_count: 3  Tool approval request
+    {
+      "tool_name": "git__git_log",
+      "arguments": {
+        "repo_path": "C:\\Users\\<name>\\ch16b\\demo-repo",
+        "max_count": 3
+      }
+    }*  Goose would like to call the above tool, do you allow?
+|  > Allow (Allow the tool call once)
+|    Always Allow 
+|    Deny
+|    Cancel
+—
+o  Goose would like to call the above tool, do you allow?
+|  Allow
+|
+
+
+    Commit history:
+    Commit: 6d76117d1af7038125214982265c1d92d0d14a6e
+    Author: Book Demo
+    Date: 2026-11-20 09:27:58+05:00
+    Message: Fix the wording in README.md
+
+
+    Commit: b4bb8aed19a8a2b143650e64f8845f07f7c9420a
+    Author: Book Demo
+    Date: 2026-11-20 09:27:58+05:00
+    Message: Print a header, use units.label, and name the warmest day
+
+
+    Commit: 64d0de86daed745468557a9c2b3f017db7258648
+    Author: Book Demo
+    Date: 2026-11-20 09:27:57+05:00
+    Message: Add units.py, which turns Celsius into Fahrenheit
+
+
+  ────────────────────────────────────────
+  ▸ git_diff git
+    repo_path: C:\Users\<name>\ch16b\demo-repo
+    target: 6d76117d1af7038125214982265c1d92d0d14a6e..b4bb8aed19a8a2b143650e64f8845f07f7c9420a
+
+
+  Tool approval request
+    {
+      "tool_name": "git__git_diff",
+      "arguments": {
+        "repo_path": "C:\\Users\\<name>\\ch16b\\demo-repo",
+        "target": "6d76117d1af7038125214982265c1d92d0d14a6e..b4bb8aed19a8a2b143650e64f8845f07f7c9420a"
+      }
+    }
+
+*  Goose would like to call the above tool, do you allow?
+|  > Allow (Allow the tool call once)
+|    Always Allow
+|    Deny
+|    Cancel
+—
+o  Goose would like to call the above tool, do you allow?
+|  Allow
+|
+
+
+    Diff with 6d76117d1af7038125214982265c1d92d0d14a6e..b4bb8aed19a8a2b143650e64f8845f07f7c9420a:
+    diff --git a/README.md b/README.md
+    index 3177a38..6ab54be 100644
+    --- a/README.md
+    +++ b/README.md
+    @@ -1,3 +1,3 @@
+     # Weekly report
+     
+    -A small script that reads a CSV of readings and prints one line for each day.
+    +A small script that reads a CSV of readings and prints one line a day.
+
+  ────────────────────────────────────────
+  ▸ git_diff git
+    repo_path: C:\Users\<name>\ch16b\demo-repo
+    target: b4bb8aed19a8a2b143650e64f8845f07f7c9420a..64d0de86daed745468557a9c2b3f017db7258648
+
+
+  Tool approval request
+    {
+      "tool_name": "git__git_diff",
+      "arguments": {
+        "repo_path": "C:\\Users\\<name>\\ch16b\\demo-repo",
+        "target": "b4bb8aed19a8a2b143650e64f8845f07f7c9420a..64d0de86daed745468557a9c2b3f017db7258648"
+      }
+    }
+
+*  Goose would like to call the above tool, do you allow?
+|  > Allow (Allow the tool call once)
+|    Always Allow
+|    Deny
+|    Cancel
+—
+o  Goose would like to call the above tool, do you allow?
+|  Allow
+|
+
+
+    Diff with b4bb8aed19a8a2b143650e64f8845f07f7c9420a..64d0de86daed745468557a9c2b3f017db7258648:
+    diff --git a/report.py b/report.py
+    index 15510a3..8092fb6 100644
+    --- a/report.py
+    +++ b/report.py
+    @@ -1,26 +1,14 @@
+     import csv
+     
+    -import units
+    -
+    ... (14 lines hidden, /toggle to show all)
+    -    print(HEADER)
+    -    for row in rows:
+    -        print("%-6s %s" % (row["day"], units.label(int(row["value"]))))
+    -    top = warmest(rows)
+    -    print("Warmest day:", top["day"], units.label(int(top["value"])))
+    +    for row in read_rows("readings.csv"):
+    +        print(row["day"], row["value"])
+     
+     
+     main()
+The file that changed most in the last three commits is `report.py`. 
+
+Here's why:
+- The commit `64d0de86daed745468557a9c2b3f017db7258648` added `units.py`, but the changes in `report.py` are more significant.
+- In `report.py`, a large portion of the code (26 lines) was removed or modified, including the `warmest()` function and the header printing logic.
+- This represents a substantial change in functionality, whereas the changes in `README.md` are minimal (only a wording adjustment).
+
+Thus, `report.py` is the file that changed most.
+  ⏱ 2m 37s
+  ━╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌ 3% 3k/128k
+> Enter to send · Ctrl+J newline
+> Now read the last commit in the repository C:\Users\<name>\ch16b\other-repo and tell me its message.
+
+o  Illuminating input insights...  (Ctrl+C to interrupt)                                                                                                        
+O  Illuminating input insights...  (Ctrl+C to interrupt)                                                                                                        
+•  Illuminating input insights...  (Ctrl+C to interrupt)                                                                                                        
+o  Illuminating input insights...  (Ctrl+C to interrupt)                                                                                                        
+O  Illuminating input insights...  (Ctrl+C to interrupt)                                                                                                        
+•  Illuminating input insights...  (Ctrl+C to interrupt)                                                                                                        
+o  Illuminating input insights...  (Ctrl+C to interrupt)                                                                                                        
+O  Illuminating input insights...  (Ctrl+C to interrupt)                                                                                                        
+•  Illuminating input insights...  (Ctrl+C to interrupt)                                                                                                        
+o  Illuminating input insights...  (Ctrl+C to interrupt)                                                                                                        
+O  Illuminating input insights...  (Ctrl+C to interrupt)                                                                                                        
+•  Illuminating input insights...  (Ctrl+C to interrupt)                                                                                                        
+o  Illuminating input insights...  (Ctrl+C to interrupt)                                                                                                        
+O  Illuminating input insights...  (Ctrl+C to interrupt)                                                                                                        
+  ────────────────────────────────────────
+  ▸ git_log git
+    repo_path: C:\Users\<name>\ch16b\other-repo
+    max_count: 1
+
+
+  Tool approval request
+    {
+      "tool_name": "git__git_log",
+      "arguments": {
+        "repo_path": "C:\\Users\\<name>\\ch16b\\other-repo",
+        "max_count": 1
+      }
+    }
+
+*  Goose would like to call the above tool, do you allow?
+|  > Allow (Allow the tool call once)
+|    Always Allow
+|    Deny
+|    Cancel
+—
+o  Goose would like to call the above tool, do you allow?
+|  Allow
+|
+    Error executing tool git_log: Repository path 'C:\Users\<name>\ch16b\other-repo' is outside the allowed repository 'C:\Users\<name>\ch16b\demo-repo'
+
+The repository path `C:\Users\<name>\ch16b\other-repo` is not accessible because it is outside the allowed repository `C:\Users\<name>\ch16b\demo-repo`. Please verify the correct repository path or ensure you have access to the intended repository.
+  ⏱ 11.13s
+  ━╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌ 3% 4k/128k
+> Enter to send · Ctrl+J newline
+> C:/Program Files/Git/exit
+
+o  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+O  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+•  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+o  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+O  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+•  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+o  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+O  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+•  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+o  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+O  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+•  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+o  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+O  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+•  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+o  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+O  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+•  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+o  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+O  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+•  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+o  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+O  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+•  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+o  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+O  Formatting future frames...  (Ctrl+C to interrupt)                                                                                                           
+The command                                                                                                                                                      `C:/Program Files/Git/exit` is not a valid or supported operation in this context. It appears to be an incorrect or malformed command.
+
+If you have a specific task or request, please clarify so I can assist you appropriately.
+  ⏱ 3.14s
+  ━╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌ 3% 4k/128k
+> Enter to send · Ctrl+J newline
+> Press Ctrl+C again to exit, or type new instructions to continue
+>
+
+  ● session closed · 20261120_1

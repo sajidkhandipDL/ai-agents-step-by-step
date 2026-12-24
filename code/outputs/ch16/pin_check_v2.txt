@@ -1,0 +1,4 @@
+server: ch16-rug   tools: 1
+  read_note 8a9d9bfea1604425
+CHANGED read_note: pinned 9ffe0c5902197dd1, now 8a9d9bfea1604425
+refusing to connect: the tools are not the ones you approved

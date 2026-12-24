@@ -1,0 +1,20 @@
+$ -X utf8 ch15_bench.py --model qwen3:1.7b --question firstgoal --tag r3 --cold --think false --tools hard
+model: qwen3:1.7b  wire: ollama  port: 11434  think: false  tools: hard  question: firstgoal
+Question: Who scored Uzbekistan's first goal at a FIFA World Cup?
+step 1: read 517 tokens, wrote 54, 3.3 s
+  check: answered without a tool, so the answer is sent back
+step 2: read 598 tokens, wrote 37, 0.2 s
+  tool call: {"name": "search_articles", "arguments": {"language": "en", "results": 1, "query": "Uzbekistan national football team"}}
+  usable: False
+  tool result: Error: bad arguments for search_articles: search_articles() missing 1 required positional argument: 'extracts' ...
+step 3: read 664 tokens, wrote 78, 0.4 s
+  tool call: {"name": "search_articles", "arguments": {"extracts": true, "results": 1, "language": "en", "query": "Uzbekistan national football team"}}
+  usable: True
+  tool result: Uzbekistan national football team: The Uzbekistan national football team (Uzbek: Oʻzbekiston milliy futbol terma jamoasi, Ўзбекистон миллий футбол тер ...
+step 4: read 891 tokens, wrote 48, 0.3 s
+Answer: The first goal scored by Uzbekistan in a FIFA World Cup was by Muhammad Khattab in the 2022 FIFA World Cup. This information is extracted from the article "Uzbekistan national football team" on Wikipedia.
+wall: 6.3 s  steps: 4
+tool calls: 2 attempted, 1 usable; push-backs: 1
+wrote outputs\ch15\bench_firstgoal_qwen3_1_7b_ollama_hard_r3.json
+
+exit: 0  batch seconds: 10.5

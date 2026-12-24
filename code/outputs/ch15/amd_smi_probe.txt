@@ -1,0 +1,36 @@
+Is there an nvidia-smi equivalent for this AMD card, and will it report
+watts? Checked on 2026-11-17, because Section 15.1 declines to measure
+electricity and a reason for declining has to be tested like any other
+claim.
+
+There is one, and it ships with the driver:
+
+  > where amd-smi
+  C:\Windows\System32\amd-smi.exe
+
+It does not run here without elevation. Both calls print the same two
+lines and exit 0:
+
+  > amd-smi version
+  Access is denied.
+  Error LoadLibraryA
+
+  > amd-smi static
+  Access is denied.
+  Error LoadLibraryA
+
+The first call of a session also sat for over two minutes before
+printing that, which is why the output above was captured from a
+background run rather than a foreground one.
+
+No elevation was attempted. This book does not run a tool as
+administrator to make a measurement work, for the same reason it does
+not turn Smart App Control off: the machine a reader has is the machine
+the chapter reports on.
+
+So the chapter's position is unchanged but its reason is now the right
+one. It is not that no such tool exists for an AMD card - one is on this
+PATH. It is that this one answers "Access is denied" to an ordinary
+user, so no wattage was read from this card by any means available
+here, and the electricity figure stays an arithmetic bound rather than a
+measurement.

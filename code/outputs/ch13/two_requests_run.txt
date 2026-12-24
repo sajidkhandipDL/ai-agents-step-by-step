@@ -1,0 +1,24 @@
+                             hand loop    LangGraph  difference
+messages                          2065         1975         -90
+tools                             1131         1137          +6
+options                             42           44          +2
+model                               19           19          +0
+stream                               5            4          -1
+whole body, canonical             3314         3231         -83
+as it went on the wire            3409         3227        -182
+its own formatting adds             95           -4         -99
+of which, message text            1731         1731          +0
+prompt tokens, measured            843          852          +9
+
+Written the same way, the difference is in these keys:
+  messages      -90
+  tools          +6
+  options        +2
+  stream         -1
+  total         -83   (the canonical bodies differ by -83)
+
+And each body's own formatting, on top of that:
+  hand loop     +95 bytes on the wire
+  LangGraph      -4 bytes on the wire
+
+The message text is identical: True (1731 characters each)

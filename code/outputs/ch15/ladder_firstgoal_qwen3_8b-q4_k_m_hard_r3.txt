@@ -1,0 +1,14 @@
+$ -X utf8 ch15_bench.py --model qwen3:8b-q4_K_M --question firstgoal --tag r3 --cold --think false --tools hard
+model: qwen3:8b-q4_K_M  wire: ollama  port: 11434  think: false  tools: hard  question: firstgoal
+Question: Who scored Uzbekistan's first goal at a FIFA World Cup?
+step 1: read 516 tokens, wrote 48, 10.3 s
+  tool call: {"name": "search_articles", "arguments": {"query": "Uzbekistan's first goal at a FIFA World Cup", "results": 5, "language": "en", "extracts": true}}
+  usable: True
+  tool result: 2026 FIFA World Cup Group J: Group J of the 2026 FIFA World Cup took place from June 16 to 27, 2026. The group consisted of defending champions Argent ...
+step 2: read 1339 tokens, wrote 56, 0.9 s
+Answer: Uzbekistan's first goal at a FIFA World Cup was scored by Abdulhamid Muminov against Portugal in their group stage match on June 17, 2026. This information is derived from the article about Uzbekistan at the FIFA World Cup.
+wall: 12.3 s  steps: 2
+tool calls: 1 attempted, 1 usable; push-backs: 0
+wrote outputs\ch15\bench_firstgoal_qwen3_8b_q4_k_m_ollama_hard_r3.json
+
+exit: 0  batch seconds: 16.5

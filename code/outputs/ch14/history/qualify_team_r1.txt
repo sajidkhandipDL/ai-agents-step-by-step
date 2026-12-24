@@ -1,0 +1,105 @@
+Model calls go through http://localhost:11435/coordinator
+Question: When did Uzbekistan first qualify for a FIFA World Cup, and who were its group opponents?
+Plan:
+  - When did Uzbekistan first qualify for a FIFA World Cup?
+  - What was the group stage format for Uzbekistan's first World Cup qualification?
+  - Who were Uzbekistan's group opponents in their first FIFA World Cup tournament?
+
+[exit 1]
+Traceback (most recent call last):
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpx\_transports\default.py", line 271, in __aiter__
+    async for part in self._httpcore_stream:
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpcore\_async\connection_pool.py", line 407, in __aiter__
+    raise exc from None
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpcore\_async\connection_pool.py", line 403, in __aiter__
+    async for part in self._stream:
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpcore\_async\http11.py", line 342, in __aiter__
+    raise exc
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpcore\_async\http11.py", line 334, in __aiter__
+    async for chunk in self._connection._receive_response_body(**kwargs):
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpcore\_async\http11.py", line 203, in _receive_response_body
+    event = await self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpcore\_async\http11.py", line 217, in _receive_event
+    data = await self._network_stream.read(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpcore\_backends\anyio.py", line 32, in read
+    with map_exceptions(exc_map):
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\a2a\client\transports\http_helpers.py", line 30, in handle_http_exceptions
+    yield
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\a2a\client\transports\http_helpers.py", line 148, in send_http_stream_request
+    async for event_name, data in parse_sse_stream(response):
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\a2a\client\transports\http_helpers.py", line 76, in parse_sse_stream
+    async for line in response.aiter_lines():
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpx\_models.py", line 1031, in aiter_lines
+    async for text in self.aiter_text():
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpx\_models.py", line 1018, in aiter_text
+    async for byte_content in self.aiter_bytes():
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpx\_models.py", line 997, in aiter_bytes
+    async for raw_bytes in self.aiter_raw():
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpx\_models.py", line 1055, in aiter_raw
+    async for raw_stream_bytes in self.stream:
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpx\_client.py", line 176, in __aiter__
+    async for chunk in self._stream:
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpx\_transports\default.py", line 270, in __aiter__
+    with map_httpcore_exceptions():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Books\ai-agents-book\code\ch14_agent.py", line 196, in <module>
+    print("Answer:", team(question))
+                     ^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\code\ch14_agent.py", line 146, in team
+    results = asyncio.run(gather(questions, agents))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\code\ch14_agent.py", line 125, in gather
+    results = await asyncio.gather(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Books\ai-agents-book\code\ch14_agent.py", line 113, in ask
+    async for event in client.send_message(request):
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\a2a\client\base_client.py", line 93, in send_message
+    async for event in self._execute_stream_with_interceptors(
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\a2a\client\base_client.py", line 449, in _execute_stream_with_interceptors
+    async for client_event in self._process_stream(stream, before_args):
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\a2a\client\base_client.py", line 125, in _process_stream
+    async for stream_response in stream:
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\a2a\client\transports\jsonrpc.py", line 100, in send_message_streaming
+    async for event in self._send_stream_request(
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\a2a\client\transports\jsonrpc.py", line 358, in _send_stream_request
+    async for sse_data in send_http_stream_request(
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\a2a\client\transports\http_helpers.py", line 128, in send_http_stream_request
+    with handle_http_exceptions(status_error_handler):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Books\ai-agents-book\.venv\Lib\site-packages\a2a\client\transports\http_helpers.py", line 38, in handle_http_exceptions
+    raise A2AClientError(f'Network communication error: {e}') from e
+a2a.client.errors.A2AClientError: Network communication error: 

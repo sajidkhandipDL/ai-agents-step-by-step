@@ -1,0 +1,10 @@
+Question: When did Uzbekistan first qualify for a FIFA World Cup, and who were its group opponents?
+Draft: Uzbekistan first qualified for the FIFA World Cup in 2026, after winning their third qualifying round with one match to spare following an away goalless draw with the United Arab Emirates. Their group opponents in the 2026 qualification were the United Arab Emirates, Australia, Syria, and India.
+  failed: Their group opponents in the 2026 qualification were the United Arab Emirates, Australia, Syria, and India.
+  repair: NOT FOUND
+Plan: Has Uzbekistan qualified for the FIFA World Cup as of 2026? | What were Uzbekistan's group opponents in the 2026 FIFA World Cup qualification?
+New draft: Uzbekistan first qualified for the FIFA World Cup in 2026, after winning their qualifying round with an away goalless draw against the United Arab Emirates. However, the provided findings do not list Uzbekistan's group opponents during the qualification process.
+  failed: Uzbekistan first qualified for the FIFA World Cup in 2026, after winning their qualifying round with an away goalless draw against the United Arab Emirates.
+  repair: Uzbekistan first qualified for the FIFA World Cup in 2026, after an away goalless draw with the United Arab Emirates. NOT FOUND
+Answer: However, the provided findings do not list Uzbekistan's group opponents during the qualification process.
+Removed, not supported by the sources: Uzbekistan first qualified for the FIFA World Cup in 2026, after winning their qualifying round with an away goalless draw against the United Arab Emirates.

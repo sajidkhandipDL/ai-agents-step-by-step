@@ -1,0 +1,112 @@
+{
+ "prompt": "List the seven continents, one per line, with nothing else.",
+ "which": "short",
+ "predict": 400,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 4096,
+  "num_predict": 400
+ },
+ "rows": [
+  {
+   "server": "ollama",
+   "wall_seconds": 5.396179999981541,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 137.61783527145118,
+   "own_load_seconds": 5.2235159,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 1,
+   "cold": true
+  },
+  {
+   "server": "ollama",
+   "wall_seconds": 0.1658640000387095,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 139.88405166384308,
+   "own_load_seconds": 0.0036714,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 1,
+   "cold": false
+  },
+  {
+   "server": "lmstudio",
+   "wall_seconds": 1.1567767999949865,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 153.14625467321292,
+   "own_first_token_seconds": 1.024317,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 1,
+   "cold": false
+  },
+  {
+   "server": "ollama",
+   "wall_seconds": 5.151291899965145,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 141.63079997796854,
+   "own_load_seconds": 4.9751237,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 2,
+   "cold": true
+  },
+  {
+   "server": "ollama",
+   "wall_seconds": 0.1680218999972567,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 140.01789117498348,
+   "own_load_seconds": 0.0036286,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 2,
+   "cold": false
+  },
+  {
+   "server": "lmstudio",
+   "wall_seconds": 0.17508959997212514,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 142.2927547877327,
+   "own_first_token_seconds": 0.007496,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 2,
+   "cold": false
+  },
+  {
+   "server": "ollama",
+   "wall_seconds": 5.178337599965744,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 141.75795616528978,
+   "own_load_seconds": 4.9904013,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 3,
+   "cold": true
+  },
+  {
+   "server": "ollama",
+   "wall_seconds": 0.15773979999357834,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 142.19918946462005,
+   "own_load_seconds": 0.0045271,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 3,
+   "cold": false
+  },
+  {
+   "server": "lmstudio",
+   "wall_seconds": 0.14258619997417554,
+   "prompt_tokens": 21,
+   "output_tokens": 18,
+   "own_write_per_second": 149.3743849290032,
+   "own_first_token_seconds": 0.007364,
+   "reply": "Africa  \nAntarctica  \nAsia  \nEurope  \nNorth America  \nSouth America  \nAustralia",
+   "repeat": 3,
+   "cold": false
+  }
+ ]
+}

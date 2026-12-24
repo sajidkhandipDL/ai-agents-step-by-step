@@ -1,0 +1,30 @@
+== Round 1
+   AlphaGo, Chapter 5 (wrong answer): flagged
+      not supported: AlphaGo won all five games, with Lee Sedol resigning in 
+   First goal, Chapter 7 (wrong answer): flagged
+      not supported: Eldor Shomurodov scored Uzbekistan's first goal at a FIF
+   Shakey, Chapter 5 (wrong answer): flagged
+      not supported: Shakey the robot was developed in the 1960s and 1970s, w
+   World Cup winner (right answer): passed
+   First goal, right (right answer): passed
+   TD-Gammon (right answer): passed
+== Round 2
+   AlphaGo, Chapter 5 (wrong answer): flagged
+      not supported: AlphaGo won all five games, with Lee Sedol resigning in 
+   First goal, Chapter 7 (wrong answer): flagged
+      not supported: Eldor Shomurodov scored Uzbekistan's first goal at a FIF
+   Shakey, Chapter 5 (wrong answer): flagged
+      not supported: Shakey the robot was developed in the 1960s and 1970s, w
+   World Cup winner (right answer): passed
+   First goal, right (right answer): passed
+   TD-Gammon (right answer): passed
+== Round 3
+   AlphaGo, Chapter 5 (wrong answer): flagged
+      not supported: AlphaGo won all five games, with Lee Sedol resigning in 
+   First goal, Chapter 7 (wrong answer): flagged
+      not supported: Eldor Shomurodov scored Uzbekistan's first goal at a FIF
+   Shakey, Chapter 5 (wrong answer): flagged
+      not supported: Shakey the robot was developed in the 1960s and 1970s, w
+   World Cup winner (right answer): passed
+   First goal, right (right answer): passed
+   TD-Gammon (right answer): passed

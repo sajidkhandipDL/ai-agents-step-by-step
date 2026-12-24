@@ -1,0 +1,8 @@
+// Follow the security audit's advice for a small local model: no web tools.
+{
+  tools: {
+    byProvider: {
+      "ollama/qwen3:4b-instruct": { deny: ["group:web", "browser"] },
+    },
+  },
+}

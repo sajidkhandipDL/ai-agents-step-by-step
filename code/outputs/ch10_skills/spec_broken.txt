@@ -1,0 +1,15 @@
+PS> python -m skills_ref.cli validate ch10_skills_broken/skills/no-desc
+Validation failed for ch10_skills_broken\skills\no-desc:
+  - Missing required field in frontmatter: description
+(exit 1)
+
+PS> python -m skills_ref.cli validate ch10_skills_broken/skills/Upper-Name
+Validation failed for ch10_skills_broken\skills\Upper-Name:
+  - Skill name 'Upper-Name' must be lowercase
+(exit 1)
+
+PS> python -m skills_ref.cli validate ch10_skills_broken/skills/wrong-folder
+Validation failed for ch10_skills_broken\skills\wrong-folder:
+  - Directory name 'wrong-folder' must match skill name 'right-name'
+(exit 1)
+

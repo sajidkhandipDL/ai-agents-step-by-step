@@ -1,0 +1,18 @@
+search='io.github.modelcontextprotocol' returned 0
+    nothing
+search='mcp-server-fetch' returned 0
+    nothing
+search='server-filesystem' returned 1
+    io.github.bytedance/mcp-server-filesystem 1.0.0 [npm, npm, npm]
+search='filesystem' returned 5
+    com.pulsemcp/remote-filesystem 0.1.2 [npm]
+    com.pulsemcp/remote-filesystem 0.1.3 [npm]
+    com.pulsemcp/remote-filesystem 0.1.5 [npm]
+    io.github.Digital-Defiance/mcp-filesystem 0.1.0 [npm, oci]
+    io.github.Digital-Defiance/mcp-filesystem 0.1.9 [npm]
+search='memory' returned 5
+    ai.alexein/memory 1.0.0 [streamable-http]
+    ai.brainmemory/brain 0.4.0 [streamable-http]
+    ai.brainmemory/brain 0.5.1 [streamable-http]
+    ai.brainmemory/brain 0.6.2 [streamable-http]
+    ai.chipp/chipp-memory 1.0.0 [streamable-http]

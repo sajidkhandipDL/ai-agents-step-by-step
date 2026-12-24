@@ -1,0 +1,2 @@
+openclaw.cmd approvals resolve 47f37146-a046-4a85-9c83-d295c5f43ff5 allow-once
+Approval 47f37146-a046-4a85-9c83-d295c5f43ff5 resolved allow-once by runtime:cli.

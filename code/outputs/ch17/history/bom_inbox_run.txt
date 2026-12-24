@@ -1,0 +1,8 @@
+﻿inbox run 20261120T055733Z
+total 1.69 s
+  read: 0.05 s in 1 call(s)
+  decide: 0.6 s in 12 call(s)
+  draft: 0.86 s in 3 call(s)
+  send: 0.14 s in 3 call(s)
+  mark_read: 0.01 s in 1 call(s)
+read 12, replied 3, filed 9

@@ -1,0 +1,139 @@
+{
+ "name": "Ch10 Research agent over MCP",
+ "nodes": [
+  {
+   "parameters": {
+    "public": true,
+    "mode": "webhook",
+    "authentication": "none",
+    "options": {}
+   },
+   "name": "When chat message received",
+   "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+   "typeVersion": 1.4,
+   "position": [
+    0,
+    0
+   ],
+   "webhookId": "ch10-research-agent-over-mcp"
+  },
+  {
+   "parameters": {
+    "options": {
+     "systemMessage": "={{ 'You are a research assistant. Look facts up with your tools before you answer. Today is ' + $now.toFormat('MMMM d, yyyy') + '.' }}",
+     "maxIterations": 6,
+     "returnIntermediateSteps": true
+    }
+   },
+   "name": "AI Agent",
+   "type": "@n8n/n8n-nodes-langchain.agent",
+   "typeVersion": 3.1,
+   "position": [
+    260,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "model": "qwen3:4b-instruct",
+    "options": {
+     "temperature": 0,
+     "numCtx": 4096,
+     "think": false
+    }
+   },
+   "name": "Ollama Chat Model",
+   "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+   "typeVersion": 1,
+   "position": [
+    120,
+    240
+   ],
+   "credentials": {
+    "ollamaApi": {
+     "id": "psqEn27Fp7xhkQFV",
+     "name": "Ollama on this PC"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "contextWindowLength": 5
+   },
+   "name": "Simple Memory",
+   "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+   "typeVersion": 1.4,
+   "position": [
+    280,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "endpointUrl": "http://127.0.0.1:8001/mcp",
+    "serverTransport": "httpStreamable",
+    "authentication": "none",
+    "include": "all",
+    "options": {
+     "timeout": 300000
+    }
+   },
+   "name": "Research tools (MCP)",
+   "type": "@n8n/n8n-nodes-langchain.mcpClientTool",
+   "typeVersion": 1.4,
+   "position": [
+    440,
+    240
+   ]
+  }
+ ],
+ "connections": {
+  "When chat message received": {
+   "main": [
+    [
+     {
+      "node": "AI Agent",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Ollama Chat Model": {
+   "ai_languageModel": [
+    [
+     {
+      "node": "AI Agent",
+      "type": "ai_languageModel",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Simple Memory": {
+   "ai_memory": [
+    [
+     {
+      "node": "AI Agent",
+      "type": "ai_memory",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Research tools (MCP)": {
+   "ai_tool": [
+    [
+     {
+      "node": "AI Agent",
+      "type": "ai_tool",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1"
+ }
+}

@@ -1,0 +1,22 @@
+﻿> .venv\Scripts\Activate.ps1   (Windows PowerShell 5.1, policy: Restricted)
+powershell.exe : & : File C:\Users\<name>\work\
+At line:8 char:1
++ powershell.exe -NoProfile -Command "& '.\.venv\Scripts\Activate.ps1'" ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (& : File C:\Use...f-9381c9a3f70e\:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+.venv\Scripts\Activate.ps1 cannot be loaded because running scripts is disabled on this system. For 
+more information, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:1 char:3
++ & '.\.venv\Scripts\Activate.ps1'
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+> cmd.exe: .venv\Scripts\activate.bat, where python, deactivate, where python
+C:\Users\<name>\work\.venv\Scripts\python.exe
+C:\Users\<name>\AppData\Local\Programs\Python\Python312\python.exe
+C:\Users\<name>\AppData\Local\Microsoft\WindowsApps\python.exe
+--- after deactivate 
+C:\Users\<name>\AppData\Local\Programs\Python\Python312\python.exe
+C:\Users\<name>\AppData\Local\Microsoft\WindowsApps\python.exe

@@ -1,0 +1,9 @@
+﻿Asking every path for num_ctx 8192, model qwen3:4b-instruct
+
+Client                         Wire           Loaded  Kept?
+Chapter 3's own client         /api/chat        8192  yes
+LangGraph (langchain-ollama)   /api/chat        8192  yes
+Agno                           /api/chat        8192  yes
+OpenAI-compatible client       /v1              4096  no
+
+Model unloaded again.

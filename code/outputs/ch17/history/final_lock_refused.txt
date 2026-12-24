@@ -1,0 +1,6 @@
+Two runs of the same automation, started a quarter of a second apart on
+November 20, 2026. The first one is still going. This is what the second one
+printed, and the exit code it returned.
+
+not starting: pipeline is held by pid=23200 run=20261120T055451Z
+exit code: 75

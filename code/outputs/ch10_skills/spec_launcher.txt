@@ -1,0 +1,3 @@
+PS> agentskills validate ch10_skills_library/skills/uzbek-2026-spelling
+Windows refused to start it: [WinError 4551] An Application Control policy has blocked this file
+

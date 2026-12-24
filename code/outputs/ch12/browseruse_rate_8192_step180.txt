@@ -1,0 +1,49 @@
+INFO     [Agent] 🔗 Found URL in task: https://cbu.uz/en/arkhiv-kursov-valyut/, adding as initial action...
+INFO     [Agent] [34m🎯 Task: Open https://cbu.uz/en/arkhiv-kursov-valyut/ and tell me today's official exchange rate of the US dollar to the Uzbek som.[0m
+INFO     [Agent] Starting a browser-use agent with version 0.13.14, with provider=ollama and model=qwen3:4b-instruct
+INFO     [Agent]   ▶️   [34mnavigate[0m: [35murl[0m: https://cbu.uz/en/arkhiv-kursov-valyut/, [35mnew_tab[0m: False
+INFO     [tools] 🔗 Navigated to https://cbu.uz/en/arkhiv-kursov-valyut/
+WARNING  [cdp_use.client] Received duplicate response for request 31 - ignoring
+INFO     [Agent] 
+
+INFO     [Agent] 📍 Step 1:
+WARNING  [Agent] ⚠️ LLM error (ModelProviderError: llama-server process has terminated: exit status 0xc0000409: The system detected an overrun of a stack-based buffer in this application. This overrun could potentially allow a malicious user to gain control of this application.: CUDA error: shared object initialization failed
+CUDA error (status code: 500)) but no fallback_llm configured
+WARNING  [Agent] ❌ Result failed 1/6 times: llama-server process has terminated: exit status 0xc0000409: The system detected an overrun of a stack-based buffer in this application. This overrun could potentially allow a malicious user to gain control of this application.: CUDA error: shared object initialization failed
+CUDA error (status code: 500)
+INFO     [Agent] 
+
+INFO     [Agent] 📍 Step 2:
+ERROR    [Agent] ⏰ Step 2 timed out after 180 seconds
+INFO     [Agent] 
+
+INFO     [Agent] 📍 Step 3:
+ERROR    [Agent] ⏰ Step 3 timed out after 180 seconds
+INFO     [Agent] 
+
+INFO     [Agent] 📍 Step 4:
+ERROR    [Agent] ⏰ Step 4 timed out after 180 seconds
+INFO     [Agent] 
+
+INFO     [Agent] 📍 Step 5:
+ERROR    [Agent] ⏰ Step 5 timed out after 180 seconds
+INFO     [Agent] 
+
+INFO     [Agent] 📍 Step 6:
+INFO     [Agent] Step budget warning: 6/8 (75%)
+ERROR    [Agent] ⏰ Step 6 timed out after 180 seconds
+ERROR    [Agent] ❌ Stopping due to 5 consecutive failures
+INFO     [Agent] 
+INFO     [Agent] Did the Agent not work as expected? Let us fix this!
+INFO     [Agent]    Open a short issue on GitHub: https://github.com/browser-use/browser-use/issues
+INFO     [BrowserSession] 📢 on_BrowserStopEvent - Calling reset() (force=True, keep_alive=None)
+INFO     [BrowserSession] [SessionManager] Cleared all owned data (targets, sessions, mappings)
+INFO     [BrowserSession] ✅ Browser session reset complete
+INFO     [BrowserSession] ✅ Browser session reset complete
+Task: Open https://cbu.uz/en/arkhiv-kursov-valyut/ and tell me today's official exchange rate of the US dollar to the Uzbek som.
+Steps: 2, done: False, successful: None, 966 s
+Pages visited: ['https://cbu.uz/en/arkhiv-kursov-valyut/', 'https://cbu.uz/en/arkhiv-kursov-valyut/']
+Errors: ['llama-server process has terminated: exit status 0xc0000409: The system detected an overrun of a stack-based buffer in this application. This overrun could potentially allow a malicious user to gain control of this application.: CUDA error: shared object initialization failed\nCUDA error (status code: 500)']
+Final answer: None
+exit 0
+18:43:51

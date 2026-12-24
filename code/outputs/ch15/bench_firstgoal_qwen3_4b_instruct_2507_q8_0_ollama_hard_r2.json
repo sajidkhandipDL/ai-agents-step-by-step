@@ -1,0 +1,105 @@
+{
+ "model": "qwen3:4b-instruct-2507-q8_0",
+ "wire": "ollama",
+ "port": 11434,
+ "think": "unset",
+ "tools": "hard",
+ "question_key": "firstgoal",
+ "question": "Who scored Uzbekistan's first goal at a FIFA World Cup?",
+ "cold": true,
+ "tag": "r2",
+ "answer": "Uzbekistan did not score any goals in the 2026 FIFA World Cup Group K matches. They lost all three of their group games and finished fourth, eliminating them from the tournament. Therefore, Uzbekistan has no recorded goal in a FIFA World Cup match to date.",
+ "wall_seconds": 13.03299389994936,
+ "steps": [
+  {
+   "step": 1,
+   "usage": {
+    "prompt_tokens": 621,
+    "output_tokens": 78,
+    "seconds": 8.4037255,
+    "load_seconds": 7.5342326,
+    "prompt_seconds": 0.110596,
+    "write_seconds": 0.749846,
+    "prompt_per_second": 5615.031285037434,
+    "write_per_second": 104.02135905239209
+   },
+   "content": "I cannot find information about Uzbekistan's first goal at a FIFA World Cup based on available data. Uzbekistan has not scored a goal in a FIFA World Cup match to date, as they have not participated in any World Cup finals. This may be due to their absence from the tournament or lack of qualification. For more accurate details, further research or official FIFA records would be needed.",
+   "calls": [],
+   "pushed_back": true,
+   "prose_looks_like_a_call": false,
+   "loaded": [
+    {
+     "name": "qwen3:4b-instruct-2507-q8_0",
+     "size": 4963371580,
+     "size_vram": 4963371580,
+     "context": 4096
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "usage": {
+    "prompt_tokens": 726,
+    "output_tokens": 45,
+    "seconds": 0.4602508,
+    "load_seconds": 0.0040212,
+    "prompt_seconds": 0.016418,
+    "write_seconds": 0.431596,
+    "prompt_per_second": 44219.758801315635,
+    "write_per_second": 104.26417297657996
+   },
+   "content": "",
+   "calls": [
+    {
+     "name": "search_articles",
+     "known_tool": true,
+     "arguments_is_object": true,
+     "required_arguments": [
+      "query",
+      "results",
+      "language",
+      "extracts"
+     ],
+     "missing": [],
+     "wrong_type": [],
+     "arguments": {
+      "query": "Uzbekistan first goal FIFA World Cup",
+      "results": 1,
+      "language": "en",
+      "extracts": true
+     },
+     "usable": true
+    }
+   ],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  },
+  {
+   "step": 3,
+   "usage": {
+    "prompt_tokens": 937,
+    "output_tokens": 58,
+    "seconds": 0.6226479,
+    "load_seconds": 0.0118102,
+    "prompt_seconds": 0.042348,
+    "write_seconds": 0.557206,
+    "prompt_per_second": 22126.19250023614,
+    "write_per_second": 104.09076714895389
+   },
+   "content": "Uzbekistan did not score any goals in the 2026 FIFA World Cup Group K matches. They lost all three of their group games and finished fourth, eliminating them from the tournament. Therefore, Uzbekistan has no recorded goal in a FIFA World Cup match to date.",
+   "calls": [],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  }
+ ],
+ "tool_calls_attempted": 1,
+ "tool_calls_usable": 1,
+ "after": [
+  {
+   "name": "qwen3:4b-instruct-2507-q8_0",
+   "size": 4963371580,
+   "size_vram": 4963371580,
+   "context": 4096
+  }
+ ]
+}

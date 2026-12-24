@@ -1,0 +1,22 @@
+25 tools; their descriptions take 18,387 characters
+browser_close, browser_resize, browser_console_messages, browser_handle_dialog, browser_emulate_media, browser_evaluate, browser_file_upload, browser_drop, browser_find, browser_fill_form, browser_press_key, browser_type, browser_navigate, browser_navigate_back, browser_network_requests, browser_network_request, browser_run_code_unsafe, browser_take_screenshot, browser_snapshot, browser_click, browser_drag, browser_hover, browser_select_option, browser_tabs, browser_wait_for
+browser_navigate returned 354 characters; the first lines:
+### Ran Playwright code
+```js
+await page.goto('https://en.wikipedia.org/wiki/Tashkent');
+```
+### Page
+- Page URL: https://en.wikipedia.org/wiki/Tashkent
+- Page Title: Tashkent - Wikipedia
+### Snapshot
+- [Snapshot](.playwright-mcp\page-2026-10-29T13-25-22-975Z.yml)
+### Events
+- New console entries: .playwright-mcp\console-2026-10-29T13-25-20-506Z.log#L1
+browser_snapshot returned 350,300 characters; lines 10 to 16:
+    - generic [ref=e5]:
+      - navigation "Site" [ref=e6]:
+        - generic "Main menu" [ref=e7]:
+          - button "Main menu" [ref=e8] [cursor=pointer]
+          - generic [ref=e11]: Main menu
+      - link [ref=e12] [cursor=pointer]:
+        - /url: /wiki/Main_Page

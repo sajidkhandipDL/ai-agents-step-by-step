@@ -1,0 +1,18 @@
+test_a_confidence_outside_zero_to_one_is_refused (ch14_blackboard_test.Confidence.test_a_confidence_outside_zero_to_one_is_refused) ... ok
+test_an_entry_can_name_what_it_came_from (ch14_blackboard_test.Confidence.test_an_entry_can_name_what_it_came_from) ... ok
+test_best_returns_what_the_board_believes_most (ch14_blackboard_test.Confidence.test_best_returns_what_the_board_believes_most) ... ok
+test_revising_one_of_two_agreeing_entries_changes_nothing (ch14_blackboard_test.Confidence.test_revising_one_of_two_agreeing_entries_changes_nothing)
+Section 14.7's failure, reproduced in twenty lines. ... ok
+test_a_source_that_feeds_itself_stops_at_the_budget (ch14_blackboard_test.TheBudget.test_a_source_that_feeds_itself_stops_at_the_budget) ... ok
+test_a_later_entry_can_pull_a_source_forward (ch14_blackboard_test.TheChooser.test_a_later_entry_can_pull_a_source_forward)
+A surprising entry jumps the queue, which is the point. ... ok
+test_nothing_waiting_is_not_an_error (ch14_blackboard_test.TheChooser.test_nothing_waiting_is_not_an_error) ... ok
+test_the_highest_priority_action_runs_first (ch14_blackboard_test.TheChooser.test_the_highest_priority_action_runs_first) ... ok
+test_a_source_sleeps_through_a_level_it_did_not_ask_for (ch14_blackboard_test.Triggers.test_a_source_sleeps_through_a_level_it_did_not_ask_for) ... ok
+test_adding_a_fourth_researcher_touches_no_other_source (ch14_blackboard_test.Triggers.test_adding_a_fourth_researcher_touches_no_other_source)
+The indirection: sources never name each other. ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.000s
+
+OK

@@ -1,0 +1,3 @@
+Source sentences the check made: ['  "timezone": "Asia/Tashkent",', '  "datetime": "2026-10-26T20:13:06+05:00",']
+Evidence:   "timezone": "Asia/Tashkent",   "datetime": "2026-10-26T20:13:06+05:00",
+Verdict: False

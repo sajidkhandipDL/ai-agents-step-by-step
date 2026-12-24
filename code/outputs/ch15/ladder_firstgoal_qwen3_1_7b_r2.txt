@@ -1,0 +1,14 @@
+$ -X utf8 ch15_bench.py --model qwen3:1.7b --question firstgoal --tag r2 --cold --think false --tools easy
+model: qwen3:1.7b  wire: ollama  port: 11434  think: false  tools: easy  question: firstgoal
+Question: Who scored Uzbekistan's first goal at a FIFA World Cup?
+step 1: read 401 tokens, wrote 45, 3.5 s
+  tool call: {"name": "wikipedia_search", "arguments": {"query": "Uzbekistan's first goal at a FIFA World Cup"}}
+  usable: True
+  tool result: 2026 FIFA World Cup Group J: Group J of the 2026 FIFA World Cup took place from June 16 to 27, 2026. The group consisted of defending champions Argent ...
+step 2: read 952 tokens, wrote 45, 0.3 s
+Answer: The first goal for Uzbekistan in a FIFA World Cup was scored by **Ruslan Zakariyev** in the 2026 FIFA World Cup. This information is derived from the Wikipedia search results.
+wall: 5.0 s  steps: 2
+tool calls: 1 attempted, 1 usable; push-backs: 0
+wrote outputs\ch15\bench_firstgoal_qwen3_1_7b_ollama_r2.json
+
+exit: 0  batch seconds: 9.1

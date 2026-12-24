@@ -1,0 +1,30 @@
+﻿> python -m venv .venv
+> .venv\Scripts\python --version
+Python 3.12.10
+> .venv\Scripts\python -m pip --version
+pip 25.0.1 from C:\Users\<name>\work\.venv\Lib\site-packages\pip (python 3.12)
+
+> .venv\Scripts\python -m pip install "pyyaml==6.0.3"
+Collecting pyyaml==6.0.3
+  Using cached pyyaml-6.0.3-cp312-cp312-win_amd64.whl.metadata (2.4 kB)
+Using cached pyyaml-6.0.3-cp312-cp312-win_amd64.whl (154 kB)
+Installing collected packages: pyyaml
+Successfully installed pyyaml-6.0.3
+.venv\Scripts\python : 
+At line:5 char:260
++ ... l==6.0.3"'; .venv\Scripts\python -m pip install "pyyaml==6.0.3"; "> . ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[notice] A new release of pip is available: 25.0.1 -> 26.2.2
+[notice] To update, run: C:\Users\<name>\work\
+ff-9381c9a3f70e\.venv\Scripts\python.exe -m pip install --upgrade pip
+> .venv\Scripts\python -m pip list
+Package Version
+------- -------
+pip     25.0.1
+PyYAML  6.0.3
+> Remove-Item -Recurse -Force .venv
+> Test-Path .venv
+False

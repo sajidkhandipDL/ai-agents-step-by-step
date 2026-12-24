@@ -1,0 +1,6 @@
+
+  Testing 'files'...
+  Transport: stdio → C:\Books\ai-agents-book\.venv\Scripts\python.exe
+  Auth: none
+  ✗ Connection failed (7.8s): Connection closed
+  Check the server is running and the URL/command in its config, then run: hermes mcp test files

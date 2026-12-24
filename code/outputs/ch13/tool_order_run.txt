@@ -1,0 +1,14 @@
+﻿Model qwen3:4b-instruct, temperature 0, seed 42, num_ctx 4096, 3 runs each
+
+as Chapter 6 wrote them
+  tools sent: ['wikipedia_search', 'arxiv_search', 'calculate']
+  run 1: read 462 tokens, called arxiv_search with {"query": "language model agents agent-based simulation"}
+  run 2: read 462 tokens, called arxiv_search with {"query": "language model agents agent-based simulation"}
+  run 3: read 462 tokens, called arxiv_search with {"query": "language model agents agent-based simulation"}
+
+sorted by name, as Agno sends them
+  tools sent: ['arxiv_search', 'calculate', 'wikipedia_search']
+  run 1: read 462 tokens, called arxiv_search with {"query": "language model agents in agent-based simulation"}
+  run 2: read 462 tokens, called arxiv_search with {"query": "language model agents in agent-based simulation"}
+  run 3: read 462 tokens, called arxiv_search with {"query": "language model agents in agent-based simulation"}
+

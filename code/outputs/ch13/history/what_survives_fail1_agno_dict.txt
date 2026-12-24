@@ -1,0 +1,23 @@
+﻿Asking every path for num_ctx 8192, model qwen3:4b-instruct
+python.exe : Traceback (most recent call last):
+At line:5 char:1
++ & ..\.venv-ch13\Scripts\python.exe -X utf8 ch13_what_survives.py 2>&1 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Books\ai-agents-book\code\ch13_what_survives.py", line 97, in <module>
+
+Client                         Wire           Loaded  Kept?
+Chapter 3's own client         /api/chat        8192  yes
+LangGraph (langchain-ollama)   /api/chat        8192  yes
+    call()
+  File "C:\Books\ai-agents-book\code\ch13_what_survives.py", line 72, in agno_client
+    "temperature": 0, "seed": 42, "num_ctx": ASK}).response(
+                                                   ^^^^^^^^^
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\agno\models\base.py", line 694, in response
+    _log_messages(messages)
+  File "C:\Books\ai-agents-book\.venv-ch13\Lib\site-packages\agno\models\base.py", line 95, in _log_messages
+    m.log(metrics=False)
+    ^^^^^
+AttributeError: 'dict' object has no attribute 'log'

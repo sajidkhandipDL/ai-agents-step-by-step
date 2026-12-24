@@ -1,0 +1,18 @@
+inbox run 20261120T082709Z
+total 6.52 s
+  read: 0.13 s in 1 call(s)
+  decide: 5.48 s in 12 call(s)
+  draft: 0.91 s in 3 call(s)
+  send: 0.0 s in 3 call(s)
+read 12, prepared 3, filed 9
+trays newsletter 2, other 2, question 3, render 5
+  filed: one more video please (cap of 3 replies reached)
+  filed: Video of the final, plus a question (cap of 3 replies reached)
+  filed: What format do you need? (tray question is filed, not answered)
+  filed: Who holds the rights? (tray question is filed, not answered)
+  filed: Did you get my folder? (tray question is filed, not answered)
+  filed: This week in video: 7 tips (tray newsletter is filed, not answered)
+  filed: December meetup announced (tray newsletter is filed, not answered)
+  filed: Invoice 4471 for your storage (tray other is filed, not answered)
+  filed: Your parcel was delivered (tray other is filed, not answered)
+prepared, not done: reply to lola@club.test; reply to team@fergana-news.test; reply to sardor@school.test

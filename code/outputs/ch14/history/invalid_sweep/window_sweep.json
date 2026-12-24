@@ -1,0 +1,942 @@
+[
+ {
+  "passages": 4,
+  "side": "solo",
+  "repeat": 1,
+  "peak_prompt": 1437,
+  "over_window": false,
+  "prompt_tokens": 9455,
+  "calls": 24,
+  "wall_clock_seconds": 102.0,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": true
+   }
+  },
+  "printout": "window_4_solo_r1.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 4,
+  "side": "team",
+  "repeat": 1,
+  "peak_prompt": 1024,
+  "over_window": false,
+  "prompt_tokens": 9748,
+  "calls": 19,
+  "wall_clock_seconds": 152.6,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": true,
+    "silent_gap": false
+   }
+  },
+  "printout": "window_4_team_r1.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 4,
+  "side": "solo",
+  "repeat": 2,
+  "peak_prompt": 1437,
+  "over_window": false,
+  "prompt_tokens": 9455,
+  "calls": 24,
+  "wall_clock_seconds": 193.8,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": true
+   }
+  },
+  "printout": "window_4_solo_r2.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 4,
+  "side": "team",
+  "repeat": 2,
+  "peak_prompt": 1023,
+  "over_window": false,
+  "prompt_tokens": 9850,
+  "calls": 19,
+  "wall_clock_seconds": 64.1,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [],
+   "facts_missing": [
+    "qualified in 2025",
+    "against the UAE",
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [
+    "first qualified in 2018"
+   ],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [],
+    "parts_missing": [
+     "when it qualified",
+     "its group opponents"
+    ],
+    "admits_a_gap": true,
+    "gap_only_in_removed_line": false,
+    "silent_gap": false
+   }
+  },
+  "printout": "window_4_team_r2.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 8,
+  "side": "solo",
+  "repeat": 1,
+  "peak_prompt": 1437,
+  "over_window": false,
+  "prompt_tokens": 9455,
+  "calls": 24,
+  "wall_clock_seconds": 103.9,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": true
+   }
+  },
+  "printout": "window_8_solo_r1.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 8,
+  "side": "team",
+  "repeat": 1,
+  "peak_prompt": 1023,
+  "over_window": false,
+  "prompt_tokens": 9850,
+  "calls": 19,
+  "wall_clock_seconds": 14.8,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [],
+   "facts_missing": [
+    "qualified in 2025",
+    "against the UAE",
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [
+    "first qualified in 2018"
+   ],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [],
+    "parts_missing": [
+     "when it qualified",
+     "its group opponents"
+    ],
+    "admits_a_gap": true,
+    "gap_only_in_removed_line": false,
+    "silent_gap": false
+   }
+  },
+  "printout": "window_8_team_r1.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 8,
+  "side": "solo",
+  "repeat": 2,
+  "peak_prompt": 1437,
+  "over_window": false,
+  "prompt_tokens": 9455,
+  "calls": 24,
+  "wall_clock_seconds": 169.0,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": true
+   }
+  },
+  "printout": "window_8_solo_r2.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 8,
+  "side": "team",
+  "repeat": 2,
+  "peak_prompt": 1023,
+  "over_window": false,
+  "prompt_tokens": 9746,
+  "calls": 19,
+  "wall_clock_seconds": 16.3,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": true,
+    "silent_gap": false
+   }
+  },
+  "printout": "window_8_team_r2.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 12,
+  "side": "solo",
+  "repeat": 1,
+  "peak_prompt": 1437,
+  "over_window": false,
+  "prompt_tokens": 9455,
+  "calls": 24,
+  "wall_clock_seconds": 199.5,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": true
+   }
+  },
+  "printout": "window_12_solo_r1.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 12,
+  "side": "team",
+  "repeat": 1,
+  "peak_prompt": 1024,
+  "over_window": false,
+  "prompt_tokens": 9748,
+  "calls": 19,
+  "wall_clock_seconds": 15.9,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": true,
+    "silent_gap": false
+   }
+  },
+  "printout": "window_12_team_r1.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 12,
+  "side": "solo",
+  "repeat": 2,
+  "peak_prompt": 1437,
+  "over_window": false,
+  "prompt_tokens": 9455,
+  "calls": 24,
+  "wall_clock_seconds": 168.2,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": true
+   }
+  },
+  "printout": "window_12_solo_r2.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 12,
+  "side": "team",
+  "repeat": 2,
+  "peak_prompt": 1024,
+  "over_window": false,
+  "prompt_tokens": 9748,
+  "calls": 19,
+  "wall_clock_seconds": 15.7,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": true,
+    "silent_gap": false
+   }
+  },
+  "printout": "window_12_team_r2.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 16,
+  "side": "solo",
+  "repeat": 1,
+  "peak_prompt": 1437,
+  "over_window": false,
+  "prompt_tokens": 9455,
+  "calls": 24,
+  "wall_clock_seconds": 196.8,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": true
+   }
+  },
+  "printout": "window_16_solo_r1.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 16,
+  "side": "team",
+  "repeat": 1,
+  "peak_prompt": 1023,
+  "over_window": false,
+  "prompt_tokens": 9746,
+  "calls": 19,
+  "wall_clock_seconds": 16.7,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": true,
+    "silent_gap": false
+   }
+  },
+  "printout": "window_16_team_r1.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 16,
+  "side": "solo",
+  "repeat": 2,
+  "peak_prompt": 1437,
+  "over_window": false,
+  "prompt_tokens": 9455,
+  "calls": 24,
+  "wall_clock_seconds": 160.4,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": true
+   }
+  },
+  "printout": "window_16_solo_r2.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 16,
+  "side": "team",
+  "repeat": 2,
+  "peak_prompt": 1023,
+  "over_window": false,
+  "prompt_tokens": 9746,
+  "calls": 19,
+  "wall_clock_seconds": 16.4,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": true,
+    "silent_gap": false
+   }
+  },
+  "printout": "window_16_team_r2.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 24,
+  "side": "solo",
+  "repeat": 1,
+  "peak_prompt": 1437,
+  "over_window": false,
+  "prompt_tokens": 9455,
+  "calls": 24,
+  "wall_clock_seconds": 196.4,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": true
+   }
+  },
+  "printout": "window_24_solo_r1.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 24,
+  "side": "team",
+  "repeat": 1,
+  "peak_prompt": 1024,
+  "over_window": false,
+  "prompt_tokens": 9748,
+  "calls": 19,
+  "wall_clock_seconds": 16.4,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": true,
+    "silent_gap": false
+   }
+  },
+  "printout": "window_24_team_r1.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 24,
+  "side": "solo",
+  "repeat": 2,
+  "peak_prompt": 1437,
+  "over_window": false,
+  "prompt_tokens": 9455,
+  "calls": 24,
+  "wall_clock_seconds": 163.0,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": true
+   }
+  },
+  "printout": "window_24_solo_r2.txt",
+  "hit_the_window": false
+ },
+ {
+  "passages": 24,
+  "side": "team",
+  "repeat": 2,
+  "peak_prompt": 1023,
+  "over_window": false,
+  "prompt_tokens": 9746,
+  "calls": 19,
+  "wall_clock_seconds": 16.0,
+  "started_cold": {
+   "cold": true,
+   "held": [],
+   "waited": null
+  },
+  "exit": 0,
+  "score": {
+   "question": "qualify",
+   "facts_wanted": 6,
+   "facts_found": [
+    "qualified in 2025",
+    "against the UAE"
+   ],
+   "facts_missing": [
+    "Group K",
+    "Portugal",
+    "Colombia",
+    "DR Congo"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 2,
+    "parts_addressed": [
+     "when it qualified"
+    ],
+    "parts_missing": [
+     "its group opponents"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": true,
+    "silent_gap": false
+   }
+  },
+  "printout": "window_24_team_r2.txt",
+  "hit_the_window": false
+ }
+]

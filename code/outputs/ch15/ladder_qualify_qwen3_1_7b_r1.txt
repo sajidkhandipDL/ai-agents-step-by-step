@@ -1,0 +1,14 @@
+$ -X utf8 ch15_bench.py --model qwen3:1.7b --question qualify --tag r1 --cold --think false
+model: qwen3:1.7b  wire: ollama  port: 11434  think: false  question: qualify
+Question: When did Uzbekistan first qualify for a FIFA World Cup, and who were its group opponents?
+step 1: read 407 tokens, wrote 51, 3.6 s
+  tool call: {"name": "wikipedia_search", "arguments": {"query": "Uzbekistan first FIFA World Cup qualification and group opponents"}}
+  usable: True
+  tool result: 2026 FIFA World Cup Group I: Group I of the 2026 FIFA World Cup took place from June 16 to 26, 2026. The group consisted of France, Senegal, Iraq, and ...
+step 2: read 947 tokens, wrote 36, 0.2 s
+Answer: Uzbekistan first qualified for the FIFA World Cup in 2026, and its group opponents were France and Norway. This information is based on the provided article.
+wall: 5.0 s  steps: 2
+tool calls: 1 attempted, 1 usable; push-backs: 0
+wrote outputs\ch15\bench_qualify_qwen3_1_7b_ollama_r1.json
+
+exit: 0  batch seconds: 9.2

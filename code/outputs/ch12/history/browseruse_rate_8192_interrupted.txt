@@ -1,0 +1,48 @@
+INFO     [Agent] 🔗 Found URL in task: https://cbu.uz/en/arkhiv-kursov-valyut/, adding as initial action...
+INFO     [Agent] [34m🎯 Task: Open https://cbu.uz/en/arkhiv-kursov-valyut/ and tell me today's official exchange rate of the US dollar to the Uzbek som.[0m
+INFO     [Agent] Starting a browser-use agent with version 0.13.14, with provider=ollama and model=qwen3:4b-instruct
+INFO     [BrowserSession] Setting viewport to 1920x1080 with device scale factor 1.0 whereas original device scale factor was 1.0
+WARNING  [BrowserSession] ⛔️ New tab created with disallowed URL: http://go.microsoft.com/fwlink/?LinkId=2134209&clcid=0x443
+INFO     [BrowserSession] ⛔️ Closed new tab with non-allowed URL: http://go.microsoft.com/fwlink/?LinkId=2134209&clcid=0x443
+WARNING  [BrowserSession] [SessionManager] Agent focus target CD12A8B4... detached! Current focus: None (already cleared). Auto-recovering by switching to another target...
+WARNING  [BrowserSession] [SessionManager] No tabs remain! Creating new tab for agent...
+INFO     [BrowserSession] [SessionManager] Created new tab 185B7981... for agent
+INFO     [BrowserSession] [SessionManager] ✅ Agent focus recovered: 185B7981...
+ERROR    [BrowserSession] 🚌 [BrowserSession.on_AgentFocusChangedEvent(#1f4a)]      ❌ Failed (2.17s): ValueError: Target CD12A8B497DD54681008EEEC32E3EE81 not found - may have detached or never existed
+ERROR    [bubus] ❌ EventBus_3e706ebf🟢(⏳ 5 | ▶️ 2 | ✅ 2 ➡️ 31 👂) Error in event handler browser_use.browser.watchdog_base.BrowserSession.on_AgentFocusChangedEvent(?▶ AgentFocusChangedEvent#1f4a 🏃) -> 
+[91mValueError(Target CD12A8B497DD54681008EEEC32E3EE81 not found - may have detached or never existed)[0m
+Traceback (most recent call last):
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\bubus\service.py", line 1128, in execute_handler
+    result_value: Any = await asyncio.wait_for(handler_task, timeout=event_result.timeout)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<name>\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\browser_use\browser\watchdog_base.py", line 153, in unique_handler
+    result = await actual_handler(event)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\browser_use\browser\session.py", line 1267, in on_AgentFocusChangedEvent
+    await self.get_or_create_cdp_session(target_id=event.target_id, focus=True)
+  File "E:\Research\ai-agents-book\.venv-browseruse\Lib\site-packages\browser_use\browser\session.py", line 1546, in get_or_create_cdp_session
+    raise ValueError(f'Target {target_id} not found - may have detached or never existed')
+ValueError: Target CD12A8B497DD54681008EEEC32E3EE81 not found - may have detached or never existed
+
+INFO     [BrowserSession] Setting viewport to 1920x1080 with device scale factor 1.0 whereas original device scale factor was 1.0
+INFO     [Agent]   ▶️   [34mnavigate[0m: [35murl[0m: https://cbu.uz/en/arkhiv-kursov-valyut/, [35mnew_tab[0m: False
+INFO     [tools] 🔗 Navigated to https://cbu.uz/en/arkhiv-kursov-valyut/
+INFO     [Agent] 
+
+INFO     [Agent] 📍 Step 1:
+INFO     [Agent]   🧠 Memory: Successfully navigated to https://cbu.uz/en/arkhiv-kursov-valyut/. The page displays exchange rates for a period starting from 27 October 2026, which is in the future. The official exchange rate for 1 US Dollar to Uzbek Som (USD to UZS) is listed as 11861.96. The current date in the page is 27 October 2026, which is not today's date. Since today's date is not reflected in the page, the data provided is for a future date and does not represent today's official exchange rate. The task requires today's rate, but the page shows a future date. Therefore, the data is invalid for the current day. No further action is needed as the page does not contain today's rate.
+WARNING  [Agent] Model returned empty action. Retrying...
+ERROR    [Agent] ⏰ Step 1 timed out after 180 seconds
+INFO     [Agent] 
+
+INFO     [Agent] 📍 Step 2:
+INFO     [Agent]   🧠 Memory: The initial navigation to https://cbu.uz/en/arkhiv-kursov-valyut/ was successful. The page loaded with a table of exchange rates, but the date shown (27 October 2026) is in the future, which suggests a possible error or misconfiguration. The user requested today's official exchange rate of the US dollar to the Uzbek som. The table shows a rate of 11861.96 Uzbek som per US dollar, but the date is invalid. I must verify if the page is displaying a future date due to a bug or if the data is not current. The next step is to confirm the validity of the date and ensure the data reflects today's actual rate. If the date is incorrect, the data may be invalid or outdated. I need to check if there is a way to adjust the date selector or if the page is displaying a placeholder. The immediate goal is to validate the date and extract the correct current rate for today (2026-10-27).
+INFO     [Agent]   ▶️   [34mnavigate[0m: [35murl[0m: https://cbu.uz/en/arkhiv-kursov-valyut/
+INFO     [tools] 🔗 Navigated to https://cbu.uz/en/arkhiv-kursov-valyut/
+INFO     [Agent] 
+
+INFO     [Agent] 📍 Step 3:
+WARNING  [Agent] ⚠️ LLM error (ModelProviderError: an error was encountered while running the model: read tcp 127.0.0.1:54108->127.0.0.1:62050: wsarecv: An existing connection was forcibly closed by the remote host. (status code: 500)) but no fallback_llm configured

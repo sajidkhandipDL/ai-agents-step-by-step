@@ -1,0 +1,12 @@
+server: markitdown 
+start and handshake: 8.15 s
+tools (1):
+  convert_to_markdown: Convert a resource described by an http:, https:, file: or d
+call: convert_to_markdown {'uri': 'file:///C:/Users/<name>/appendix_b/sandbox/prices.csv'}
+took: 0.09 s
+result:
+  | server | language | account_needed |
+  | --- | --- | --- |
+  | filesystem | TypeScript | no |
+  | fetch | Python | no |
+  | git | Python | no |

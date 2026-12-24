@@ -1,0 +1,32 @@
+== full descriptions
+   Who won the 2026 FIFA World Cup?               (no tool)   (fits: wikipedia_search)
+   Find recent research papers on language mode   arxiv_search
+   What is 0.9 to the power of 20?                calculate
+   When was the robot Shakey developed?           (no tool)   (fits: wikipedia_search)
+   Find papers by Gerald Tesauro on temporal di   arxiv_search
+   How much is 11838.92 times 6.171?              calculate
+   right tool first: 4 of 6
+== blank descriptions
+   Who won the 2026 FIFA World Cup?               (no tool)   (fits: wikipedia_search)
+   Find recent research papers on language mode   arxiv_search
+   What is 0.9 to the power of 20?                calculate
+   When was the robot Shakey developed?           (no tool)   (fits: wikipedia_search)
+   Find papers by Gerald Tesauro on temporal di   arxiv_search
+   How much is 11838.92 times 6.171?              calculate
+   right tool first: 4 of 6
+== neutral names
+   Who won the 2026 FIFA World Cup?               (no tool)   (fits: tool_a)
+   Find recent research papers on language mode   tool_b
+   What is 0.9 to the power of 20?                tool_c
+   When was the robot Shakey developed?           tool_a
+   Find papers by Gerald Tesauro on temporal di   tool_b
+   How much is 11838.92 times 6.171?              tool_c
+   right tool first: 5 of 6
+== nothing to go on
+   Who won the 2026 FIFA World Cup?               (no tool)   (fits: tool_a)
+   Find recent research papers on language mode   tool_a   (fits: tool_b)
+   What is 0.9 to the power of 20?                (no tool)   (fits: tool_c)
+   When was the robot Shakey developed?           tool_c   (fits: tool_a)
+   Find papers by Gerald Tesauro on temporal di   tool_a   (fits: tool_b)
+   How much is 11838.92 times 6.171?              (no tool)   (fits: tool_c)
+   right tool first: 0 of 6

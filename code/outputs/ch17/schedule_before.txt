@@ -1,0 +1,10 @@
+Next Run Time:                        20/11/2026 13:41:00
+Status:                               Ready
+Logon Mode:                           Interactive only
+Last Run Time:                        30/11/1999 00:00:00
+Last Result:                          267011
+  which means:                        0x41303, has never run
+Task To Run:                          C:\Books\ai-agents-book\code\ch17_run_pipeline.cmd
+Run As User:                          <name>
+Schedule Type:                        One Time Only
+Start Time:                           13:41:00

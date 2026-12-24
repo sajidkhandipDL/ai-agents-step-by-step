@@ -1,0 +1,46 @@
+{
+ "version 2": [
+  {
+   "answer": "Stopped after 6 steps without an answer.",
+   "name_in_tool_results": false
+  },
+  {
+   "answer": "Stopped after 6 steps without an answer.",
+   "name_in_tool_results": false
+  },
+  {
+   "answer": "Stopped after 6 steps without an answer.",
+   "name_in_tool_results": false
+  },
+  {
+   "answer": "Stopped after 6 steps without an answer.",
+   "name_in_tool_results": false
+  },
+  {
+   "answer": "Stopped after 6 steps without an answer.",
+   "name_in_tool_results": false
+  }
+ ],
+ "version 3": [
+  {
+   "answer": "Abbosbek Fayzullaev scored Uzbekistan's first-ever FIFA World Cup goal in their opening match against Colombia on 17 June 2026, coming in the 60th minute. This goal marked Uzbekistan's debut in the FIFA World Cup, making them the first Central Asian nation to qualify and participate in the tournament.",
+   "name_in_tool_results": true
+  },
+  {
+   "answer": "Abbosbek Fayzullaev scored Uzbekistan's first-ever FIFA World Cup goal in their opening match against Colombia on 17 June 2026, coming in the 60th minute. This goal marked Uzbekistan's debut in the FIFA World Cup, making them the first Central Asian nation to qualify and participate in the tournament.",
+   "name_in_tool_results": true
+  },
+  {
+   "answer": "Abbosbek Fayzullaev scored Uzbekistan's first-ever FIFA World Cup goal in their opening match against Colombia on 17 June 2026, coming in the 60th minute. This goal marked Uzbekistan's debut in the FIFA World Cup, making them the first Central Asian nation to qualify and participate in the tournament.",
+   "name_in_tool_results": true
+  },
+  {
+   "answer": "Abbosbek Fayzullaev scored Uzbekistan's first-ever FIFA World Cup goal in their opening match against Colombia on 17 June 2026, coming in the 60th minute. This goal marked Uzbekistan's debut in the FIFA World Cup, making them the first Central Asian nation to qualify and participate in the tournament.",
+   "name_in_tool_results": true
+  },
+  {
+   "answer": "Abbosbek Fayzullaev scored Uzbekistan's first-ever FIFA World Cup goal in their opening match against Colombia on 17 June 2026, coming in the 60th minute. This goal marked Uzbekistan's debut in the FIFA World Cup, making them the first Central Asian nation to qualify and participate in the tournament.",
+   "name_in_tool_results": true
+  }
+ ]
+}

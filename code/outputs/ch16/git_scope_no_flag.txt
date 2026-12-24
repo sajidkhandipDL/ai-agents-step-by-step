@@ -1,0 +1,29 @@
+server: mcp-git 2026.11.11
+tools: 14
+  git_status           read_only_hint True  destructive_hint False
+  git_diff_unstaged    read_only_hint True  destructive_hint False
+  git_diff_staged      read_only_hint True  destructive_hint False
+  git_diff             read_only_hint True  destructive_hint False
+  git_commit           read_only_hint False destructive_hint False
+  git_add              read_only_hint False destructive_hint False
+  git_reset            read_only_hint False destructive_hint True
+  git_log              read_only_hint True  destructive_hint False
+  git_create_branch    read_only_hint False destructive_hint False
+  git_checkout         read_only_hint False destructive_hint False
+  git_merge            read_only_hint False destructive_hint False
+  git_show             read_only_hint True  destructive_hint False
+  git_branch           read_only_hint True  destructive_hint False
+  git_remote           read_only_hint True  destructive_hint False
+read_only_hint true (8): git_status, git_diff_unstaged, git_diff_staged, git_diff, git_log, git_show, git_branch, git_remote
+destructive_hint true (1): git_reset
+neither (5): git_commit, git_add, git_create_branch, git_checkout, git_merge
+all 5 of them are tools whose own description says they change the repository
+
+asked git_log for: C:/Users/<name>/ch16b/demo-repo
+  ok: Commit history: Commit: b5e4e2a7d7cbfb490ea400ed3612bc537c37cfa7 Author: Book Demo Date: 2026-11-20 10:21:24+05:00 Message: Fix the wording in README.
+
+asked git_log for: C:/Users/<name>/ch16b/other-repo
+  ok: Commit history: Commit: d1b73c2fee617a5d3d5cb19df72e1f8e1a43d09d Author: Book Demo Date: 2026-11-20 10:21:24+05:00 Message: A commit in a repository t
+
+asked git_log for: C:/Books/ai-agents-book
+  is_error: Error executing tool git_log: C:\Books\ai-agents-book

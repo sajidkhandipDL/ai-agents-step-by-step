@@ -1,0 +1,194 @@
+[
+ {
+  "arm": "no_tools",
+  "repeat": 1,
+  "seconds": 6,
+  "searches": [],
+  "score": {
+   "question": "firstgoal",
+   "facts_wanted": 3,
+   "facts_found": [],
+   "facts_missing": [
+    "Fayzullaev",
+    "against Colombia",
+    "on June 17, 2026"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 1,
+    "parts_addressed": [],
+    "parts_missing": [
+     "who scored it"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": true
+   }
+  },
+  "printout": "crewai_no_tools_r1.txt",
+  "prompt_tokens": 534,
+  "calls": 4
+ },
+ {
+  "arm": "no_tools",
+  "repeat": 2,
+  "seconds": 1,
+  "searches": [],
+  "score": {
+   "question": "firstgoal",
+   "facts_wanted": 3,
+   "facts_found": [],
+   "facts_missing": [
+    "Fayzullaev",
+    "against Colombia",
+    "on June 17, 2026"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 1,
+    "parts_addressed": [],
+    "parts_missing": [
+     "who scored it"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": true
+   }
+  },
+  "printout": "crewai_no_tools_r2.txt",
+  "prompt_tokens": 534,
+  "calls": 4
+ },
+ {
+  "arm": "no_tools",
+  "repeat": 3,
+  "seconds": 1,
+  "searches": [],
+  "score": {
+   "question": "firstgoal",
+   "facts_wanted": 3,
+   "facts_found": [],
+   "facts_missing": [
+    "Fayzullaev",
+    "against Colombia",
+    "on June 17, 2026"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 1,
+    "parts_addressed": [],
+    "parts_missing": [
+     "who scored it"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": true
+   }
+  },
+  "printout": "crewai_no_tools_r3.txt",
+  "prompt_tokens": 534,
+  "calls": 4
+ },
+ {
+  "arm": "tools",
+  "repeat": 1,
+  "seconds": 1,
+  "searches": [],
+  "score": {
+   "question": "firstgoal",
+   "facts_wanted": 3,
+   "facts_found": [],
+   "facts_missing": [
+    "Fayzullaev",
+    "against Colombia",
+    "on June 17, 2026"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 1,
+    "parts_addressed": [],
+    "parts_missing": [
+     "who scored it"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": true
+   }
+  },
+  "printout": "crewai_tools_r1.txt",
+  "prompt_tokens": 846,
+  "calls": 4
+ },
+ {
+  "arm": "tools",
+  "repeat": 2,
+  "seconds": 1,
+  "searches": [],
+  "score": {
+   "question": "firstgoal",
+   "facts_wanted": 3,
+   "facts_found": [],
+   "facts_missing": [
+    "Fayzullaev",
+    "against Colombia",
+    "on June 17, 2026"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 1,
+    "parts_addressed": [],
+    "parts_missing": [
+     "who scored it"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": true
+   }
+  },
+  "printout": "crewai_tools_r2.txt",
+  "prompt_tokens": 876,
+  "calls": 4
+ },
+ {
+  "arm": "tools",
+  "repeat": 3,
+  "seconds": 1,
+  "searches": [],
+  "score": {
+   "question": "firstgoal",
+   "facts_wanted": 3,
+   "facts_found": [],
+   "facts_missing": [
+    "Fayzullaev",
+    "against Colombia",
+    "on June 17, 2026"
+   ],
+   "contradictions": [],
+   "right": false,
+   "no_answer": false,
+   "coverage": {
+    "parts": 1,
+    "parts_addressed": [],
+    "parts_missing": [
+     "who scored it"
+    ],
+    "admits_a_gap": false,
+    "gap_only_in_removed_line": false,
+    "silent_gap": true
+   }
+  },
+  "printout": "crewai_tools_r3.txt",
+  "prompt_tokens": 876,
+  "calls": 4
+ }
+]

@@ -1,0 +1,27 @@
+Version: 2.44.7
+Building workflow dependency index...
+Finished building workflow dependency index. Processed 0 draft workflows, 0 published workflows.
+
+Editor is now accessible via:
+http://localhost:5678
+timeout of 6000ms exceeded
+AxiosError: timeout of 6000ms exceeded
+    at createTimeoutError (C:\Books\ai-agents-book\n8n\node_modules\axios\dist\node\axios.cjs:4308:14)
+    at RedirectableRequest.handleTimeout (C:\Books\ai-agents-book\n8n\node_modules\axios\dist\node\axios.cjs:4842:15)
+    at RedirectableRequest.emit (node:events:514:28)
+    at Timeout._onTimeout (C:\Books\ai-agents-book\n8n\node_modules\follow-redirects\index.js:233:12)
+    at listOnTimeout (node:internal/timers:685:17)
+    at processTimers (node:internal/timers:618:7)
+    at Axios.request (C:\Books\ai-agents-book\n8n\node_modules\axios\dist\node\axios.cjs:6308:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at requestWithResponseLimit (C:\Books\ai-agents-book\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:38:10)
+    at invokeAxios (C:\Books\ai-agents-book\n8n\node_modules\@n8n\backend-network\src\http\axios\invoke.ts:16:10)
+    at httpRequest (C:\Books\ai-agents-book\n8n\node_modules\@n8n\backend-network\src\http\axios\request.ts:222:5)
+    at Object.request (C:\Books\ai-agents-book\n8n\node_modules\@n8n\backend-network\src\http\outbound-http.ts:216:12)
+    at paginatedRequest (C:\Books\ai-agents-book\n8n\node_modules\n8n\src\utils\strapi-utils.ts:90:15)
+    at McpRegistryApiClient.fetchAllServers (C:\Books\ai-agents-book\n8n\node_modules\n8n\src\modules\mcp-registry\registry\mcp-registry-api.client.ts:33:19)
+    at McpRegistryService.refreshFromApi (C:\Books\ai-agents-book\n8n\node_modules\n8n\src\modules\mcp-registry\registry\mcp-registry.service.ts:117:21)
+    at McpRegistryRefreshTask.run (C:\Books\ai-agents-book\n8n\node_modules\n8n\src\modules\mcp-registry\mcp-registry-refresh.task.ts:32:3)
+
+Error fetching from Strapi API (https://api.n8n.io/api/mcp-servers): timeout of 6000ms exceeded
+A system task run failed

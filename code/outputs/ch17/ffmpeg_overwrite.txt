@@ -1,0 +1,11 @@
+ffmpeg 9.0.2 meeting an output file that already exists, November 20, 2026.
+
+1. With -nostdin, which is what ch17_render.py does by closing stdin:
+File 'out.mp4' already exists. Exiting.
+Error opening output file out.mp4.
+   exit code: 0
+
+2. With a console attached, which is what a person at a prompt sees:
+File 'out.mp4' already exists. Overwrite? [y/N] Not overwriting - exiting
+Error opening output file out.mp4.
+   exit code: 0

@@ -1,0 +1,27 @@
+Model calls go through http://127.0.0.1:11435/coordinator
+Question: Who scored Uzbekistan's first goal at a FIFA World Cup?
+Plan:
+  - Has Uzbekistan ever participated in a FIFA World Cup tournament?
+  - In which FIFA World Cup match did Uzbekistan score its first goal?
+  - Who was the player who scored Uzbekistan's first goal in a FIFA World Cup match?
+
+http://127.0.0.1:9997 answered 273 characters, 1803 characters of evidence
+   Uzbekistan has not participated in a FIFA World Cup tournament for senior men's teams. However, Uzbekistan co-hosted the 2027 FIFA U-20 World Cup with Azerbaijan, indicating its involvement in youth football events.   (Source: "2026 FIFA U-15 World Cup & Festival" passage)
+
+http://127.0.0.1:9996 answered 345 characters, 2915 characters of evidence
+   Uzbekistan has not scored a goal in any FIFA World Cup match because the nation has not participated in the tournament. Uzbekistan qualified for the 2024 FIFA Futsal World Cup, but this is a futsal competition, not the FIFA World Cup for association football. Therefore, there is no record of Uzbekis
+
+http://127.0.0.1:9995 answered 576 characters, 1078 characters of evidence
+   Abbosbek Fayzullaev scored Uzbekistan's first goal in a FIFA World Cup match, coming in the 60th minute of their opening game against Colombia on 17 June 2026 in Mexico City. This goal marked Uzbekistan's first-ever FIFA World Cup goal and made them the first Central Asian nation to qualify for the 
+
+Draft: Uzbekistan has not participated in a FIFA World Cup tournament. However, the findings state that Abbosbek Fayzullaev scored Uzbekistan's first goal in a FIFA World Cup match during their opening game against Colombia on 17 June 2026 in Mexico City. This goal marked Uzbekistan's first-ever FIFA World Cup goal and their debut in the tournament.
+  failed: Uzbekistan has not participated in a FIFA World Cup tournament.
+  repair: NOT FOUND
+  failed: However, the findings state that Abbosbek Fayzullaev scored Uzbekistan's first goal in a FIFA World Cup match during their opening game against Colombia on 17 June 2026 in Mexico City.
+  repair: The claim is accurate based on the source sentences. The source sentences state that on 17 June 2026, Abbosbek Fayzullaev scored Uzbekistan's first-ever FIFA World Cup goal in their opening match against Colombia in Mexico City. The claim only states what the source sentences say, without adding or altering information. Therefore, the claim is consistent with the source sentences.
+  failed: This goal marked Uzbekistan's first-ever FIFA World Cup goal and their debut in the tournament.
+  repair: This goal marked Uzbekistan's first-ever FIFA World Cup goal and their debut in the tournament.
+
+Team time: 226 s
+Answer: The claim is accurate based on the source sentences. The source sentences state that on 17 June 2026, Abbosbek Fayzullaev scored Uzbekistan's first-ever FIFA World Cup goal in their opening match against Colombia in Mexico City. The claim only states what the source sentences say, without adding or altering information. Therefore, the claim is consistent with the source sentences.
+Removed, not supported by the sources: Uzbekistan has not participated in a FIFA World Cup tournament. / This goal marked Uzbekistan's first-ever FIFA World Cup goal and their debut in the tournament.

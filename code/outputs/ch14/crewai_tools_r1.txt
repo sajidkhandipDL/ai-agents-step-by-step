@@ -1,0 +1,13 @@
+arm: tools
+repeat: 1
+question: Who scored Uzbekistan's first goal at a FIFA World Cup?
+model: ollama/qwen3:4b-instruct
+tools given: ['search_passages']
+searches the tool actually ran: []
+seconds: 1
+usage: total_tokens=1032 prompt_tokens=846 cached_prompt_tokens=220 completion_tokens=186 reasoning_tokens=0 cache_creation_tokens=0 successful_requests=4
+facts: []
+right: False
+
+answer:
+Uzbekistan has not participated in a FIFA World Cup yet, so no goal has been scored by the nation in the tournament. Therefore, there is no record of who scored Uzbekistan's first goal at a FIFA World Cup.

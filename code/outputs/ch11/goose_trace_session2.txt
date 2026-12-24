@@ -1,0 +1,17 @@
+Session: goose-demo2 hello script  (ollama, mode approve)
+You   Create a file named hello.py that prints Hello from goose, then run it with python and ...
+Call  write {"path": "hello.py", "content": "print(\"Hello from goos ...   [prompt: 1,632 tokens]
+Ask   approval for write
+Got   Created hello.py (1 lines)
+Call  shell {"command": "python hello.py"}   [prompt: 1,682 tokens]
+Ask   approval for shell
+Got   Hello from goose
+Model The file `hello.py` has been created and executed successfully. The output is: / ``` / ...
+You   Change hello.py so it also prints today's date, then run it again.
+Call  edit {"path": "hello.py", "before": "print(\"Hello from goose ...   [prompt: 1,833 tokens]
+Ask   approval for edit
+Got   Edited hello.py (1 lines -> 3 lines)
+Call  shell {"command": "python hello.py"}   [prompt: 1,925 tokens]
+Ask   approval for shell
+Got   Hello from goose / Today's date is: 2026-10-27
+Model The `hello.py` file has been updated to also print today's date. The output is now: /  ...

@@ -1,0 +1,2049 @@
+{
+ "calibration": null,
+ "runs": [
+  {
+   "roles": {
+    "solo": {
+     "calls": 24,
+     "prompt_tokens": 9455,
+     "output_tokens": 546,
+     "peak_prompt": 1437,
+     "model_seconds": 12.17
+    }
+   },
+   "kinds": {
+    "loop": {
+     "calls": 8,
+     "prompt_tokens": 5571,
+     "output_tokens": 402,
+     "peak_prompt": 1191,
+     "model_seconds": 9.66
+    },
+    "embed": {
+     "calls": 7,
+     "prompt_tokens": 2260,
+     "output_tokens": 0,
+     "peak_prompt": 1437,
+     "model_seconds": 0.5
+    },
+    "judge": {
+     "calls": 5,
+     "prompt_tokens": 899,
+     "output_tokens": 45,
+     "peak_prompt": 188,
+     "model_seconds": 0.99
+    },
+    "draft": {
+     "calls": 3,
+     "prompt_tokens": 617,
+     "output_tokens": 58,
+     "peak_prompt": 256,
+     "model_seconds": 0.62
+    },
+    "plan": {
+     "calls": 1,
+     "prompt_tokens": 108,
+     "output_tokens": 41,
+     "peak_prompt": 108,
+     "model_seconds": 0.39
+    }
+   },
+   "overlap_seconds": 0.0,
+   "calls": 24,
+   "prompt_tokens": 9455,
+   "output_tokens": 546,
+   "wall_seconds": 120.7,
+   "side": "solo",
+   "question": "qualify",
+   "repeat": 1,
+   "arm": "warm",
+   "wall_clock_seconds": 121.9,
+   "started_cold": {
+    "cold": false,
+    "held": [],
+    "waited": null
+   },
+   "memory": {
+    "samples": 81,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 5415,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "Uzbekistan first qualified for a FIFA World Cup in 2025, securing their place in the 2026 FIFA World Cup.\nRemoved, not supported by the sources: During that qualification campaign, their group opponents were North Korea, Japan, and the United Arab Emirates.",
+   "score": {
+    "question": "qualify",
+    "facts_wanted": 6,
+    "facts_found": [
+     "qualified in 2025",
+     "against the UAE"
+    ],
+    "facts_missing": [
+     "Group K",
+     "Portugal",
+     "Colombia",
+     "DR Congo"
+    ],
+    "contradictions": [],
+    "right": false,
+    "no_answer": false,
+    "coverage": {
+     "parts": 2,
+     "parts_addressed": [
+      "when it qualified"
+     ],
+     "parts_missing": [
+      "its group opponents"
+     ],
+     "admits_a_gap": false,
+     "gap_only_in_removed_line": false,
+     "silent_gap": true
+    }
+   },
+   "printout": "qualify_solo_r1_warm.txt",
+   "peak": 1437
+  },
+  {
+   "roles": {
+    "coordinator": {
+     "calls": 8,
+     "prompt_tokens": 1546,
+     "output_tokens": 486,
+     "peak_prompt": 701,
+     "model_seconds": 4.13
+    },
+    "researcher-1": {
+     "calls": 3,
+     "prompt_tokens": 2250,
+     "output_tokens": 147,
+     "peak_prompt": 1189,
+     "model_seconds": 2.09
+    }
+   },
+   "kinds": {
+    "plan": {
+     "calls": 1,
+     "prompt_tokens": 83,
+     "output_tokens": 400,
+     "peak_prompt": 83,
+     "model_seconds": 2.94
+    },
+    "loop": {
+     "calls": 3,
+     "prompt_tokens": 2250,
+     "output_tokens": 147,
+     "peak_prompt": 1189,
+     "model_seconds": 2.09
+    },
+    "draft": {
+     "calls": 2,
+     "prompt_tokens": 316,
+     "output_tokens": 68,
+     "peak_prompt": 159,
+     "model_seconds": 0.63
+    },
+    "embed": {
+     "calls": 3,
+     "prompt_tokens": 767,
+     "output_tokens": 0,
+     "peak_prompt": 701,
+     "model_seconds": 0.16
+    },
+    "judge": {
+     "calls": 2,
+     "prompt_tokens": 380,
+     "output_tokens": 18,
+     "peak_prompt": 224,
+     "model_seconds": 0.4
+    }
+   },
+   "overlap_seconds": 0.0,
+   "calls": 11,
+   "prompt_tokens": 3796,
+   "output_tokens": 633,
+   "wall_seconds": 48.2,
+   "side": "team",
+   "question": "qualify",
+   "repeat": 1,
+   "arm": "warm",
+   "wall_clock_seconds": 48.8,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 33,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 5980,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "Uzbekistan first qualified for the FIFA World Cup in 2026, after winning their third qualifying round with one match to spare following an away goalless draw with the United Arab Emirates.\nRemoved, not supported by the sources: Their group opponents in the 2026 qualification were the United Arab Emirates, Australia, Syria, and India.",
+   "score": {
+    "question": "qualify",
+    "facts_wanted": 6,
+    "facts_found": [
+     "against the UAE"
+    ],
+    "facts_missing": [
+     "qualified in 2025",
+     "Group K",
+     "Portugal",
+     "Colombia",
+     "DR Congo"
+    ],
+    "contradictions": [],
+    "right": false,
+    "no_answer": false,
+    "coverage": {
+     "parts": 2,
+     "parts_addressed": [
+      "when it qualified"
+     ],
+     "parts_missing": [
+      "its group opponents"
+     ],
+     "admits_a_gap": false,
+     "gap_only_in_removed_line": false,
+     "silent_gap": true
+    }
+   },
+   "printout": "qualify_team_r1_warm.txt",
+   "peak": 1189
+  },
+  {
+   "roles": {
+    "solo": {
+     "calls": 30,
+     "prompt_tokens": 12557,
+     "output_tokens": 851,
+     "peak_prompt": 1806,
+     "model_seconds": 10.91
+    }
+   },
+   "kinds": {
+    "loop": {
+     "calls": 11,
+     "prompt_tokens": 7610,
+     "output_tokens": 691,
+     "peak_prompt": 1191,
+     "model_seconds": 7.95
+    },
+    "embed": {
+     "calls": 8,
+     "prompt_tokens": 2678,
+     "output_tokens": 0,
+     "peak_prompt": 1806,
+     "model_seconds": 0.55
+    },
+    "judge": {
+     "calls": 6,
+     "prompt_tokens": 1106,
+     "output_tokens": 58,
+     "peak_prompt": 239,
+     "model_seconds": 1.25
+    },
+    "draft": {
+     "calls": 4,
+     "prompt_tokens": 988,
+     "output_tokens": 47,
+     "peak_prompt": 387,
+     "model_seconds": 0.65
+    },
+    "plan": {
+     "calls": 1,
+     "prompt_tokens": 175,
+     "output_tokens": 55,
+     "peak_prompt": 175,
+     "model_seconds": 0.52
+    }
+   },
+   "overlap_seconds": 0.0,
+   "calls": 30,
+   "prompt_tokens": 12557,
+   "output_tokens": 851,
+   "wall_seconds": 224.9,
+   "side": "solo",
+   "question": "qualify",
+   "repeat": 2,
+   "arm": "warm",
+   "wall_clock_seconds": 226.2,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 150,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 5117,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "Uzbekistan first qualified for the FIFA World Cup in 2026.\nRemoved, not supported by the sources: During their qualification campaign, their group opponents included North Korea, Japan, and the United Arab Emirates.",
+   "score": {
+    "question": "qualify",
+    "facts_wanted": 6,
+    "facts_found": [
+     "against the UAE"
+    ],
+    "facts_missing": [
+     "qualified in 2025",
+     "Group K",
+     "Portugal",
+     "Colombia",
+     "DR Congo"
+    ],
+    "contradictions": [],
+    "right": false,
+    "no_answer": false,
+    "coverage": {
+     "parts": 2,
+     "parts_addressed": [
+      "when it qualified"
+     ],
+     "parts_missing": [
+      "its group opponents"
+     ],
+     "admits_a_gap": false,
+     "gap_only_in_removed_line": false,
+     "silent_gap": true
+    }
+   },
+   "printout": "qualify_solo_r2_warm.txt",
+   "peak": 1806
+  },
+  {
+   "roles": {
+    "coordinator": {
+     "calls": 8,
+     "prompt_tokens": 1586,
+     "output_tokens": 470,
+     "peak_prompt": 701,
+     "model_seconds": 4.1
+    },
+    "researcher-1": {
+     "calls": 3,
+     "prompt_tokens": 2254,
+     "output_tokens": 198,
+     "peak_prompt": 1191,
+     "model_seconds": 1.65
+    }
+   },
+   "kinds": {
+    "plan": {
+     "calls": 1,
+     "prompt_tokens": 83,
+     "output_tokens": 400,
+     "peak_prompt": 83,
+     "model_seconds": 2.94
+    },
+    "loop": {
+     "calls": 3,
+     "prompt_tokens": 2254,
+     "output_tokens": 198,
+     "peak_prompt": 1191,
+     "model_seconds": 1.65
+    },
+    "draft": {
+     "calls": 2,
+     "prompt_tokens": 397,
+     "output_tokens": 49,
+     "peak_prompt": 208,
+     "model_seconds": 0.51
+    },
+    "embed": {
+     "calls": 3,
+     "prompt_tokens": 748,
+     "output_tokens": 0,
+     "peak_prompt": 701,
+     "model_seconds": 0.17
+    },
+    "judge": {
+     "calls": 2,
+     "prompt_tokens": 358,
+     "output_tokens": 21,
+     "peak_prompt": 188,
+     "model_seconds": 0.48
+    }
+   },
+   "overlap_seconds": 0.0,
+   "calls": 11,
+   "prompt_tokens": 3840,
+   "output_tokens": 668,
+   "wall_seconds": 8.9,
+   "side": "team",
+   "question": "qualify",
+   "repeat": 2,
+   "arm": "warm",
+   "wall_clock_seconds": 9.6,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 7,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 6435,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "Their group opponents during the qualification campaign included North Korea, Japan, and the United Arab Emirates.\nRemoved, not supported by the sources: Uzbekistan first qualified for a FIFA World Cup in 2026, after winning their group in the qualification stage.",
+   "score": {
+    "question": "qualify",
+    "facts_wanted": 6,
+    "facts_found": [
+     "against the UAE"
+    ],
+    "facts_missing": [
+     "qualified in 2025",
+     "Group K",
+     "Portugal",
+     "Colombia",
+     "DR Congo"
+    ],
+    "contradictions": [],
+    "right": false,
+    "no_answer": false,
+    "coverage": {
+     "parts": 2,
+     "parts_addressed": [
+      "when it qualified"
+     ],
+     "parts_missing": [
+      "its group opponents"
+     ],
+     "admits_a_gap": false,
+     "gap_only_in_removed_line": false,
+     "silent_gap": true
+    }
+   },
+   "printout": "qualify_team_r2_warm.txt",
+   "peak": 1191
+  },
+  {
+   "roles": {
+    "solo": {
+     "calls": 24,
+     "prompt_tokens": 10759,
+     "output_tokens": 760,
+     "peak_prompt": 1624,
+     "model_seconds": 10.83
+    }
+   },
+   "kinds": {
+    "loop": {
+     "calls": 9,
+     "prompt_tokens": 6481,
+     "output_tokens": 597,
+     "peak_prompt": 1189,
+     "model_seconds": 8.08
+    },
+    "embed": {
+     "calls": 6,
+     "prompt_tokens": 2456,
+     "output_tokens": 0,
+     "peak_prompt": 1624,
+     "model_seconds": 0.52
+    },
+    "judge": {
+     "calls": 4,
+     "prompt_tokens": 780,
+     "output_tokens": 44,
+     "peak_prompt": 224,
+     "model_seconds": 0.96
+    },
+    "draft": {
+     "calls": 4,
+     "prompt_tokens": 935,
+     "output_tokens": 73,
+     "peak_prompt": 376,
+     "model_seconds": 0.83
+    },
+    "plan": {
+     "calls": 1,
+     "prompt_tokens": 107,
+     "output_tokens": 46,
+     "peak_prompt": 107,
+     "model_seconds": 0.43
+    }
+   },
+   "overlap_seconds": 0.0,
+   "calls": 24,
+   "prompt_tokens": 10759,
+   "output_tokens": 760,
+   "wall_seconds": 174.1,
+   "side": "solo",
+   "question": "qualify",
+   "repeat": 3,
+   "arm": "warm",
+   "wall_clock_seconds": 175.5,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 116,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 4486,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "The sources found don't support an answer.\nRemoved, not supported by the sources: Uzbekistan first qualified for the FIFA World Cup in 2026, securing their spot after an away goalless draw with the United Arab Emirates. / Their group opponents in the 2026 FIFA World Cup qualification were the United Arab Emirates, though the provided information does not list other group opponents.",
+   "score": {
+    "question": "qualify",
+    "facts_wanted": 6,
+    "facts_found": [
+     "against the UAE"
+    ],
+    "facts_missing": [
+     "qualified in 2025",
+     "Group K",
+     "Portugal",
+     "Colombia",
+     "DR Congo"
+    ],
+    "contradictions": [],
+    "right": false,
+    "no_answer": true,
+    "coverage": {
+     "parts": 2,
+     "parts_addressed": [
+      "when it qualified"
+     ],
+     "parts_missing": [
+      "its group opponents"
+     ],
+     "admits_a_gap": true,
+     "gap_only_in_removed_line": false,
+     "silent_gap": false
+    }
+   },
+   "printout": "qualify_solo_r3_warm.txt",
+   "peak": 1624
+  },
+  {
+   "roles": {
+    "coordinator": {
+     "calls": 9,
+     "prompt_tokens": 1770,
+     "output_tokens": 487,
+     "peak_prompt": 701,
+     "model_seconds": 4.25
+    },
+    "researcher-1": {
+     "calls": 3,
+     "prompt_tokens": 2254,
+     "output_tokens": 213,
+     "peak_prompt": 1191,
+     "model_seconds": 1.76
+    }
+   },
+   "kinds": {
+    "plan": {
+     "calls": 1,
+     "prompt_tokens": 83,
+     "output_tokens": 400,
+     "peak_prompt": 83,
+     "model_seconds": 2.93
+    },
+    "loop": {
+     "calls": 3,
+     "prompt_tokens": 2254,
+     "output_tokens": 213,
+     "peak_prompt": 1191,
+     "model_seconds": 1.76
+    },
+    "draft": {
+     "calls": 3,
+     "prompt_tokens": 576,
+     "output_tokens": 64,
+     "peak_prompt": 223,
+     "model_seconds": 0.67
+    },
+    "embed": {
+     "calls": 3,
+     "prompt_tokens": 760,
+     "output_tokens": 0,
+     "peak_prompt": 701,
+     "model_seconds": 0.16
+    },
+    "judge": {
+     "calls": 2,
+     "prompt_tokens": 351,
+     "output_tokens": 23,
+     "peak_prompt": 201,
+     "model_seconds": 0.48
+    }
+   },
+   "overlap_seconds": 0.0,
+   "calls": 12,
+   "prompt_tokens": 4024,
+   "output_tokens": 700,
+   "wall_seconds": 9.4,
+   "side": "team",
+   "question": "qualify",
+   "repeat": 3,
+   "arm": "warm",
+   "wall_clock_seconds": 10.1,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 7,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 5994,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "The sources found don't support an answer.\nRemoved, not supported by the sources: Uzbekistan first qualified for a FIFA World Cup in 2026, securing their place by finishing second in a group that included the United Arab Emirates, with a draw against them. / Their group opponents during the 2026 qualification campaign were the United Arab Emirates.",
+   "score": {
+    "question": "qualify",
+    "facts_wanted": 6,
+    "facts_found": [
+     "against the UAE"
+    ],
+    "facts_missing": [
+     "qualified in 2025",
+     "Group K",
+     "Portugal",
+     "Colombia",
+     "DR Congo"
+    ],
+    "contradictions": [],
+    "right": false,
+    "no_answer": true,
+    "coverage": {
+     "parts": 2,
+     "parts_addressed": [
+      "when it qualified"
+     ],
+     "parts_missing": [
+      "its group opponents"
+     ],
+     "admits_a_gap": true,
+     "gap_only_in_removed_line": false,
+     "silent_gap": false
+    }
+   },
+   "printout": "qualify_team_r3_warm.txt",
+   "peak": 1191
+  },
+  {
+   "roles": {
+    "solo": {
+     "calls": 11,
+     "prompt_tokens": 3303,
+     "output_tokens": 276,
+     "peak_prompt": 843,
+     "model_seconds": 4.2
+    }
+   },
+   "kinds": {
+    "loop": {
+     "calls": 3,
+     "prompt_tokens": 1876,
+     "output_tokens": 141,
+     "peak_prompt": 843,
+     "model_seconds": 2.65
+    },
+    "embed": {
+     "calls": 4,
+     "prompt_tokens": 488,
+     "output_tokens": 0,
+     "peak_prompt": 302,
+     "model_seconds": 0.1
+    },
+    "judge": {
+     "calls": 3,
+     "prompt_tokens": 728,
+     "output_tokens": 26,
+     "peak_prompt": 289,
+     "model_seconds": 0.6
+    },
+    "draft": {
+     "calls": 1,
+     "prompt_tokens": 211,
+     "output_tokens": 109,
+     "peak_prompt": 211,
+     "model_seconds": 0.85
+    }
+   },
+   "overlap_seconds": 0.0,
+   "calls": 11,
+   "prompt_tokens": 3303,
+   "output_tokens": 276,
+   "wall_seconds": 86.6,
+   "side": "solo",
+   "question": "firstgoal",
+   "repeat": 1,
+   "arm": "warm",
+   "wall_clock_seconds": 87.8,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 58,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 4731,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "Abbosbek Fayzullaev scored Uzbekistan's first goal at the FIFA World Cup on 17 June 2026, in the 60th minute of their opening match against Colombia in Mexico City. This goal marked Uzbekistan's first-ever FIFA World Cup goal. Uzbekistan became the first country from Central Asia to take part in the FIFA World Cup. This makes Uzbekistan the first Central Asian nation, as well as the third former Soviet republic after Russia and Ukraine, to qualify for the World Cup. On 17 June 2026, Abbosbek Fayzullaev scored Uzbekistan's first-ever FIFA World Cup goal, coming in the 60th minute of their opening match against Colombia in Mexico City.",
+   "score": {
+    "question": "firstgoal",
+    "facts_wanted": 3,
+    "facts_found": [
+     "Fayzullaev",
+     "against Colombia",
+     "on June 17, 2026"
+    ],
+    "facts_missing": [],
+    "contradictions": [],
+    "right": true,
+    "no_answer": false,
+    "coverage": {
+     "parts": 1,
+     "parts_addressed": [
+      "who scored it"
+     ],
+     "parts_missing": [],
+     "admits_a_gap": false,
+     "gap_only_in_removed_line": false,
+     "silent_gap": false
+    }
+   },
+   "printout": "firstgoal_solo_r1_warm.txt",
+   "peak": 843
+  },
+  {
+   "roles": {
+    "coordinator": {
+     "calls": 8,
+     "prompt_tokens": 1030,
+     "output_tokens": 157,
+     "peak_prompt": 261,
+     "model_seconds": 1.73
+    },
+    "researcher-1": {
+     "calls": 2,
+     "prompt_tokens": 1234,
+     "output_tokens": 68,
+     "peak_prompt": 750,
+     "model_seconds": 1.45
+    }
+   },
+   "kinds": {
+    "plan": {
+     "calls": 1,
+     "prompt_tokens": 77,
+     "output_tokens": 95,
+     "peak_prompt": 77,
+     "model_seconds": 0.82
+    },
+    "loop": {
+     "calls": 2,
+     "prompt_tokens": 1234,
+     "output_tokens": 68,
+     "peak_prompt": 750,
+     "model_seconds": 1.45
+    },
+    "draft": {
+     "calls": 2,
+     "prompt_tokens": 300,
+     "output_tokens": 41,
+     "peak_prompt": 178,
+     "model_seconds": 0.42
+    },
+    "embed": {
+     "calls": 3,
+     "prompt_tokens": 300,
+     "output_tokens": 0,
+     "peak_prompt": 261,
+     "model_seconds": 0.08
+    },
+    "judge": {
+     "calls": 2,
+     "prompt_tokens": 353,
+     "output_tokens": 21,
+     "peak_prompt": 177,
+     "model_seconds": 0.42
+    }
+   },
+   "overlap_seconds": 0.0,
+   "calls": 10,
+   "prompt_tokens": 2264,
+   "output_tokens": 225,
+   "wall_seconds": 38.8,
+   "side": "team",
+   "question": "firstgoal",
+   "repeat": 1,
+   "arm": "warm",
+   "wall_clock_seconds": 39.5,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 27,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 5303,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "The findings do not specify who scored Uzbekistan's first goal at a FIFA World Cup.\nRemoved, not supported by the sources: They only state that Uzbekistan first participated in the 1966 FIFA World Cup.",
+   "score": {
+    "question": "firstgoal",
+    "facts_wanted": 3,
+    "facts_found": [],
+    "facts_missing": [
+     "Fayzullaev",
+     "against Colombia",
+     "on June 17, 2026"
+    ],
+    "contradictions": [],
+    "right": false,
+    "no_answer": false,
+    "coverage": {
+     "parts": 1,
+     "parts_addressed": [],
+     "parts_missing": [
+      "who scored it"
+     ],
+     "admits_a_gap": true,
+     "gap_only_in_removed_line": false,
+     "silent_gap": false
+    }
+   },
+   "printout": "firstgoal_team_r1_warm.txt",
+   "peak": 750
+  },
+  {
+   "roles": {
+    "solo": {
+     "calls": 14,
+     "prompt_tokens": 3971,
+     "output_tokens": 420,
+     "peak_prompt": 844,
+     "model_seconds": 4.82
+    }
+   },
+   "kinds": {
+    "loop": {
+     "calls": 3,
+     "prompt_tokens": 1878,
+     "output_tokens": 142,
+     "peak_prompt": 844,
+     "model_seconds": 2.03
+    },
+    "embed": {
+     "calls": 5,
+     "prompt_tokens": 615,
+     "output_tokens": 0,
+     "peak_prompt": 302,
+     "model_seconds": 0.12
+    },
+    "judge": {
+     "calls": 4,
+     "prompt_tokens": 1037,
+     "output_tokens": 42,
+     "peak_prompt": 309,
+     "model_seconds": 0.91
+    },
+    "draft": {
+     "calls": 2,
+     "prompt_tokens": 441,
+     "output_tokens": 236,
+     "peak_prompt": 230,
+     "model_seconds": 1.78
+    }
+   },
+   "overlap_seconds": 0.0,
+   "calls": 14,
+   "prompt_tokens": 3971,
+   "output_tokens": 420,
+   "wall_seconds": 67.0,
+   "side": "solo",
+   "question": "firstgoal",
+   "repeat": 2,
+   "arm": "warm",
+   "wall_clock_seconds": 68.3,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 46,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 5242,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "The claim is accurate based on the source sentences. The source states: \"On 17 June 2026, Abbosbek Fayzullaev scored Uzbekistan's first-ever FIFA World Cup goal, coming in the 60th minute of their opening match against Colombia in Mexico City.\" This directly supports the claim that Abbosbek Fayzullaev scored Uzbekistan's first goal at the FIFA World Cup on 17 June 2026, in the 60th minute of their opening match against Colombia in Mexico City. \n\nTherefore, the claim is supported by the source sentences. This goal marked Uzbekistan's first-ever FIFA World Cup goal. Uzbekistan became the first country from Central Asia to take part in the FIFA World Cup. This makes Uzbekistan the first Central Asian nation, as well as the third former Soviet republic after Russia and Ukraine, to qualify for the World Cup. On 17 June 2026, Abbosbek Fayzullaev scored Uzbekistan's first-ever FIFA World Cup goal, coming in the 60th minute of their opening match against Colombia in Mexico City.",
+   "score": {
+    "question": "firstgoal",
+    "facts_wanted": 3,
+    "facts_found": [
+     "Fayzullaev",
+     "against Colombia",
+     "on June 17, 2026"
+    ],
+    "facts_missing": [],
+    "contradictions": [],
+    "right": true,
+    "no_answer": false,
+    "coverage": {
+     "parts": 1,
+     "parts_addressed": [
+      "who scored it"
+     ],
+     "parts_missing": [],
+     "admits_a_gap": false,
+     "gap_only_in_removed_line": false,
+     "silent_gap": false
+    }
+   },
+   "printout": "firstgoal_solo_r2_warm.txt",
+   "peak": 844
+  },
+  {
+   "roles": {
+    "coordinator": {
+     "calls": 8,
+     "prompt_tokens": 1030,
+     "output_tokens": 157,
+     "peak_prompt": 261,
+     "model_seconds": 1.74
+    },
+    "researcher-1": {
+     "calls": 2,
+     "prompt_tokens": 1234,
+     "output_tokens": 68,
+     "peak_prompt": 750,
+     "model_seconds": 1.4
+    }
+   },
+   "kinds": {
+    "plan": {
+     "calls": 1,
+     "prompt_tokens": 77,
+     "output_tokens": 95,
+     "peak_prompt": 77,
+     "model_seconds": 0.85
+    },
+    "loop": {
+     "calls": 2,
+     "prompt_tokens": 1234,
+     "output_tokens": 68,
+     "peak_prompt": 750,
+     "model_seconds": 1.4
+    },
+    "draft": {
+     "calls": 2,
+     "prompt_tokens": 300,
+     "output_tokens": 41,
+     "peak_prompt": 178,
+     "model_seconds": 0.4
+    },
+    "embed": {
+     "calls": 3,
+     "prompt_tokens": 300,
+     "output_tokens": 0,
+     "peak_prompt": 261,
+     "model_seconds": 0.08
+    },
+    "judge": {
+     "calls": 2,
+     "prompt_tokens": 353,
+     "output_tokens": 21,
+     "peak_prompt": 177,
+     "model_seconds": 0.42
+    }
+   },
+   "overlap_seconds": 0.0,
+   "calls": 10,
+   "prompt_tokens": 2264,
+   "output_tokens": 225,
+   "wall_seconds": 17.4,
+   "side": "team",
+   "question": "firstgoal",
+   "repeat": 2,
+   "arm": "warm",
+   "wall_clock_seconds": 18.0,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 12,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 5741,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "The findings do not specify who scored Uzbekistan's first goal at a FIFA World Cup.\nRemoved, not supported by the sources: They only state that Uzbekistan first participated in the 1966 FIFA World Cup.",
+   "score": {
+    "question": "firstgoal",
+    "facts_wanted": 3,
+    "facts_found": [],
+    "facts_missing": [
+     "Fayzullaev",
+     "against Colombia",
+     "on June 17, 2026"
+    ],
+    "contradictions": [],
+    "right": false,
+    "no_answer": false,
+    "coverage": {
+     "parts": 1,
+     "parts_addressed": [],
+     "parts_missing": [
+      "who scored it"
+     ],
+     "admits_a_gap": true,
+     "gap_only_in_removed_line": false,
+     "silent_gap": false
+    }
+   },
+   "printout": "firstgoal_team_r2_warm.txt",
+   "peak": 750
+  },
+  {
+   "roles": {
+    "solo": {
+     "calls": 14,
+     "prompt_tokens": 3971,
+     "output_tokens": 420,
+     "peak_prompt": 844,
+     "model_seconds": 5.24
+    }
+   },
+   "kinds": {
+    "loop": {
+     "calls": 3,
+     "prompt_tokens": 1878,
+     "output_tokens": 142,
+     "peak_prompt": 844,
+     "model_seconds": 2.46
+    },
+    "embed": {
+     "calls": 5,
+     "prompt_tokens": 615,
+     "output_tokens": 0,
+     "peak_prompt": 302,
+     "model_seconds": 0.12
+    },
+    "judge": {
+     "calls": 4,
+     "prompt_tokens": 1037,
+     "output_tokens": 42,
+     "peak_prompt": 309,
+     "model_seconds": 0.89
+    },
+    "draft": {
+     "calls": 2,
+     "prompt_tokens": 441,
+     "output_tokens": 236,
+     "peak_prompt": 230,
+     "model_seconds": 1.79
+    }
+   },
+   "overlap_seconds": 0.0,
+   "calls": 14,
+   "prompt_tokens": 3971,
+   "output_tokens": 420,
+   "wall_seconds": 132.5,
+   "side": "solo",
+   "question": "firstgoal",
+   "repeat": 3,
+   "arm": "warm",
+   "wall_clock_seconds": 133.8,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 89,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 5406,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "The claim is accurate based on the source sentences. The source states: \"On 17 June 2026, Abbosbek Fayzullaev scored Uzbekistan's first-ever FIFA World Cup goal, coming in the 60th minute of their opening match against Colombia in Mexico City.\" This directly supports the claim that Abbosbek Fayzullaev scored Uzbekistan's first goal at the FIFA World Cup on 17 June 2026, in the 60th minute of their opening match against Colombia in Mexico City. \n\nTherefore, the claim is supported by the source sentences. This goal marked Uzbekistan's first-ever FIFA World Cup goal. Uzbekistan became the first country from Central Asia to take part in the FIFA World Cup. This makes Uzbekistan the first Central Asian nation, as well as the third former Soviet republic after Russia and Ukraine, to qualify for the World Cup. On 17 June 2026, Abbosbek Fayzullaev scored Uzbekistan's first-ever FIFA World Cup goal, coming in the 60th minute of their opening match against Colombia in Mexico City.",
+   "score": {
+    "question": "firstgoal",
+    "facts_wanted": 3,
+    "facts_found": [
+     "Fayzullaev",
+     "against Colombia",
+     "on June 17, 2026"
+    ],
+    "facts_missing": [],
+    "contradictions": [],
+    "right": true,
+    "no_answer": false,
+    "coverage": {
+     "parts": 1,
+     "parts_addressed": [
+      "who scored it"
+     ],
+     "parts_missing": [],
+     "admits_a_gap": false,
+     "gap_only_in_removed_line": false,
+     "silent_gap": false
+    }
+   },
+   "printout": "firstgoal_solo_r3_warm.txt",
+   "peak": 844
+  },
+  {
+   "roles": {
+    "coordinator": {
+     "calls": 8,
+     "prompt_tokens": 1030,
+     "output_tokens": 157,
+     "peak_prompt": 261,
+     "model_seconds": 1.66
+    },
+    "researcher-1": {
+     "calls": 2,
+     "prompt_tokens": 1234,
+     "output_tokens": 68,
+     "peak_prompt": 750,
+     "model_seconds": 0.62
+    }
+   },
+   "kinds": {
+    "plan": {
+     "calls": 1,
+     "prompt_tokens": 77,
+     "output_tokens": 95,
+     "peak_prompt": 77,
+     "model_seconds": 0.82
+    },
+    "loop": {
+     "calls": 2,
+     "prompt_tokens": 1234,
+     "output_tokens": 68,
+     "peak_prompt": 750,
+     "model_seconds": 0.62
+    },
+    "draft": {
+     "calls": 2,
+     "prompt_tokens": 300,
+     "output_tokens": 41,
+     "peak_prompt": 178,
+     "model_seconds": 0.4
+    },
+    "embed": {
+     "calls": 3,
+     "prompt_tokens": 300,
+     "output_tokens": 0,
+     "peak_prompt": 261,
+     "model_seconds": 0.08
+    },
+    "judge": {
+     "calls": 2,
+     "prompt_tokens": 353,
+     "output_tokens": 21,
+     "peak_prompt": 177,
+     "model_seconds": 0.37
+    }
+   },
+   "overlap_seconds": 0.0,
+   "calls": 10,
+   "prompt_tokens": 2264,
+   "output_tokens": 225,
+   "wall_seconds": 5.4,
+   "side": "team",
+   "question": "firstgoal",
+   "repeat": 3,
+   "arm": "warm",
+   "wall_clock_seconds": 6.0,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 4,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 6244,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "The findings do not specify who scored Uzbekistan's first goal at a FIFA World Cup.\nRemoved, not supported by the sources: They only state that Uzbekistan first participated in the 1966 FIFA World Cup.",
+   "score": {
+    "question": "firstgoal",
+    "facts_wanted": 3,
+    "facts_found": [],
+    "facts_missing": [
+     "Fayzullaev",
+     "against Colombia",
+     "on June 17, 2026"
+    ],
+    "contradictions": [],
+    "right": false,
+    "no_answer": false,
+    "coverage": {
+     "parts": 1,
+     "parts_addressed": [],
+     "parts_missing": [
+      "who scored it"
+     ],
+     "admits_a_gap": true,
+     "gap_only_in_removed_line": false,
+     "silent_gap": false
+    }
+   },
+   "printout": "firstgoal_team_r3_warm.txt",
+   "peak": 750
+  },
+  {
+   "roles": {
+    "solo": {
+     "calls": 19,
+     "prompt_tokens": 7926,
+     "output_tokens": 530,
+     "peak_prompt": 1209,
+     "model_seconds": 6.61
+    }
+   },
+   "kinds": {
+    "loop": {
+     "calls": 6,
+     "prompt_tokens": 4556,
+     "output_tokens": 427,
+     "peak_prompt": 1209,
+     "model_seconds": 4.69
+    },
+    "embed": {
+     "calls": 6,
+     "prompt_tokens": 1849,
+     "output_tokens": 0,
+     "peak_prompt": 1192,
+     "model_seconds": 0.36
+    },
+    "judge": {
+     "calls": 4,
+     "prompt_tokens": 914,
+     "output_tokens": 32,
+     "peak_prompt": 266,
+     "model_seconds": 0.77
+    },
+    "draft": {
+     "calls": 2,
+     "prompt_tokens": 488,
+     "output_tokens": 49,
+     "peak_prompt": 267,
+     "model_seconds": 0.52
+    },
+    "plan": {
+     "calls": 1,
+     "prompt_tokens": 119,
+     "output_tokens": 22,
+     "peak_prompt": 119,
+     "model_seconds": 0.27
+    }
+   },
+   "overlap_seconds": 0.0,
+   "calls": 19,
+   "prompt_tokens": 7926,
+   "output_tokens": 530,
+   "wall_seconds": 102.6,
+   "side": "solo",
+   "question": "twopart",
+   "repeat": 1,
+   "arm": "warm",
+   "wall_clock_seconds": 103.9,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 69,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 4563,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "Spain won the 2026 FIFA World Cup, defeating Argentina in the final on July 19, 2026. The findings do not specify who scored Uzbekistan's first goal in the tournament.",
+   "score": {
+    "question": "twopart",
+    "facts_wanted": 4,
+    "facts_found": [
+     "Spain won",
+     "beat Argentina",
+     "the final on July 19, 2026"
+    ],
+    "facts_missing": [
+     "Fayzullaev"
+    ],
+    "contradictions": [],
+    "right": false,
+    "no_answer": false,
+    "coverage": {
+     "parts": 2,
+     "parts_addressed": [
+      "who won the 2026 World Cup"
+     ],
+     "parts_missing": [
+      "who scored Uzbekistan's first goal"
+     ],
+     "admits_a_gap": true,
+     "gap_only_in_removed_line": false,
+     "silent_gap": false
+    }
+   },
+   "printout": "twopart_solo_r1_warm.txt",
+   "peak": 1209
+  },
+  {
+   "roles": {
+    "coordinator": {
+     "calls": 7,
+     "prompt_tokens": 1260,
+     "output_tokens": 96,
+     "peak_prompt": 544,
+     "model_seconds": 1.34
+    },
+    "researcher-2": {
+     "calls": 6,
+     "prompt_tokens": 4380,
+     "output_tokens": 414,
+     "peak_prompt": 970,
+     "model_seconds": 3.81
+    },
+    "researcher-1": {
+     "calls": 3,
+     "prompt_tokens": 2135,
+     "output_tokens": 145,
+     "peak_prompt": 1078,
+     "model_seconds": 2.4
+    }
+   },
+   "kinds": {
+    "plan": {
+     "calls": 1,
+     "prompt_tokens": 88,
+     "output_tokens": 45,
+     "peak_prompt": 88,
+     "model_seconds": 0.42
+    },
+    "loop": {
+     "calls": 9,
+     "prompt_tokens": 6515,
+     "output_tokens": 559,
+     "peak_prompt": 1078,
+     "model_seconds": 6.21
+    },
+    "draft": {
+     "calls": 1,
+     "prompt_tokens": 177,
+     "output_tokens": 35,
+     "peak_prompt": 177,
+     "model_seconds": 0.44
+    },
+    "embed": {
+     "calls": 3,
+     "prompt_tokens": 580,
+     "output_tokens": 0,
+     "peak_prompt": 544,
+     "model_seconds": 0.12
+    },
+    "judge": {
+     "calls": 2,
+     "prompt_tokens": 415,
+     "output_tokens": 16,
+     "peak_prompt": 214,
+     "model_seconds": 0.36
+    }
+   },
+   "overlap_seconds": 1.673,
+   "calls": 16,
+   "prompt_tokens": 7775,
+   "output_tokens": 655,
+   "wall_seconds": 27.1,
+   "side": "team",
+   "question": "twopart",
+   "repeat": 1,
+   "arm": "warm",
+   "wall_clock_seconds": 27.8,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 19,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 6272,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "Spain won the 2026 FIFA World Cup, defeating Argentina in the final. The findings do not specify who scored Uzbekistan's first goal in the tournament.",
+   "score": {
+    "question": "twopart",
+    "facts_wanted": 4,
+    "facts_found": [
+     "Spain won",
+     "beat Argentina"
+    ],
+    "facts_missing": [
+     "the final on July 19, 2026",
+     "Fayzullaev"
+    ],
+    "contradictions": [],
+    "right": false,
+    "no_answer": false,
+    "coverage": {
+     "parts": 2,
+     "parts_addressed": [
+      "who won the 2026 World Cup"
+     ],
+     "parts_missing": [
+      "who scored Uzbekistan's first goal"
+     ],
+     "admits_a_gap": true,
+     "gap_only_in_removed_line": false,
+     "silent_gap": false
+    }
+   },
+   "printout": "twopart_team_r1_warm.txt",
+   "peak": 1078
+  },
+  {
+   "roles": {
+    "solo": {
+     "calls": 34,
+     "prompt_tokens": 16890,
+     "output_tokens": 1548,
+     "peak_prompt": 1124,
+     "model_seconds": 14.97
+    }
+   },
+   "kinds": {
+    "loop": {
+     "calls": 18,
+     "prompt_tokens": 13123,
+     "output_tokens": 1250,
+     "peak_prompt": 1124,
+     "model_seconds": 11.53
+    },
+    "embed": {
+     "calls": 7,
+     "prompt_tokens": 1606,
+     "output_tokens": 0,
+     "peak_prompt": 818,
+     "model_seconds": 0.31
+    },
+    "judge": {
+     "calls": 5,
+     "prompt_tokens": 1232,
+     "output_tokens": 47,
+     "peak_prompt": 296,
+     "model_seconds": 1.05
+    },
+    "draft": {
+     "calls": 3,
+     "prompt_tokens": 810,
+     "output_tokens": 180,
+     "peak_prompt": 326,
+     "model_seconds": 1.48
+    },
+    "plan": {
+     "calls": 1,
+     "prompt_tokens": 119,
+     "output_tokens": 71,
+     "peak_prompt": 119,
+     "model_seconds": 0.6
+    }
+   },
+   "overlap_seconds": 0.0,
+   "calls": 34,
+   "prompt_tokens": 16890,
+   "output_tokens": 1548,
+   "wall_seconds": 116.8,
+   "side": "solo",
+   "question": "twopart",
+   "repeat": 2,
+   "arm": "warm",
+   "wall_clock_seconds": 118.1,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 79,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 4125,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "Spain won the 2026 FIFA World Cup, defeating Argentina in the final on July 19, 2026. The claim is accurate based on the source sentences. The source states: \"On 17 June 2026, Abbosbek Fayzullaev scored Uzbekistan's first-ever FIFA World Cup goal, coming in the 60th minute of their opening match against Colombia in Mexico City.\" This directly supports the claim that Abbosbek Fayzullaev scored Uzbekistan's first goal in the tournament during their opening match against Colombia on 17 June 2026. \n\nTherefore, the claim is supported by the source sentences.",
+   "score": {
+    "question": "twopart",
+    "facts_wanted": 4,
+    "facts_found": [
+     "Spain won",
+     "beat Argentina",
+     "the final on July 19, 2026",
+     "Fayzullaev"
+    ],
+    "facts_missing": [],
+    "contradictions": [],
+    "right": true,
+    "no_answer": false,
+    "coverage": {
+     "parts": 2,
+     "parts_addressed": [
+      "who won the 2026 World Cup",
+      "who scored Uzbekistan's first goal"
+     ],
+     "parts_missing": [],
+     "admits_a_gap": false,
+     "gap_only_in_removed_line": false,
+     "silent_gap": false
+    }
+   },
+   "printout": "twopart_solo_r2_warm.txt",
+   "peak": 1124
+  },
+  {
+   "roles": {
+    "coordinator": {
+     "calls": 7,
+     "prompt_tokens": 1260,
+     "output_tokens": 96,
+     "peak_prompt": 544,
+     "model_seconds": 1.19
+    },
+    "researcher-2": {
+     "calls": 6,
+     "prompt_tokens": 4380,
+     "output_tokens": 414,
+     "peak_prompt": 970,
+     "model_seconds": 3.85
+    },
+    "researcher-1": {
+     "calls": 3,
+     "prompt_tokens": 2135,
+     "output_tokens": 145,
+     "peak_prompt": 1078,
+     "model_seconds": 2.35
+    }
+   },
+   "kinds": {
+    "plan": {
+     "calls": 1,
+     "prompt_tokens": 88,
+     "output_tokens": 45,
+     "peak_prompt": 88,
+     "model_seconds": 0.42
+    },
+    "loop": {
+     "calls": 9,
+     "prompt_tokens": 6515,
+     "output_tokens": 559,
+     "peak_prompt": 1078,
+     "model_seconds": 6.19
+    },
+    "draft": {
+     "calls": 1,
+     "prompt_tokens": 177,
+     "output_tokens": 35,
+     "peak_prompt": 177,
+     "model_seconds": 0.33
+    },
+    "embed": {
+     "calls": 3,
+     "prompt_tokens": 580,
+     "output_tokens": 0,
+     "peak_prompt": 544,
+     "model_seconds": 0.12
+    },
+    "judge": {
+     "calls": 2,
+     "prompt_tokens": 415,
+     "output_tokens": 16,
+     "peak_prompt": 214,
+     "model_seconds": 0.32
+    }
+   },
+   "overlap_seconds": 1.74,
+   "calls": 16,
+   "prompt_tokens": 7775,
+   "output_tokens": 655,
+   "wall_seconds": 9.6,
+   "side": "team",
+   "question": "twopart",
+   "repeat": 2,
+   "arm": "warm",
+   "wall_clock_seconds": 10.3,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 7,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 5104,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "Spain won the 2026 FIFA World Cup, defeating Argentina in the final. The findings do not specify who scored Uzbekistan's first goal in the tournament.",
+   "score": {
+    "question": "twopart",
+    "facts_wanted": 4,
+    "facts_found": [
+     "Spain won",
+     "beat Argentina"
+    ],
+    "facts_missing": [
+     "the final on July 19, 2026",
+     "Fayzullaev"
+    ],
+    "contradictions": [],
+    "right": false,
+    "no_answer": false,
+    "coverage": {
+     "parts": 2,
+     "parts_addressed": [
+      "who won the 2026 World Cup"
+     ],
+     "parts_missing": [
+      "who scored Uzbekistan's first goal"
+     ],
+     "admits_a_gap": true,
+     "gap_only_in_removed_line": false,
+     "silent_gap": false
+    }
+   },
+   "printout": "twopart_team_r2_warm.txt",
+   "peak": 1078
+  },
+  {
+   "roles": {
+    "solo": {
+     "calls": 29,
+     "prompt_tokens": 15408,
+     "output_tokens": 1366,
+     "peak_prompt": 1621,
+     "model_seconds": 14.38
+    }
+   },
+   "kinds": {
+    "loop": {
+     "calls": 15,
+     "prompt_tokens": 11337,
+     "output_tokens": 1220,
+     "peak_prompt": 1318,
+     "model_seconds": 11.99
+    },
+    "embed": {
+     "calls": 6,
+     "prompt_tokens": 2267,
+     "output_tokens": 0,
+     "peak_prompt": 1621,
+     "model_seconds": 0.43
+    },
+    "judge": {
+     "calls": 4,
+     "prompt_tokens": 828,
+     "output_tokens": 39,
+     "peak_prompt": 254,
+     "model_seconds": 0.85
+    },
+    "draft": {
+     "calls": 3,
+     "prompt_tokens": 846,
+     "output_tokens": 45,
+     "peak_prompt": 410,
+     "model_seconds": 0.58
+    },
+    "plan": {
+     "calls": 1,
+     "prompt_tokens": 130,
+     "output_tokens": 62,
+     "peak_prompt": 130,
+     "model_seconds": 0.54
+    }
+   },
+   "overlap_seconds": 0.0,
+   "calls": 29,
+   "prompt_tokens": 15408,
+   "output_tokens": 1366,
+   "wall_seconds": 97.0,
+   "side": "solo",
+   "question": "twopart",
+   "repeat": 3,
+   "arm": "warm",
+   "wall_clock_seconds": 98.2,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 65,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 3564,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "The findings do not specify who scored the first goal for Spain in that match.\nRemoved, not supported by the sources: Spain won the 2026 FIFA World Cup, defeating Argentina 3\u20132 in the final.",
+   "score": {
+    "question": "twopart",
+    "facts_wanted": 4,
+    "facts_found": [
+     "Spain won",
+     "beat Argentina"
+    ],
+    "facts_missing": [
+     "the final on July 19, 2026",
+     "Fayzullaev"
+    ],
+    "contradictions": [],
+    "right": false,
+    "no_answer": false,
+    "coverage": {
+     "parts": 2,
+     "parts_addressed": [
+      "who won the 2026 World Cup"
+     ],
+     "parts_missing": [
+      "who scored Uzbekistan's first goal"
+     ],
+     "admits_a_gap": true,
+     "gap_only_in_removed_line": false,
+     "silent_gap": false
+    }
+   },
+   "printout": "twopart_solo_r3_warm.txt",
+   "peak": 1621
+  },
+  {
+   "roles": {
+    "coordinator": {
+     "calls": 7,
+     "prompt_tokens": 1260,
+     "output_tokens": 96,
+     "peak_prompt": 544,
+     "model_seconds": 1.27
+    },
+    "researcher-2": {
+     "calls": 6,
+     "prompt_tokens": 4380,
+     "output_tokens": 414,
+     "peak_prompt": 970,
+     "model_seconds": 3.87
+    },
+    "researcher-1": {
+     "calls": 3,
+     "prompt_tokens": 2135,
+     "output_tokens": 145,
+     "peak_prompt": 1078,
+     "model_seconds": 2.33
+    }
+   },
+   "kinds": {
+    "plan": {
+     "calls": 1,
+     "prompt_tokens": 88,
+     "output_tokens": 45,
+     "peak_prompt": 88,
+     "model_seconds": 0.43
+    },
+    "loop": {
+     "calls": 9,
+     "prompt_tokens": 6515,
+     "output_tokens": 559,
+     "peak_prompt": 1078,
+     "model_seconds": 6.2
+    },
+    "draft": {
+     "calls": 1,
+     "prompt_tokens": 177,
+     "output_tokens": 35,
+     "peak_prompt": 177,
+     "model_seconds": 0.34
+    },
+    "embed": {
+     "calls": 3,
+     "prompt_tokens": 580,
+     "output_tokens": 0,
+     "peak_prompt": 544,
+     "model_seconds": 0.13
+    },
+    "judge": {
+     "calls": 2,
+     "prompt_tokens": 415,
+     "output_tokens": 16,
+     "peak_prompt": 214,
+     "model_seconds": 0.36
+    }
+   },
+   "overlap_seconds": 1.763,
+   "calls": 16,
+   "prompt_tokens": 7775,
+   "output_tokens": 655,
+   "wall_seconds": 6.8,
+   "side": "team",
+   "question": "twopart",
+   "repeat": 3,
+   "arm": "warm",
+   "wall_clock_seconds": 7.5,
+   "started_cold": {
+    "cold": false,
+    "held": [
+     "qwen3:4b-instruct",
+     "qwen3-embedding:0.6b"
+    ],
+    "waited": null
+   },
+   "memory": {
+    "samples": 5,
+    "peak_size_mib": 4205,
+    "peak_vram_mib": 4205,
+    "least_free_physical_mib": 6577,
+    "most_models_resident": 2,
+    "both_models_resident_at_once": true
+   },
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "unset",
+    "OLLAMA_MAX_LOADED_MODELS": "unset",
+    "OLLAMA_MAX_QUEUE": "unset",
+    "OLLAMA_CONTEXT_LENGTH": "unset"
+   },
+   "exit": 0,
+   "answer": "Spain won the 2026 FIFA World Cup, defeating Argentina in the final. The findings do not specify who scored Uzbekistan's first goal in the tournament.",
+   "score": {
+    "question": "twopart",
+    "facts_wanted": 4,
+    "facts_found": [
+     "Spain won",
+     "beat Argentina"
+    ],
+    "facts_missing": [
+     "the final on July 19, 2026",
+     "Fayzullaev"
+    ],
+    "contradictions": [],
+    "right": false,
+    "no_answer": false,
+    "coverage": {
+     "parts": 2,
+     "parts_addressed": [
+      "who won the 2026 World Cup"
+     ],
+     "parts_missing": [
+      "who scored Uzbekistan's first goal"
+     ],
+     "admits_a_gap": true,
+     "gap_only_in_removed_line": false,
+     "silent_gap": false
+    }
+   },
+   "printout": "twopart_team_r3_warm.txt",
+   "peak": 1078
+  }
+ ]
+}

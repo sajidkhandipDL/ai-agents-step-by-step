@@ -1,0 +1,16 @@
+[
+ {
+  "tag": "qwen3:14b-q4_K_M",
+  "attempt": 1,
+  "exit": 0,
+  "seconds": 901.0,
+  "bytes_gained": -177,
+  "mib_per_second": -0.0,
+  "complete": true,
+  "tail": [
+   "verifying sha256 digest \u001b[K",
+   "writing manifest \u001b[K",
+   "success \u001b[K\u001b[?25h\u001b[?2026l"
+  ]
+ }
+]

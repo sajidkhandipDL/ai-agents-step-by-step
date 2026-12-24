@@ -1,0 +1,38 @@
+{
+ "layers": [
+  [
+   "model",
+   2497280480
+  ],
+  [
+   "template",
+   1379
+  ],
+  [
+   "license",
+   11338
+  ],
+  [
+   "params",
+   119
+  ],
+  [
+   "v2+json",
+   859
+  ]
+ ],
+ "attempts": [
+  {
+   "what": "the server's own message, unchanged",
+   "result": "accepted"
+  },
+  {
+   "what": "arguments as an object, the way Ollama sends them",
+   "result": "HTTP 400: {\"error\":\"Invalid 'messages' in payload. Please check the structure of your 'messages' and try again.\"}"
+  },
+  {
+   "what": "arguments as a JSON string, with type",
+   "result": "accepted"
+  }
+ ]
+}

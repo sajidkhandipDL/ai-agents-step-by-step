@@ -1,0 +1,19 @@
+Hugging Face, probed anonymously from this PC on 2026-11-17, to settle a
+claim in the install log that it answers 401 to everything here.
+
+$ curl -s -o NUL -w "%{http_code}" -A "AIAgentsStepByStep/0.1 (book example code)" <url>
+
+https://huggingface.co/                                200
+https://huggingface.co/api/models?limit=1              200
+https://huggingface.co/Qwen/Qwen3-0.6B-GGUF            200
+https://huggingface.co/api/whoami-v2                   401
+
+$ curl -sIL .../resolve/main/Qwen3-0.6B-Q8_0.gguf
+  HTTP/1.1 302 Found
+  Content-Length: 1062
+  HTTP/1.1 200 OK
+  content-length: 639446688
+
+No credentials were sent and none were asked for. The 401 is from
+api/whoami-v2, whose whole job is to report who the caller is signed
+in as; it answers 401 to an anonymous caller anywhere, by design.

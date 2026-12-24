@@ -1,0 +1,15 @@
+C:\Books\ai-agents-book\code>schtasks /Delete /TN "Ch17 Overnight Render" /F
+SUCCESS: The scheduled task "Ch17 Overnight Render" was successfully deleted.
+
+C:\Books\ai-agents-book\code>schtasks /Create /TN "Ch17 Overnight Render" /TR "C:\Books\ai-agents-book\code\ch17_run_pipeline.cmd" /SC ONCE /ST 13:41 /F
+SUCCESS: The scheduled task "Ch17 Overnight Render" has successfully been created.
+
+No password was asked for. What the prompt it ran from actually held:
+
+C:\Books\ai-agents-book\code>whoami /groups     (the line for S-1-5-32-544, the
+built-in Administrators group. Its display name is localized on this machine, so
+only the SID and the attribute are printed here.)
+  S-1-5-32-544   Alias   Group used for deny only
+
+C:\Books\ai-agents-book\code>powershell -c "([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)"
+False

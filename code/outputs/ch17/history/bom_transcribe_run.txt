@@ -1,0 +1,11 @@
+﻿voicemail-1.wav  11.60 s of audio, transcribed in 1.18 s
+  heard: Hi, it is Lola from the club. Could you put the five pictures from Saturday into a short? video with captions. There is no rush. Anytime this week is fine.
+  spoken: Hi, it is Lola from the club. Could you put the five pictures from Saturday into a short video with captions? There is no rush, any time this week is fine.
+  29 of 31 words matched, 2 wrong
+  tray: render (1.46 s)
+voicemail-2.wav  9.69 s of audio, transcribed in 1.07 s
+  heard: Good morning. This is still noza. I wanted to ask what picture format you need before I set. 30 files over. Please let me know.
+  spoken: Good morning, this is Dilnoza. I wanted to ask what picture format you need before I send thirty files over. Please let me know.
+  21 of 24 words matched, 3 wrong
+  tray: question (0.04 s)
+saved transcribe.json

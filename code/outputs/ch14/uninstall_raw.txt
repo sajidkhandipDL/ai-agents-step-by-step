@@ -1,0 +1,25 @@
+Chapter 14 removal, run 2026-11-17 on this PC.
+
+> Get-ChildItem .venv-ch14 -Recurse -File -Force | Measure-Object
+files 31950, 1022.9 MiB
+
+> .venv-ch14\Scripts\python.exe -m pip list --format=freeze | Measure-Object
+distributions 147, saved as code\requirements-ch14.txt
+
+> Remove-Item -Recurse -Force .venv-ch14
+done in 4.1 s, exit 0
+
+> Test-Path .venv-ch14
+False
+
+> .venv\Scripts\python.exe -m pip list --format=freeze | Measure-Object
+57 lines
+
+> the four pins Section 14.8 names, in the book's own environment
+
+a2a-sdk==1.2.3
+httpx==0.28.1
+mcp==2.3.0
+pydantic==2.14.1
+
+

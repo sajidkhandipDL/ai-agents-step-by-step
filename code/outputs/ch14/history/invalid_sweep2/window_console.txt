@@ -1,0 +1,49 @@
+Server settings: OLLAMA_NUM_PARALLEL=unset, OLLAMA_MAX_LOADED_MODELS=unset, OLLAMA_MAX_QUEUE=unset, OLLAMA_CONTEXT_LENGTH=unset
+Waiting for the researchers' Agent Cards:
+  researcher-1 on 9997: researcher-1, skill research-one
+  researcher-2 on 9996: researcher-2, skill research-one
+  researcher-3 on 9995: researcher-3, skill research-one
+
+qualify: When did Uzbekistan first qualify for a FIFA World Cup, and who were its group opponents?
+  passages 4   solo r1: peak prompt 1437  of 4096, 9455   total, wrong
+  passages 4   team r1: peak prompt 1023  of 4096, 9850   total, wrong
+  passages 4   solo r2: peak prompt 1437  of 4096, 9455   total, wrong
+  passages 4   team r2: peak prompt 1023  of 4096, 9850   total, wrong
+  passages 8   solo r1: peak prompt 4107  of 4096, 17191  total, wrong  OVER THE WINDOW
+  passages 8   team r1: peak prompt 1023  of 4096, 9746   total, wrong
+  passages 8   solo r2: peak prompt 4107  of 4096, 17191  total, wrong  OVER THE WINDOW
+  passages 8   team r2: peak prompt 1023  of 4096, 9746   total, wrong
+  passages 12  solo r1: peak prompt 7495  of 4096, 25330  total, no answer  OVER THE WINDOW
+  passages 12  team r1: peak prompt 1024  of 4096, 9748   total, wrong
+  passages 12  solo r2: peak prompt 7495  of 4096, 25330  total, no answer  OVER THE WINDOW
+  passages 12  team r2: peak prompt 1023  of 4096, 9850   total, wrong
+  passages 16  solo r1: peak prompt 9831  of 4096, 29685  total, wrong  OVER THE WINDOW
+  passages 16  team r1: peak prompt 1024  of 4096, 9748   total, wrong
+  passages 16  solo r2: peak prompt 10120 of 4096, 30880  total, no answer  OVER THE WINDOW
+  passages 16  team r2: peak prompt 1024  of 4096, 9748   total, wrong
+  passages 24  solo r1: peak prompt 10828 of 4096, 33009  total, no answer  OVER THE WINDOW
+  passages 24  team r1: peak prompt 1023  of 4096, 9850   total, wrong
+  passages 24  solo r2: peak prompt 10828 of 4096, 33009  total, no answer  OVER THE WINDOW
+  passages 24  team r2: peak prompt 1023  of 4096, 9850   total, wrong
+
+========================================================================
+20 of 20 runs answered. Peak prompt is the largest single request
+any role in that run sent, against the 4,096-token window.
+
+passages  side   peak prompt  over 4096  right
+4         solo     1437-1437      False    0/2
+4         team     1023-1023      False    0/2
+8         solo     4107-4107       True    0/2
+8         team     1023-1023      False    0/2
+12        solo     7495-7495       True    0/2
+12        team     1023-1024      False    0/2
+16        solo    9831-10120       True    0/2
+16        team     1024-1024      False    0/2
+24        solo   10828-10828       True    0/2
+24        team     1023-1023      False    0/2
+
+The window is first reached at 8 passages a search, by: solo.
+   solo: first at 8 passages
+   team: never reached it in this sweep
+
+Every number above is in window_sweep.json

@@ -1,0 +1,11 @@
+Server settings: OLLAMA_NUM_PARALLEL=unset, OLLAMA_MAX_LOADED_MODELS=unset, OLLAMA_MAX_QUEUE=unset, OLLAMA_CONTEXT_LENGTH=unset
+Ollama holds [] to begin with
+Meter on port 11435
+Waiting for the researchers' Agent Cards:
+  researcher-1 on 9997: researcher-1, skill research-one
+  researcher-2 on 9996: researcher-2, skill research-one
+  researcher-3 on 9995: researcher-3, skill research-one
+
+qualify: When did Uzbekistan first qualify for a FIFA World Cup, and who were its group opponents?
+  solo r1: 24 calls, 9455 prompt tokens, 546 written, peak prompt 1437, 258.3 s wall, overlap 0.0 s, 2/6 facts, wrong
+  team r1: 10 calls, 6113 prompt tokens, 839 written, peak prompt 1017, 40.0 s wall, overlap 5.425 s, 0/6 facts, wrong  CRASHED (exit 1), excluded

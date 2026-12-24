@@ -1,0 +1,20 @@
+Secure MCP Filesystem Server running on stdio
+Effective allowed directories (from the command line):
+  C:\Users\<name>\appendix_b\sandbox
+tool                         read-only destructive idempotent open world
+read_file                         true       false       true      false
+read_text_file                    true       false       true      false
+read_media_file                   true       false       true      false
+read_multiple_files               true       false       true      false
+write_file                       false        true       true      false
+append_file                      false       false      false      false
+edit_file                        false        true      false      false
+create_directory                 false       false       true      false
+list_directory                    true       false       true      false
+list_directory_with_sizes         true       false       true      false
+directory_tree                    true       false       true      false
+move_file                        false        true      false      false
+copy_file                        false       false       true      false
+search_files                      true       false       true      false
+get_file_info                     true       false       true      false
+list_allowed_directories          true       false       true      false

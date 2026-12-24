@@ -1,0 +1,8 @@
+SENT     {"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2025-11-25", "capabilities": {}, "clientInfo": {"name": "by-hand", "version": "0.1"}}}
+RECEIVED {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"prompts":{"listChanged":false},"resources":{"listChanged":false,"subscribe":false},"tools":{"listChanged":false}},"protocolVersion":"2025-11-25","serverInfo":{"name":"research-tools","version":""}}}
+SENT     {"jsonrpc": "2.0", "method": "notifications/initialized"}
+SENT     {"jsonrpc": "2.0", "id": 2, "method": "tools/list"}
+RECEIVED {"jsonrpc":"2.0","id":2,"result":{"tools":[{"description":"Search English Wikipedia, read the top 10 articles in full, and return the 4 paragraphs that best mat ...
+TOOLS:    ['search_passages', 'arxiv_search', 'calculate']
+SENT     {"jsonrpc": "2.0", "id": 3, "method": "tools/call", "params": {"name": "calculate", "arguments": {"expression": "1302 * 0.10 + 151 * 0.50"}}}
+RECEIVED {"jsonrpc":"2.0","id":3,"result":{"content":[{"text":"205.70000000000002","type":"text"}],"isError":false,"structuredContent":{"result":"205.70000000000002"}}}

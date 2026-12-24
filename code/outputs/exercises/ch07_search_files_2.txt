@@ -1,0 +1,4 @@
+0.694  football_club.txt: If it rains hard, practice moves to the sports hall. The coach posts t
+0.520  football_club.txt: The team trains on Tuesday and Thursday evenings at 7 on the field beh
+0.516  football_club.txt: Shirts are washed by the club. Boots and shin guards are your own resp
+Answer: When the weather is bad, specifically if it rains hard, practice moves to the sports hall. File: football_club.txt

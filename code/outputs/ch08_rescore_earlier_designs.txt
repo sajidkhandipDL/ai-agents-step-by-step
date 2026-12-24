@@ -1,0 +1,10 @@
+ch08_compare_answers_no_date.json
+  version 3: When did Uzbekistan first qualify for a FIFA   right 0, false 1, no answer 0
+  version 4: When did Uzbekistan first qualify for a FIFA   right 0, false 1, no answer 3
+  version 4: Who scored Uzbekistan's first goal at a FIFA   right 5, false 0, no answer 0
+  version 4: Who won the 2026 FIFA World Cup?               right 0, false 0, no answer 5
+ch08_compare_answers_plan_first.json
+  version 3: When did Uzbekistan first qualify for a FIFA   right 0, false 5, no answer 0
+  version 4: When did Uzbekistan first qualify for a FIFA   right 0, false 0, no answer 5
+  version 4: Who scored Uzbekistan's first goal at a FIFA   right 0, false 0, no answer 5
+  version 4: Who won the 2026 FIFA World Cup?               right 5, false 0, no answer 0

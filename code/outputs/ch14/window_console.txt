@@ -1,0 +1,70 @@
+Server settings: OLLAMA_NUM_PARALLEL=unset, OLLAMA_MAX_LOADED_MODELS=unset, OLLAMA_MAX_QUEUE=unset, OLLAMA_CONTEXT_LENGTH=unset
+
+qualify: When did Uzbekistan first qualify for a FIFA World Cup, and who were its group opponents?
+
+--- 4 passages a search: researchers restarted with the setting ---
+  researcher-1 on 9997: researcher-1, skill research-one
+  researcher-2 on 9996: researcher-2, skill research-one
+  researcher-3 on 9995: researcher-3, skill research-one
+  passages 4   solo r1: peak prompt 1437  of 4096, 9455   total, wrong
+  passages 4   team r1: peak prompt 1023  of 4096, 9746   total, wrong
+  passages 4   solo r2: peak prompt 1437  of 4096, 9455   total, wrong
+  passages 4   team r2: peak prompt 1024  of 4096, 9748   total, wrong
+
+--- 8 passages a search: researchers restarted with the setting ---
+  researcher-1 on 9997: researcher-1, skill research-one
+  researcher-2 on 9996: researcher-2, skill research-one
+  researcher-3 on 9995: researcher-3, skill research-one
+  passages 8   solo r1: peak prompt 4107  of 4096, 17191  total, wrong  OVER THE WINDOW
+  passages 8   team r1: peak prompt 1805  of 4096, 11446  total, wrong
+  passages 8   solo r2: peak prompt 4107  of 4096, 17191  total, wrong  OVER THE WINDOW
+  passages 8   team r2: peak prompt 1805  of 4096, 11500  total, wrong
+
+--- 12 passages a search: researchers restarted with the setting ---
+  researcher-1 on 9997: researcher-1, skill research-one
+  researcher-2 on 9996: researcher-2, skill research-one
+  researcher-3 on 9995: researcher-3, skill research-one
+  passages 12  solo r1: peak prompt 7495  of 4096, 25330  total, no answer  OVER THE WINDOW
+  passages 12  team r1: peak prompt 2607  of 4096, 12769  total, wrong
+  passages 12  solo r2: peak prompt 7163  of 4096, 24394  total, wrong  OVER THE WINDOW
+  passages 12  team r2: peak prompt 2607  of 4096, 12769  total, wrong
+
+--- 16 passages a search: researchers restarted with the setting ---
+  researcher-1 on 9997: researcher-1, skill research-one
+  researcher-2 on 9996: researcher-2, skill research-one
+  researcher-3 on 9995: researcher-3, skill research-one
+  passages 16  solo r1: peak prompt 9831  of 4096, 29685  total, wrong  OVER THE WINDOW
+  passages 16  team r1: peak prompt 3297  of 4096, 14047  total, wrong
+  passages 16  solo r2: peak prompt 9831  of 4096, 29685  total, wrong  OVER THE WINDOW
+  passages 16  team r2: peak prompt 3526  of 4096, 14715  total, no answer
+
+--- 24 passages a search: researchers restarted with the setting ---
+  researcher-1 on 9997: researcher-1, skill research-one
+  researcher-2 on 9996: researcher-2, skill research-one
+  researcher-3 on 9995: researcher-3, skill research-one
+  passages 24  solo r1: peak prompt 10828 of 4096, 33009  total, no answer  OVER THE WINDOW
+  passages 24  team r1: peak prompt 5603  of 4096, 18424  total, no answer  OVER THE WINDOW
+  passages 24  solo r2: peak prompt 10828 of 4096, 33009  total, no answer  OVER THE WINDOW
+  passages 24  team r2: peak prompt 5634  of 4096, 18233  total, wrong  OVER THE WINDOW
+
+========================================================================
+20 of 20 runs answered. Peak prompt is the largest single request
+any role in that run sent, against the 4,096-token window.
+
+passages  side   peak prompt  over 4096  right
+4         solo     1437-1437      False    0/2
+4         team     1023-1024      False    0/2
+8         solo     4107-4107       True    0/2
+8         team     1805-1805      False    0/2
+12        solo     7163-7495       True    0/2
+12        team     2607-2607      False    0/2
+16        solo     9831-9831       True    0/2
+16        team     3297-3526      False    0/2
+24        solo   10828-10828       True    0/2
+24        team     5603-5634       True    0/2
+
+The window is first reached at 8 passages a search, by: solo.
+   solo: first at 8 passages
+   team: first at 24 passages
+
+Every number above is in window_sweep.json

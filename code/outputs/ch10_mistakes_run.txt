@@ -1,0 +1,5 @@
+Unknown SSE event: endpoint
+Project 2, a webhook id that doesn't exist: HTTPError: HTTP Error 404: Not Found
+ch10_runs.py, a database path that doesn't exist: OperationalError: unable to open database file
+Project 3, a tool name the server doesn't have: MCPError: Tool not found
+Project 3, a path no workflow uses: MCPError: Not Found

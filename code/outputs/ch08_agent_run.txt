@@ -1,0 +1,15 @@
+Question: When did Uzbekistan first qualify for a FIFA World Cup, and who were its group opponents?
+Draft: Uzbekistan first qualified for the FIFA World Cup in 2026, securing their spot with an 0–0 draw against the United Arab Emirates on 5 June 2025. In the tournament, their opening match was against Colombia, where Abbosbek Fayzullaev scored Uzbekistan's first-ever World Cup goal in the 60th minute. The provided information does not specify the group opponents during qualification, only that they advanced through the 2026 qualification process. The 2018 World Cup Group B details mentioned are not relevant to Uzbekistan's qualification. (Source: Uzbekistan at the FIFA World Cup)
+  failed: Uzbekistan first qualified for the FIFA World Cup in 2026, securing their spot with an 0–0 draw against the United Arab Emirates on 5 June 2025.
+  repair: NOT FOUND
+  failed: The provided information does not specify the group opponents during qualification, only that they advanced through the 2026 qualification process.
+  repair: NOT FOUND
+Plan: When did Uzbekistan first qualify for a FIFA World Cup? | What were Uzbekistan's group opponents in the 2026 FIFA World Cup qualification?
+New draft: Uzbekistan first qualified for a FIFA World Cup in 2018, becoming the first country from Central Asia to participate in the tournament. In the 2018 World Cup, Uzbekistan's group opponents were Colombia, Russia, and Spain, though the findings only confirm the match against Colombia where Abbosbek Fayzullaev scored their first-ever World Cup goal.
+  failed: Uzbekistan first qualified for a FIFA World Cup in 2018, becoming the first country from Central Asia to participate in the tournament.
+  repair: NOT FOUND
+  failed: In the 2018 World Cup, Uzbekistan's group opponents were Colombia, Russia, and Spain, though the findings only confirm the match against Colombia where Abbosbek Fayzullaev scored their first-ever World Cup goal.
+  repair: NOT FOUND
+Answer: The sources found don't support an answer.
+Removed, not supported by the sources: Uzbekistan first qualified for a FIFA World Cup in 2018, becoming the first country from Central Asia to participate in the tournament. / In the 2018 World Cup, Uzbekistan's group opponents were Colombia, Russia, and Spain, though the findings only confirm the match against Colombia where Abbosbek Fayzullaev scored their first-ever World Cup goal.
+Total time: 247 s

@@ -1,0 +1,3 @@
+address: http://localhost:8766\@127.0.0.1/update?question=backslash-check
+Python's urlparse reads the host as: 127.0.0.1
+open_page: Error: this browser only opens pages on en.wikipedia.org, cbu.uz, 127.0.0.1.

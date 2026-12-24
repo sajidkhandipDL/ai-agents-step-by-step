@@ -1,0 +1,33 @@
+$ -X utf8 ch15_bench.py --model qwen3:0.6b --question firstgoal --tag r2 --cold --think false --tools hard
+model: qwen3:0.6b  wire: ollama  port: 11434  think: false  tools: hard  question: firstgoal
+Question: Who scored Uzbekistan's first goal at a FIFA World Cup?
+step 1: read 517 tokens, wrote 36, 2.1 s
+  tool call: {"name": "search_articles", "arguments": {"query": "Uzbekistan's first goal at a FIFA World Cup", "language": "en"}}
+  usable: False
+  tool result: Error: bad arguments for search_articles: search_articles() missing 2 required positional arguments: 'results' and 'extracts' ...
+step 2: read 588 tokens, wrote 57, 0.2 s
+  tool call: {"name": "search_articles", "arguments": {"language": "en", "query": "Uzbekistan's first goal at a FIFA World Cup"}}
+  usable: False
+  tool result: Error: bad arguments for search_articles: search_articles() missing 2 required positional arguments: 'results' and 'extracts' ...
+step 3: read 648 tokens, wrote 57, 0.2 s
+  tool call: {"name": "search_articles", "arguments": {"language": "en", "query": "Uzbekistan's first goal at a FIFA World Cup"}}
+  usable: False
+  tool result: Error: bad arguments for search_articles: search_articles() missing 2 required positional arguments: 'results' and 'extracts' ...
+step 4: read 708 tokens, wrote 57, 0.2 s
+  tool call: {"name": "search_articles", "arguments": {"language": "en", "query": "Uzbekistan's first goal at a FIFA World Cup"}}
+  usable: False
+  tool result: Error: bad arguments for search_articles: search_articles() missing 2 required positional arguments: 'results' and 'extracts' ...
+step 5: read 768 tokens, wrote 57, 0.2 s
+  tool call: {"name": "search_articles", "arguments": {"language": "en", "query": "Uzbekistan's first goal at a FIFA World Cup"}}
+  usable: False
+  tool result: Error: bad arguments for search_articles: search_articles() missing 2 required positional arguments: 'results' and 'extracts' ...
+step 6: read 828 tokens, wrote 57, 0.2 s
+  tool call: {"name": "search_articles", "arguments": {"language": "en", "query": "Uzbekistan's first goal at a FIFA World Cup"}}
+  usable: False
+  tool result: Error: bad arguments for search_articles: search_articles() missing 2 required positional arguments: 'results' and 'extracts' ...
+Answer: Stopped after 6 steps without an answer.
+wall: 3.3 s  steps: 6
+tool calls: 6 attempted, 0 usable; push-backs: 0
+wrote outputs\ch15\bench_firstgoal_qwen3_0_6b_ollama_hard_r2.json
+
+exit: 0  batch seconds: 7.4

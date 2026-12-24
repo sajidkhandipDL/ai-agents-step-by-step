@@ -1,0 +1,5 @@
+step 1: answered without calling search_passages; sent back
+step 2: search_passages({"query": "capital of Uzbekistan"}) -> 'Tashkent: Tashkent ( ), also spelled Toshkent, is the capital and largest city of Uzbekist'
+step 3: answered without calling to_new_alphabet; sent back
+step 4: to_new_alphabet({"text": "Tashkent"}) -> 'Taşkent'
+Answer: The capital of Uzbekistan is Tashkent. Its Uzbek name, when written in the 2026 Uzbek Latin alphabet, is Taşkent, as the character 'Sh' in "Tashkent" is transformed to 'Ş' under the new alphabet rules.

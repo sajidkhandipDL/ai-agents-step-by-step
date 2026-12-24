@@ -1,0 +1,4 @@
+--- allowed sites only
+Error: this browser only opens pages on en.wikipedia.org, cbu.uz, 127.0.0.1.
+--- --any-site
+Title: 

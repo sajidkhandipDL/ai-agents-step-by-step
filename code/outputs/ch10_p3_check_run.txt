@@ -1,0 +1,4 @@
+Unknown SSE event: endpoint
+Get_Tashkent_weather: Get the current weather in Tashkent, Uzbekistan: temperature in degrees Celsius, relative humidity in percent, and wind speed in km/h, with the local time of the reading.
+   inputSchema: {'$schema': 'https://json-schema.org/draft/2020-12/schema', 'type': 'object', 'properties': {}, 'additionalProperties': True}
+Result: [{"latitude":41.300526,"longitude":69.21091,"generationtime_ms":0.037670135498046875,"utc_offset_seconds":18000,"timezone":"Asia/Tashkent","timezone_abbreviation":"GMT+5","elevation":447,"current_units":{"time":"iso8601","interval":"seconds","temperature_2m":"°C","relative_humidity_2m":"%","wind_speed_10m":"km/h"},"current":{"time":"2026-10-26T22:30","interval":900,"temperature_2m":11.3,"relative_humidity_2m":47,"wind_speed_10m":4.1}}]

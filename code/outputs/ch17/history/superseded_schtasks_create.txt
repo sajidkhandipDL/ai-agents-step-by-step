@@ -1,0 +1,5 @@
+schtasks run from an ordinary unelevated prompt on November 20, 2026. It asked
+for no password, which is not what Microsoft's own page for schtasks /create
+describes.
+
+SUCCESS: The scheduled task "Ch17 Overnight Render" has successfully been created.

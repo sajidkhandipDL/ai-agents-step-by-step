@@ -1,0 +1,48 @@
+{
+ "system": "You are a research assistant. Look facts up with your tools instead of answering from memory. Answer in one or two sentences and name the article you used. Today's date is November 17, 2026.",
+ "question": "Who scored Uzbekistan's first goal at a FIFA World Cup?",
+ "rows": [
+  {
+   "server": "ollama",
+   "state": "cold",
+   "repeat": 1,
+   "called_a_tool": false,
+   "prompt_tokens": 450
+  },
+  {
+   "server": "lmstudio",
+   "state": "cold",
+   "repeat": 1,
+   "called_a_tool": false,
+   "prompt_tokens": 453
+  },
+  {
+   "server": "ollama",
+   "state": "cold",
+   "repeat": 2,
+   "called_a_tool": false,
+   "prompt_tokens": 450
+  },
+  {
+   "server": "lmstudio",
+   "state": "cold",
+   "repeat": 2,
+   "called_a_tool": false,
+   "prompt_tokens": 453
+  },
+  {
+   "server": "ollama",
+   "state": "cold",
+   "repeat": 3,
+   "called_a_tool": false,
+   "prompt_tokens": 450
+  },
+  {
+   "server": "lmstudio",
+   "state": "cold",
+   "repeat": 3,
+   "called_a_tool": false,
+   "prompt_tokens": 453
+  }
+ ]
+}

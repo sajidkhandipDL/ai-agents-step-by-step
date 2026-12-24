@@ -1,0 +1,86 @@
+{
+ "model": "qwen3:8b-q4_K_M",
+ "wire": "ollama",
+ "port": 11434,
+ "think": "false",
+ "tools": "hard",
+ "question_key": "arithmetic",
+ "question": "What is 30000 * 0.0002057 * 11838.92?",
+ "cold": true,
+ "tag": "r2",
+ "answer": "The result of $30000 \\times 0.0002057 \\times 11838.92$ is **73,057.98** (rounded to 2 decimal places).",
+ "wall_seconds": 8.423561799980234,
+ "steps": [
+  {
+   "step": 1,
+   "usage": {
+    "prompt_tokens": 534,
+    "output_tokens": 57,
+    "seconds": 7.7868381,
+    "load_seconds": 6.9694545,
+    "prompt_seconds": 0.216587,
+    "write_seconds": 0.596435,
+    "prompt_per_second": 2465.5219380664585,
+    "write_per_second": 95.56783220300619
+   },
+   "content": "",
+   "calls": [
+    {
+     "name": "compute",
+     "known_tool": true,
+     "arguments_is_object": true,
+     "required_arguments": [
+      "expression",
+      "round_to",
+      "show_steps"
+     ],
+     "missing": [],
+     "wrong_type": [],
+     "arguments": {
+      "expression": "30000 * 0.0002057 * 11838.92",
+      "round_to": 2,
+      "show_steps": true
+     },
+     "usable": true
+    }
+   ],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false,
+   "loaded": [
+    {
+     "name": "qwen3:8b-q4_K_M",
+     "size": 5586592726,
+     "size_vram": 5586592726,
+     "context": 4096
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "usage": {
+    "prompt_tokens": 656,
+    "output_tokens": 54,
+    "seconds": 0.6337784,
+    "load_seconds": 0.0048507,
+    "prompt_seconds": 0.059756,
+    "write_seconds": 0.564613,
+    "prompt_per_second": 10977.9771069014,
+    "write_per_second": 95.64073090771909
+   },
+   "content": "The result of $30000 \\times 0.0002057 \\times 11838.92$ is **73,057.98** (rounded to 2 decimal places).",
+   "calls": [],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  }
+ ],
+ "tool_calls_attempted": 1,
+ "tool_calls_usable": 1,
+ "after": [
+  {
+   "name": "qwen3:8b-q4_K_M",
+   "size": 5586592726,
+   "size_vram": 5586592726,
+   "context": 4096
+  }
+ ]
+}

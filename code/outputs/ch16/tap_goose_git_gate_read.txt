@@ -1,0 +1,21 @@
+  #       at  dir what                           id   bytes
+  1    0.009  --- {'server_command': ['C:\\Users\\<name>\\ch16b\\gitenv\\Scripts\\python.exe', '-m', 'mcp_server_git', '--repository', 'C:\\Users\\<name>\\ch16b\\demo-repo']}
+  2    0.010  --> server/discover                 0     296
+  3    0.649  <-- result                          0     349
+  4    0.649  --> prompts/list                    1     343
+  5    0.649  <-- result                          1     867
+  6   14.125  --> tools/list                      2     341
+  7   14.127  <-- result                          2    7831
+  8   28.638  --> tools/call                      3     543
+  9   28.751  <-- result                          3     704
+ 10   34.695  --> tools/call                      4     624
+ 11   34.796  <-- result                          4     589
+ 12  169.826  --> tools/call                      5     624
+ 13  169.916  <-- result                          5    1105
+ 14  240.685  --> tools/call                      6     544
+ 15  240.687  <-- result                          6     355
+ 16  314.154  --- {'server_exit': 0}
+
+lines: 14   host to server: 3315 bytes   server to host: 11800 bytes
+tools/list reply: 7831 bytes, 14 tools, 861 characters of description
+first tools/call at 28.638 s, after 6 earlier lines

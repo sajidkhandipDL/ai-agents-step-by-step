@@ -1,0 +1,66 @@
+
+=== The first description: Write one entry for the reader's glossary of agent terms. Use it when someone asks to add a term to a glossary, or asks for a glossary entry or a short glossary definition.
+
+Question: Add 'context window' to my glossary.
+step 1: read 485 tokens, wrote 23, 8.0 s
+  call: {"name": "load_skill", "arguments": {"name": "glossary-entry"}}
+  result: # Glossary entry  Write the entry in exactly four lines:  1. Term: the ...
+step 2: read 617 tokens, wrote 56, 0.5 s
+Loaded: ['glossary-entry']
+Answer:
+Term: context window  
+Meaning: The portion of text a model can see and use to generate responses.  
+Example: The model uses the context window to understand the conversation history.  
+Not to be confused with: training data, which is used to teach the model.
+Four-line layout: True
+
+Question: I need a glossary entry for 'tool call'.
+step 1: read 486 tokens, wrote 63, 0.5 s
+Loaded: -
+Answer:
+*glossary-entry*
+**Tool Call**: A term used to describe the process of invoking or using a specific function or tool within a system or application. It refers to the mechanism by which a user or program requests a particular action or service from a software component or external resource.
+*end glossary-entry*
+Four-line layout: False
+
+Question: What does 'context window' mean?
+step 1: read 483 tokens, wrote 70, 0.5 s
+Loaded: -
+Answer:
+A "context window" refers to the range of data or information that a language model, like me, uses to understand and generate responses. It includes the input text and any relevant background information that helps interpret the user's query. The context window allows the model to consider the surrounding words or sentences to provide more accurate and contextually appropriate answers.
+Four-line layout: False
+
+=== The second description: Write a glossary entry for a term. Load it for any request that mentions a glossary or a glossary entry, before you write anything.
+
+Question: Add 'context window' to my glossary.
+step 1: read 474 tokens, wrote 23, 0.3 s
+  call: {"name": "load_skill", "arguments": {"name": "glossary-entry"}}
+  result: # Glossary entry  Write the entry in exactly four lines:  1. Term: the ...
+step 2: read 606 tokens, wrote 70, 0.6 s
+Loaded: ['glossary-entry']
+Answer:
+Term: context window  
+Meaning: The portion of a conversation or text that a model can see and use to generate responses.  
+Example: A model with a 2048-token context window can process a long document and answer questions about it.  
+Not to be confused with: prompt engineering, which is about designing input instructions.
+Four-line layout: True
+
+Question: I need a glossary entry for 'tool call'.
+step 1: read 475 tokens, wrote 23, 0.2 s
+  call: {"name": "load_skill", "arguments": {"name": "glossary-entry"}}
+  result: # Glossary entry  Write the entry in exactly four lines:  1. Term: the ...
+step 2: read 607 tokens, wrote 59, 0.5 s
+Loaded: ['glossary-entry']
+Answer:
+Term: tool call  
+Meaning: A request made to use a specific tool for a task.  
+Example: The worker issued a tool call to retrieve the hammer from the shelf.  
+Not to be confused with: equipment list, which includes all tools but does not request their use.
+Four-line layout: True
+
+Question: What does 'context window' mean?
+step 1: read 472 tokens, wrote 98, 0.7 s
+Loaded: -
+Answer:
+A "context window" refers to the range of data or information that a language model, such as me, can process at once when generating a response. It includes the input text and any relevant background information that helps understand the query. The context window allows the model to consider the surrounding context of a conversation or text, ensuring that responses are accurate, relevant, and coherent. It essentially defines the scope of the conversation or input that the model can work with to produce a meaningful output.
+Four-line layout: False

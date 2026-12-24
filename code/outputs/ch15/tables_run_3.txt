@@ -1,0 +1,21 @@
+77 saved arms under outputs\ch15, 7 models
+
+WHAT EACH RUNG COSTS TO LOAD AND TO RUN
+Cold start, num_ctx 4096, temperature 0, seed 42. Memory is what Ollama's
+/api/ps reports; every row had it all in video memory.
+model                          arms    MiB   load s   prompt t/s   write t/s
+qwen3:0.6b                       14    887 1.89-2.00    3467-7058 277.5-303.5
+qwen3:1.7b                       14   1628 2.95-3.45    4579-5487 222.3-231.1
+qwen3:4b-instruct-2507-q4_K_M    14   3033 4.72-5.88    2610-4837 134.5-139.2
+qwen3:8b-q4_K_M                  12   5328 6.72-7.16    2147-2466   92.2-97.3
+qwen3:4b-instruct-2507-q8_0      14   4733 7.17-7.80    5365-5789 103.8-107.9
+qwen3:4b-instruct                 2   3033 4.44-4.69    4316-4475 137.3-137.7
+Traceback (most recent call last):
+  File "C:\Books\ai-agents-book\code\ch15_tables.py", line 148, in <module>
+    main()
+  File "C:\Books\ai-agents-book\code\ch15_tables.py", line 141, in main
+    speed_table(rows)
+  File "C:\Books\ai-agents-book\code\ch15_tables.py", line 51, in speed_table
+    f"{spread([r['size'] / 1048576 for r in arms]):>6} "
+               ~~~~~~~~~~^~~~~~~~~
+TypeError: unsupported operand type(s) for /: 'NoneType' and 'int'

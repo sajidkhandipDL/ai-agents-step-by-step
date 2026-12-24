@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "alphabet": {
+      "command": "python",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/servers/alphabet_server.py"]
+    }
+  }
+}

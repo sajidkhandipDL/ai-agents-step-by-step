@@ -1,0 +1,2 @@
+[researcher-1] model calls go through http://127.0.0.1:11435/researcher-1
+[researcher-1] tools from MCP: ['search_passages', 'arxiv_search', 'calculate']

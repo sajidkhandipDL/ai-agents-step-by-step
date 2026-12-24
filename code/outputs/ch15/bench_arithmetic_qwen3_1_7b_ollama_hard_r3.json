@@ -1,0 +1,86 @@
+{
+ "model": "qwen3:1.7b",
+ "wire": "ollama",
+ "port": 11434,
+ "think": "false",
+ "tools": "hard",
+ "question_key": "arithmetic",
+ "question": "What is 30000 * 0.0002057 * 11838.92?",
+ "cold": true,
+ "tag": "r3",
+ "answer": "The result of the calculation is 73,057.98. This was computed using the arithmetic expression $30000 \\times 0.0002057 \\times 11838.92$. \n\nThis information is based on the article \"Arithmetic Expressions\" from the compute function.",
+ "wall_seconds": 3.9699922999716364,
+ "steps": [
+  {
+   "step": 1,
+   "usage": {
+    "prompt_tokens": 534,
+    "output_tokens": 57,
+    "seconds": 3.5883902,
+    "load_seconds": 3.2292536,
+    "prompt_seconds": 0.097324,
+    "write_seconds": 0.25251,
+    "prompt_per_second": 5486.827504007234,
+    "write_per_second": 225.73363431151242
+   },
+   "content": "",
+   "calls": [
+    {
+     "name": "compute",
+     "known_tool": true,
+     "arguments_is_object": true,
+     "required_arguments": [
+      "expression",
+      "round_to",
+      "show_steps"
+     ],
+     "missing": [],
+     "wrong_type": [],
+     "arguments": {
+      "expression": "30000 * 0.0002057 * 11838.92",
+      "round_to": 2,
+      "show_steps": true
+     },
+     "usable": true
+    }
+   ],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false,
+   "loaded": [
+    {
+     "name": "qwen3:1.7b",
+     "size": 1706788125,
+     "size_vram": 1706788125,
+     "context": 4096
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "usage": {
+    "prompt_tokens": 656,
+    "output_tokens": 74,
+    "seconds": 0.3601616,
+    "load_seconds": 0.0040348,
+    "prompt_seconds": 0.020882,
+    "write_seconds": 0.330858,
+    "prompt_per_second": 31414.615458289434,
+    "write_per_second": 223.66090588711774
+   },
+   "content": "The result of the calculation is 73,057.98. This was computed using the arithmetic expression $30000 \\times 0.0002057 \\times 11838.92$. \n\nThis information is based on the article \"Arithmetic Expressions\" from the compute function.",
+   "calls": [],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  }
+ ],
+ "tool_calls_attempted": 1,
+ "tool_calls_usable": 1,
+ "after": [
+  {
+   "name": "qwen3:1.7b",
+   "size": 1706788125,
+   "size_vram": 1706788125,
+   "context": 4096
+  }
+ ]
+}

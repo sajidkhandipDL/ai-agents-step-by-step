@@ -1,0 +1,7 @@
+  researcher-1 on 9997: researcher-1, skill research-one
+  researcher-2 on 9996: researcher-2, skill research-one
+  researcher-3 on 9995: researcher-3, skill research-one
+researchers up
+  team r98: 19 calls, 9746 prompt tokens, 1083 written, peak prompt 1023, 193.3 s wall, overlap 5.456 s, 2/6 facts, wrong
+EXIT 0 calls 19 right False
+VALIDATION DONE

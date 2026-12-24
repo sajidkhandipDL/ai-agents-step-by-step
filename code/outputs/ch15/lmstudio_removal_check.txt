@@ -1,0 +1,23 @@
+What the uninstaller left behind, checked straight afterwards on 2026-11-17.
+
+1. The uninstall entry in the registry, read with Get-ItemProperty over
+   HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*
+   filtered on a DisplayName matching 'LM Studio'
+   -> nothing. The entry is gone.
+
+2. The Start Menu and Desktop shortcuts
+   -> nothing. Both are gone.
+
+3. Any process still running
+   -> none.
+
+4. winget's own list, which is the surprise:
+   winget list --id ElementLabs.LMStudio --exact
+   Name               Id                   Version  Source
+   --------------------------------------------------------
+   LM Studio 0.4.28+2 ElementLabs.LMStudio 0.4.28+2 winget
+
+   So winget still reports the package as installed when the program
+   folder, the registry entry and the shortcuts have all gone. Check
+   the folder rather than winget when you want to know whether it is
+   really removed.

@@ -1,0 +1,3 @@
+server: ch16-rug   tools: 1
+  read_note 9ffe0c5902197dd1
+pinned 1 tool(s) to C:\Users\<name>\ch16\pins\ch16-rug.json

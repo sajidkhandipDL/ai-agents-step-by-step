@@ -1,0 +1,26 @@
+The model's answer gave this hook 9.8/10:
+
+  Imagine walking through the heart of Samarkand and seeing the Registan Square—where history, culture, and beauty collide. This is the most magical place in Uzbekistan.
+  ------------------------------------------------------------------------
+    SPECIFICITY   52  ##########
+    ADDRESS       26  #####
+    STAKES        22  ####
+    CURIOSITY     24  ####
+    BREVITY       86  #################
+    VERDICT       34  WEAK
+    formula      The Receipt  (1 pattern matched)
+    weakest      STAKES - name what it costs them to keep doing it the current way 
+
+The model's answer gave this hook 9.5/10:
+
+  What if I told you that one square in Uzbekistan holds over 1,000 years of history—and it’s still standing today? That’s the Registan.
+  ------------------------------------------------------------------------
+    SPECIFICITY   69  #############
+    ADDRESS       76  ###############
+    STAKES        36  #######
+    CURIOSITY     41  ########
+    BREVITY       79  ###############
+    VERDICT       51  WEAK
+    formula      The Question  (1 pattern matched)
+    weakest      STAKES - name what it costs them to keep doing it the current way 
+

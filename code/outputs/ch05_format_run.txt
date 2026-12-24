@@ -1,0 +1,12 @@
+== prompt only
+Who won the 2026 FIFA World Cup?           JSON NO  keys NO  quote NO  right NO
+When did Uzbekistan first qualify for a    JSON yes keys yes quote yes right NO
+In which years was the robot Shakey deve   JSON yes keys yes quote NO  right NO
+What was the final score of AlphaGo's ma   JSON yes keys yes quote yes right NO
+Who created TD-Gammon?                     JSON yes keys yes quote NO  right yes
+== prompt + schema
+Who won the 2026 FIFA World Cup?           JSON yes keys yes quote yes right yes
+When did Uzbekistan first qualify for a    JSON yes keys yes quote yes right NO
+In which years was the robot Shakey deve   JSON yes keys yes quote NO  right NO
+What was the final score of AlphaGo's ma   JSON yes keys yes quote yes right NO
+Who created TD-Gammon?                     JSON yes keys yes quote NO  right yes

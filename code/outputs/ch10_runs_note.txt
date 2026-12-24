@@ -1,0 +1,20 @@
+n8n 2.44.7 on this laptop, October 26, 2026 (times in UTC; Tashkent is UTC+5). Model: qwen3:4b-instruct in Ollama 0.40.11, temperature 0, numCtx 4096, think off. Times in parentheses are n8n's, from the start of each run to its end.
+
+"Ch10 Agent without tools" (Chat Trigger -> AI Agent + Ollama Chat Model + Simple Memory)
+  exec 8   editor chat   "Who won the 2026 FIFA World Cup?"  -> "has not yet taken place" (13.3 s)
+
+"Ch10 Agent with tools" (the same plus the Wikipedia and Calculator tool nodes)
+  exec 2   editor chat   system message 1, while a video render held the GPU -> Ollama out-of-memory error
+  exec 9   editor chat   system message 1 ("Look facts up with your tools before you answer. Today is ...")  -> no tool call, "has not yet occurred" (19.4 s)
+  exec 10  editor chat   + option Force Tool Call on First Iteration = true  -> no tool call, same answer (15.4 s)
+  exec 11  HTTP          system message 2 (names the Wikipedia and Calculator tools) + force option  -> no tool call, "has not yet taken place" (12.3 s)
+  exec 12  HTTP          same settings; question "Search Wikipedia to find out who won the 2026 FIFA World Cup."  -> Wikipedia called; result was the knockout-stage page; answer: the information "does not specify" the winner (19.9 s)
+  exec 18  HTTP          "What is 30000 * 0.0002057 * 11838.92?"  -> Calculator called, 73057.97532 (10.5 s)
+  From exec 11 on, the Chat Trigger was set to "Make Chat Publicly Available", mode Webhook, and the workflow published, so ch10_chat.py could send questions over HTTP.
+
+"Ch10 Research agent over MCP" (MCP Client Tool -> http://127.0.0.1:8001/mcp, ch10_research_http.py)
+  exec 13  HTTP  "Who won the 2026 FIFA World Cup?" -> no tool call; answer contradicts itself (not yet taken place / already concluded)
+  exec 14-17 HTTP  MCP Client Tool timeout 60,000 ms (default): every search_passages call ended "MCP error -32001: Request timed out" (ch10_agent_tests_run_60s_timeout.txt)
+  exec 19-22 HTTP  timeout raised to 300,000 ms: winner Spain (search 31.9 s); follow-up kept "Spain" from memory, no new search; first goal Fayzullaev in both phrasings (ch10_agent_tests_run.txt)
+
+"Ch10 P2 Uzbek alphabet agent": exec 23, 24 (ch10_p2_test_run.txt). P3: ch10_p3_check_run.txt, ch10_p3_ask_run.txt.

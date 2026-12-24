@@ -1,0 +1,35 @@
+not on disk, skipped: qwen3:4b
+[firstgoal] qwen3:0.6b (think=false) r1, 15886 MiB free
+skip, printout exists: outputs\ch15\ladder_firstgoal_qwen3_0_6b_hard_r1.txt
+[firstgoal] qwen3:0.6b (think=false) r2, 15779 MiB free
+skip, printout exists: outputs\ch15\ladder_firstgoal_qwen3_0_6b_hard_r2.txt
+[firstgoal] qwen3:0.6b (think=false) r3, 15662 MiB free
+skip, printout exists: outputs\ch15\ladder_firstgoal_qwen3_0_6b_hard_r3.txt
+[firstgoal] qwen3:1.7b (think=false) r1, 15630 MiB free
+skip, printout exists: outputs\ch15\ladder_firstgoal_qwen3_1_7b_hard_r1.txt
+[firstgoal] qwen3:1.7b (think=false) r2, 15611 MiB free
+skip, printout exists: outputs\ch15\ladder_firstgoal_qwen3_1_7b_hard_r2.txt
+[firstgoal] qwen3:1.7b (think=false) r3, 15590 MiB free
+skip, printout exists: outputs\ch15\ladder_firstgoal_qwen3_1_7b_hard_r3.txt
+[firstgoal] qwen3:8b-q4_K_M (think=false) r1, 15613 MiB free
+  exit 0, 16.4 s
+    Answer: Uzbekistan's first goal at a FIFA World Cup was scored by Abdulhamid Muminov against Portugal in their group stage match on June 17, 2026. This informat
+    wall: 12.2 s  steps: 2
+    tool calls: 1 attempted, 1 usable; push-backs: 0
+[firstgoal] qwen3:8b-q4_K_M (think=false) r2, 15515 MiB free
+  exit 0, 16.4 s
+    Answer: The first goal for Uzbekistan at the 2026 FIFA World Cup was scored by Abdulhamid Muminov in their match against DR Congo. This information is derived f
+    wall: 12.2 s  steps: 2
+    tool calls: 1 attempted, 1 usable; push-backs: 0
+[firstgoal] qwen3:8b-q4_K_M (think=false) r3, 15690 MiB free
+  exit 0, 16.5 s
+    Answer: Uzbekistan's first goal at a FIFA World Cup was scored by Abdulhamid Muminov against Portugal in their group stage match on June 17, 2026. This informat
+    wall: 12.3 s  steps: 2
+    tool calls: 1 attempted, 1 usable; push-backs: 0
+[firstgoal] qwen3:14b-q4_K_M (think=false) r1, 15662 MiB free
+skip, printout exists: outputs\ch15\ladder_firstgoal_qwen3_14b-q4_k_m_hard_r1.txt
+[firstgoal] qwen3:14b-q4_K_M (think=false) r2, 15669 MiB free
+skip, printout exists: outputs\ch15\ladder_firstgoal_qwen3_14b-q4_k_m_hard_r2.txt
+[firstgoal] qwen3:14b-q4_K_M (think=false) r3, 15659 MiB free
+skip, printout exists: outputs\ch15\ladder_firstgoal_qwen3_14b-q4_k_m_hard_r3.txt
+done

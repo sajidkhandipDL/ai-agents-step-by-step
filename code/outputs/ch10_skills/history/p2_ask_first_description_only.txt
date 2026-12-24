@@ -1,0 +1,38 @@
+
+Question: How many letters will the new Uzbek alphabet have, and what happens to Ng?
+step 1: read 510 tokens, wrote 28, 7.1 s
+  call: {"name": "load_skill", "arguments": {"name": "uzbek-alphabet-2026"}}
+  result: # The new Uzbek alphabet  1. Read references/letters.md with the read_ ...
+step 2: read 613 tokens, wrote 38, 0.3 s
+  call: {"name": "read_skill_file", "arguments": {"skill": "uzbek-alphabet-2026", "path": "references/letters.md"}}
+  result: # The 2026 Uzbek Latin alphabet: the letters  ## What changes from Apr ...
+step 3: read 998 tokens, wrote 89, 0.7 s
+Loaded: ['uzbek-alphabet-2026'] | tools: ['read_skill_file']
+Answer:
+The new Uzbek alphabet will have 28 letters. Ng is no longer treated as a separate letter. 
+
+Sources: kun.uz, July 7, 2026; yuz.uz, September 10, 2026; yep.uz, October 21, 2026; Wikipedia, "Uzbek alphabet", October 26, 2026.
+
+Question: Does the apostrophe stay in Uzbekistan's new alphabet?
+step 1: read 506 tokens, wrote 144, 1.1 s
+Loaded: - | tools: -
+Answer:
+The apostrophe does not stay in Uzbekistan's new alphabet. According to the 2026 law, the Latin alphabet in Uzbekistan has been updated, and only specific letters are modified: 
+
+- Oʻ becomes Ö  
+- Gʻ becomes Ğ  
+- Sh becomes Ş  
+- Ch becomes Ç  
+
+The apostrophe (ʻ) is not retained as a standalone character in the new alphabet. Instead, it is replaced by the diacritic marks (Ö, Ğ, Ş, Ç) to represent the modified sounds. Thus, the apostrophe is effectively removed from the alphabet in this reform. 
+
+This change ensures that the new alphabet better reflects the phonetic structure of the Uzbek language.
+
+Question: Spell Chirchiq the new way.
+step 1: read 503 tokens, wrote 25, 0.2 s
+  call: {"name": "to_new_alphabet", "arguments": {"text": "Chirchiq"}}
+  result: Çirçiq ...
+step 2: read 545 tokens, wrote 25, 0.2 s
+Loaded: - | tools: ['to_new_alphabet']
+Answer:
+The city "Chirchiq" is now spelled as **Çirçiq** in the new Uzbek alphabet.

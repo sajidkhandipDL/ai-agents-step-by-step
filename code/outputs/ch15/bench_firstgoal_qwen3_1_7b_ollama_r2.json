@@ -1,0 +1,82 @@
+{
+ "model": "qwen3:1.7b",
+ "wire": "ollama",
+ "port": 11434,
+ "think": "false",
+ "tools": "easy",
+ "question_key": "firstgoal",
+ "question": "Who scored Uzbekistan's first goal at a FIFA World Cup?",
+ "cold": true,
+ "tag": "r2",
+ "answer": "The first goal for Uzbekistan in a FIFA World Cup was scored by **Ruslan Zakariyev** in the 2026 FIFA World Cup. This information is derived from the Wikipedia search results.",
+ "wall_seconds": 4.97441720002098,
+ "steps": [
+  {
+   "step": 1,
+   "usage": {
+    "prompt_tokens": 401,
+    "output_tokens": 45,
+    "seconds": 3.4756145,
+    "load_seconds": 3.1887632,
+    "prompt_seconds": 0.082878,
+    "write_seconds": 0.199615,
+    "prompt_per_second": 4838.43722097541,
+    "write_per_second": 225.43396037371943
+   },
+   "content": "I will perform a Wikipedia search to find the answer to this question.\n\n",
+   "calls": [
+    {
+     "name": "wikipedia_search",
+     "known_tool": true,
+     "arguments_is_object": true,
+     "required_arguments": [
+      "query"
+     ],
+     "missing": [],
+     "wrong_type": [],
+     "arguments": {
+      "query": "Uzbekistan's first goal at a FIFA World Cup"
+     },
+     "usable": true
+    }
+   ],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false,
+   "loaded": [
+    {
+     "name": "qwen3:1.7b",
+     "size": 1706788125,
+     "size_vram": 1706788125,
+     "context": 4096
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "usage": {
+    "prompt_tokens": 952,
+    "output_tokens": 45,
+    "seconds": 0.2859779,
+    "load_seconds": 0.0117165,
+    "prompt_seconds": 0.0658,
+    "write_seconds": 0.201369,
+    "prompt_per_second": 14468.08510638298,
+    "write_per_second": 223.47034548515413
+   },
+   "content": "The first goal for Uzbekistan in a FIFA World Cup was scored by **Ruslan Zakariyev** in the 2026 FIFA World Cup. This information is derived from the Wikipedia search results.",
+   "calls": [],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  }
+ ],
+ "tool_calls_attempted": 1,
+ "tool_calls_usable": 1,
+ "after": [
+  {
+   "name": "qwen3:1.7b",
+   "size": 1706788125,
+   "size_vram": 1706788125,
+   "context": 4096
+  }
+ ]
+}

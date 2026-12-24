@@ -1,0 +1,5 @@
+step 1: answered without calling search_passages; sent back
+step 2: search_passages({"query": "Fergana Valley city Uzbek name"}) -> 'Fergana: Uzbek: Fargʻona, pronounced [farʁɒˈna]) is a district-level city and the capital '
+step 3: answered without calling to_new_alphabet; sent back
+step 4: to_new_alphabet({"text": "Fargʻona"}) -> 'Farğona'
+Answer: The city that gives its name to the Fergana Valley is Fergana. In the 2026 Uzbek Latin alphabet, the city's Uzbek name is written as Farğona.

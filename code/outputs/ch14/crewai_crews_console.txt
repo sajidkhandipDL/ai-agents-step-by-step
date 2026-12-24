@@ -1,0 +1,26 @@
+Using an approximate input token count for model 'qwen3:4b-instruct': assuming one token per four characters because a native token count is unavailable.
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'qwen3:4b-instruct': assuming one token per four characters because a native token count is unavailable.
+question: Who scored Uzbekistan's first goal at a FIFA World Cup?
+model: ollama/qwen3:4b-instruct at http://127.0.0.1:11434, context_window_size=4096
+
+--- without the book's search_passages ---
+  no_tools r1:     6s  searches 0  prompt 534    calls 4   facts 0/3  wrong
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'qwen3:4b-instruct': assuming one token per four characters because a native token count is unavailable.
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'qwen3:4b-instruct': assuming one token per four characters because a native token count is unavailable.
+  no_tools r2:     1s  searches 0  prompt 534    calls 4   facts 0/3  wrong
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'qwen3:4b-instruct': assuming one token per four characters because a native token count is unavailable.
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'qwen3:4b-instruct': assuming one token per four characters because a native token count is unavailable.
+  no_tools r3:     1s  searches 0  prompt 534    calls 4   facts 0/3  wrong
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'qwen3:4b-instruct': assuming one token per four characters because a native token count is unavailable.
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'qwen3:4b-instruct': assuming one token per four characters because a native token count is unavailable.
+
+--- with the book's search_passages ---
+  tools    r1:     1s  searches 0  prompt 846    calls 4   facts 0/3  wrong
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'qwen3:4b-instruct': assuming one token per four characters because a native token count is unavailable.
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'qwen3:4b-instruct': assuming one token per four characters because a native token count is unavailable.
+  tools    r2:     1s  searches 0  prompt 876    calls 4   facts 0/3  wrong
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'qwen3:4b-instruct': assuming one token per four characters because a native token count is unavailable.
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'qwen3:4b-instruct': assuming one token per four characters because a native token count is unavailable.
+  tools    r3:     1s  searches 0  prompt 876    calls 4   facts 0/3  wrong
+
+0 of 6 runs right. Every number is in crewai_runs.json

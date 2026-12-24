@@ -1,0 +1,6 @@
+---- 20/11/2026 10:59:00.33 starting 
+pipeline run 20261120T055900Z
+total 0.01 s
+  read_mail: 0.01 s in 1 call(s)
+no render request waiting
+---- 20/11/2026 10:59:00.43 exit 0 

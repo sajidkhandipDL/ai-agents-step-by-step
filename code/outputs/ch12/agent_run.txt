@@ -1,0 +1,7 @@
+Tools from MCP: ['search_passages', 'arxiv_search', 'calculate', 'open_page', 'read_more', 'find_text', 'follow_link']
+Question: Open https://cbu.uz/en/arkhiv-kursov-valyut/ and tell me today's official exchange rate of the US dollar to the Uzbek som.
+Draft: The official exchange rate of the US dollar to the Uzbek som on October 27, 2026, is 11,861.96 som. This rate was fixed by the Central Bank of the Republic of Uzbekistan for bookkeeping and statistical purposes. 
+
+Source: https://cbu.uz/en/arkhiv-kursov-valyut/ (Archives of Exchange Rates)
+Answer: The official exchange rate of the US dollar to the Uzbek som on October 27, 2026, is 11,861.96 som. This rate was fixed by the Central Bank of the Republic of Uzbekistan for bookkeeping and statistical purposes. Source: https://cbu.uz/en/arkhiv-kursov-valyut/ (Archives of Exchange Rates)
+Total time: 46 s

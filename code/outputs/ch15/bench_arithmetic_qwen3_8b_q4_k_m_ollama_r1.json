@@ -1,0 +1,82 @@
+{
+ "model": "qwen3:8b-q4_K_M",
+ "wire": "ollama",
+ "port": 11434,
+ "think": "false",
+ "tools": "easy",
+ "question_key": "arithmetic",
+ "question": "What is 30000 * 0.0002057 * 11838.92?",
+ "cold": true,
+ "tag": "r1",
+ "answer": "The result of $30000 \\times 0.0002057 \\times 11838.92$ is approximately 73057.98.",
+ "wall_seconds": 8.172451499965973,
+ "steps": [
+  {
+   "step": 1,
+   "usage": {
+    "prompt_tokens": 418,
+    "output_tokens": 44,
+    "seconds": 7.6171357,
+    "load_seconds": 6.9807603,
+    "prompt_seconds": 0.176611,
+    "write_seconds": 0.455542,
+    "prompt_per_second": 2366.783495931737,
+    "write_per_second": 96.58823994274951
+   },
+   "content": "",
+   "calls": [
+    {
+     "name": "calculate",
+     "known_tool": true,
+     "arguments_is_object": true,
+     "required_arguments": [
+      "expression"
+     ],
+     "missing": [],
+     "wrong_type": [],
+     "arguments": {
+      "expression": "30000 * 0.0002057 * 11838.92"
+     },
+     "usable": true
+    }
+   ],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false,
+   "loaded": [
+    {
+     "name": "qwen3:8b-q4_K_M",
+     "size": 5586592726,
+     "size_vram": 5586592726,
+     "context": 4096
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "usage": {
+    "prompt_tokens": 485,
+    "output_tokens": 46,
+    "seconds": 0.5345784,
+    "load_seconds": 0.0039339,
+    "prompt_seconds": 0.045962,
+    "write_seconds": 0.480863,
+    "prompt_per_second": 10552.19529176276,
+    "write_per_second": 95.66134221181501
+   },
+   "content": "The result of $30000 \\times 0.0002057 \\times 11838.92$ is approximately 73057.98.",
+   "calls": [],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  }
+ ],
+ "tool_calls_attempted": 1,
+ "tool_calls_usable": 1,
+ "after": [
+  {
+   "name": "qwen3:8b-q4_K_M",
+   "size": 5586592726,
+   "size_vram": 5586592726,
+   "context": 4096
+  }
+ ]
+}

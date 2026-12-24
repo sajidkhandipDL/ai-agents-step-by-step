@@ -1,0 +1,4 @@
+0.669  library.txt: Notebook computers can be borrowed at the front desk for up to four ho
+0.593  library.txt: A late book costs 500 so'm a day. After thirty days the library asks y
+0.572  trip.txt: Rooms are shared by two people. Tell Malika before Wednesday if you wa
+Answer: The notes don't say.

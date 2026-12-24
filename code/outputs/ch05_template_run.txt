@@ -1,0 +1,11 @@
+The string the model reads:
+<|im_start|>system
+You are a research assistant. Answer in one sentence.<|im_end|>
+<|im_start|>user
+Who won the 2026 FIFA World Cup?<|im_end|>
+<|im_start|>assistant
+
+As messages:  read 36 tokens
+  answer: The 2026 FIFA World Cup has not yet taken place, so no winner has been determined.
+As a string:  read 36 tokens
+  answer: The 2026 FIFA World Cup has not yet taken place, so no winner has been determined.

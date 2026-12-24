@@ -1,0 +1,12 @@
+PS> python -m skills_ref.cli validate ch10_skills_p2/skills/uzbek-alphabet-2026
+Valid skill: ch10_skills_p2\skills\uzbek-alphabet-2026
+(exit 0)
+
+PS> python -m skills_ref.cli validate ch10_skills_p3/uzbek-alphabet/skills/uzbek-2026-spelling
+Valid skill: ch10_skills_p3\uzbek-alphabet\skills\uzbek-2026-spelling
+(exit 0)
+
+PS> python -m skills_ref.cli validate ch10_skills_p3/uzbek-alphabet/skills/uzbek-alphabet-2026
+Valid skill: ch10_skills_p3\uzbek-alphabet\skills\uzbek-alphabet-2026
+(exit 0)
+

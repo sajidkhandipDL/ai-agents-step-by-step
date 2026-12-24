@@ -1,0 +1,46 @@
+{
+ "prompt": "Count from 1 to 120. Put each number on its own line, with nothing else on the line and no commentary.",
+ "which": "long",
+ "predict": 400,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 4096,
+  "num_predict": 400
+ },
+ "rows": [
+  {
+   "server": "lmstudio",
+   "wall_seconds": 3.356414199981373,
+   "prompt_tokens": 36,
+   "output_tokens": 372,
+   "own_write_per_second": 116.79242051819317,
+   "own_first_token_seconds": 0.10775,
+   "reply": "1  \n2  \n3  \n4  \n5  \n6  \n7  \n8  \n9  \n10  \n11  \n12  \n13  \n14  \n15  \n16  \n17  \n18  \n19  \n20  \n21  \n22  \n23  \n24  \n25  \n26  \n27  \n28  \n29  \n30  \n31  \n32  \n33  \n34  \n35  \n36  \n37  \n38  \n39  \n40  \n41  \n42  ",
+   "repeat": 1,
+   "cold": false
+  },
+  {
+   "server": "lmstudio",
+   "wall_seconds": 5.092172400036361,
+   "prompt_tokens": 36,
+   "output_tokens": 372,
+   "own_write_per_second": 117.06258115103124,
+   "own_first_token_seconds": 0.013619999999999998,
+   "reply": "1  \n2  \n3  \n4  \n5  \n6  \n7  \n8  \n9  \n10  \n11  \n12  \n13  \n14  \n15  \n16  \n17  \n18  \n19  \n20  \n21  \n22  \n23  \n24  \n25  \n26  \n27  \n28  \n29  \n30  \n31  \n32  \n33  \n34  \n35  \n36  \n37  \n38  \n39  \n40  \n41  \n42  ",
+   "repeat": 2,
+   "cold": false
+  },
+  {
+   "server": "lmstudio",
+   "wall_seconds": 3.222019500040915,
+   "prompt_tokens": 36,
+   "output_tokens": 372,
+   "own_write_per_second": 117.07942687253711,
+   "own_first_token_seconds": 0.012218,
+   "reply": "1  \n2  \n3  \n4  \n5  \n6  \n7  \n8  \n9  \n10  \n11  \n12  \n13  \n14  \n15  \n16  \n17  \n18  \n19  \n20  \n21  \n22  \n23  \n24  \n25  \n26  \n27  \n28  \n29  \n30  \n31  \n32  \n33  \n34  \n35  \n36  \n37  \n38  \n39  \n40  \n41  \n42  ",
+   "repeat": 3,
+   "cold": false
+  }
+ ]
+}

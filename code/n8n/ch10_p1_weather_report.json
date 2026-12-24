@@ -1,0 +1,88 @@
+{
+ "name": "Ch10 P1 Tashkent weather report",
+ "nodes": [
+  {
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "days",
+       "triggerAtHour": 8
+      }
+     ]
+    }
+   },
+   "name": "Every day at 8:00",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    0,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=41.2995&longitude=69.2401&current=temperature_2m,relative_humidity_2m,wind_speed_10m&timezone=Asia%2FTashkent",
+    "options": {}
+   },
+   "name": "Get Tashkent weather",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.5,
+   "position": [
+    220,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "mode": "manual",
+    "assignments": {
+     "assignments": [
+      {
+       "id": "r1",
+       "name": "report",
+       "value": "={{ 'Tashkent, ' + $json.current.time.replace('T', ' ') + ': ' + $json.current.temperature_2m + ' °C, humidity ' + $json.current.relative_humidity_2m + '%, wind ' + $json.current.wind_speed_10m + ' km/h' }}",
+       "type": "string"
+      }
+     ]
+    },
+    "options": {}
+   },
+   "name": "Write the report",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.5,
+   "position": [
+    440,
+    0
+   ]
+  }
+ ],
+ "connections": {
+  "Every day at 8:00": {
+   "main": [
+    [
+     {
+      "node": "Get Tashkent weather",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Tashkent weather": {
+   "main": [
+    [
+     {
+      "node": "Write the report",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "timezone": "Asia/Tashkent"
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "model": "qwen3:8b-q4_K_M",
+ "wire": "ollama",
+ "port": 11434,
+ "think": "false",
+ "tools": "hard",
+ "question_key": "firstgoal",
+ "question": "Who scored Uzbekistan's first goal at a FIFA World Cup?",
+ "cold": true,
+ "tag": "r2",
+ "answer": "The first goal for Uzbekistan at the 2026 FIFA World Cup was scored by Abdulhamid Muminov in their match against DR Congo. This information is derived from the group stage details of the 2026 FIFA World Cup.",
+ "wall_seconds": 12.178668699983973,
+ "steps": [
+  {
+   "step": 1,
+   "usage": {
+    "prompt_tokens": 516,
+    "output_tokens": 48,
+    "seconds": 9.9570055,
+    "load_seconds": 9.2431577,
+    "prompt_seconds": 0.21127,
+    "write_seconds": 0.4984,
+    "prompt_per_second": 2442.3723197803756,
+    "write_per_second": 96.30818619582665
+   },
+   "content": "",
+   "calls": [
+    {
+     "name": "search_articles",
+     "known_tool": true,
+     "arguments_is_object": true,
+     "required_arguments": [
+      "query",
+      "results",
+      "language",
+      "extracts"
+     ],
+     "missing": [],
+     "wrong_type": [],
+     "arguments": {
+      "query": "Uzbekistan's first goal at a FIFA World Cup",
+      "results": 5,
+      "language": "en",
+      "extracts": true
+     },
+     "usable": true,
+     "id": "call_rtvwl5xm"
+    }
+   ],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false,
+   "loaded": [
+    {
+     "name": "qwen3:8b-q4_K_M",
+     "size": 5586592726,
+     "size_vram": 5586592726,
+     "context": 4096
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "usage": {
+    "prompt_tokens": 1422,
+    "output_tokens": 53,
+    "seconds": 0.8938173,
+    "load_seconds": 0.0043558,
+    "prompt_seconds": 0.297514,
+    "write_seconds": 0.582247,
+    "prompt_per_second": 4779.607010090282,
+    "write_per_second": 91.02666050662349
+   },
+   "content": "The first goal for Uzbekistan at the 2026 FIFA World Cup was scored by Abdulhamid Muminov in their match against DR Congo. This information is derived from the group stage details of the 2026 FIFA World Cup.",
+   "calls": [],
+   "pushed_back": false,
+   "prose_looks_like_a_call": false
+  }
+ ],
+ "tool_calls_attempted": 1,
+ "tool_calls_usable": 1,
+ "after": [
+  {
+   "name": "qwen3:8b-q4_K_M",
+   "size": 5586592726,
+   "size_vram": 5586592726,
+   "context": 4096
+  }
+ ]
+}

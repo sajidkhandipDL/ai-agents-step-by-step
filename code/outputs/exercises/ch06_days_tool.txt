@@ -1,0 +1,6 @@
+Question: How many days are there from June 5, 2025 to July 19, 2026?
+step 1: read 572 tokens, wrote 44, 0.6 s
+  tool call: {"name": "days_between", "arguments": {"start": "2025-06-05", "end": "2026-07-19"}}
+  tool result: 409 days from 2025-06-05 to 2026-07-19 ...
+step 2: read 657 tokens, wrote 31, 0.5 s
+Answer: There are 409 days from June 5, 2025, to July 19, 2026.

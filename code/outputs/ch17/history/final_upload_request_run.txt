@@ -1,0 +1,32 @@
+POST https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status
+Authorization: Bearer <A TOKEN FOR https://www.googleapis.com/auth/youtube.upload GOES HERE>
+Content-Type: application/json; charset=UTF-8
+Content-Length: 313
+X-Upload-Content-Length: 59827
+X-Upload-Content-Type: video/mp4
+
+{
+ "snippet": {
+  "title": "Saturday at the club, in ten seconds",
+  "description": "Made by a program that reads a folder of pictures and a caption file.",
+  "tags": [
+   "slideshow",
+   "automation"
+  ],
+  "categoryId": "22"
+ },
+ "status": {
+  "privacyStatus": "private",
+  "selfDeclaredMadeForKids": false
+ }
+}
+
+1. The reply is 200 with a Location: header. That URL is the upload session, and it is the only thing the next step needs.
+2. PUT the 59827 bytes of week.mp4 to that URL, with Content-Length set to the same number and Content-Type video/mp4.
+3. A 200 or 201 carries the video resource. A 308 Resume Incomplete means carry on: ask with Content-Range bytes */59827 to find out how far it got.
+4. One upload costs 1 unit of a 100-a-day bucket, so this automation can run a hundred times before midnight Pacific.
+
+NOT SENT. One line is missing and this program cannot supply it:
+  Authorization: Bearer <token>
+A token for https://www.googleapis.com/auth/youtube.upload is got by signing in, which is a person's job.
+written to outputs\ch17\prepared_upload.json

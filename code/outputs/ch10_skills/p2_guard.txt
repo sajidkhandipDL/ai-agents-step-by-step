@@ -1,0 +1,10 @@
+references/letters.md
+  -> # The 2026 Uzbek Latin alphabet: the letters
+references/../SKILL.md
+  -> ---
+../../../ch10_skills_agent.py
+  -> Error: ../../../ch10_skills_agent.py is outside the uzbek-alphabet-2026 skill's folder.
+C:/Windows/win.ini
+  -> Error: C:/Windows/win.ini is outside the uzbek-alphabet-2026 skill's folder.
+references/missing.md
+  -> Error: the uzbek-alphabet-2026 skill has no file references/missing.md.

@@ -1,0 +1,7 @@
+  #       at  dir what                           id   bytes
+  1    0.014  --- {'server_command': ['npx.cmd', '-y', '@modelcontextprotocol/server-filesystem@2.3.0', 'C:\\Users\\<name>\\ch16\\sandbox']}
+  2    0.015  --> server/discover                 0     296
+  3    9.953  --> initialize                      1     203
+  4   34.213  <-- result                          0     308
+
+lines: 3   host to server: 499 bytes   server to host: 308 bytes

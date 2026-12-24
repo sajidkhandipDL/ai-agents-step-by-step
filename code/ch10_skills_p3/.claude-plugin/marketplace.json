@@ -1,0 +1,11 @@
+{
+  "name": "book-skills",
+  "owner": {"name": "AI Agents, Step by Step"},
+  "plugins": [
+    {
+      "name": "uzbek-alphabet",
+      "source": "./uzbek-alphabet",
+      "description": "Uzbek spelling for the 2026 Latin alphabet: two skills and a local MCP server."
+    }
+  ]
+}

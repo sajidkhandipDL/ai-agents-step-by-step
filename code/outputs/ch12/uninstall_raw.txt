@@ -1,0 +1,25 @@
+﻿Uninstall of Chapter 12 tools, 2026-11-12 21:20 (Windows PowerShell 5.1, from E:\Research\ai-agents-book)
+> .venv\Scripts\python -m pip uninstall -y playwright greenlet pyee
+Found existing installation: playwright 1.64.1
+Uninstalling playwright-1.64.1:
+  Successfully uninstalled playwright-1.64.1
+Found existing installation: greenlet 3.5.6
+Uninstalling greenlet-3.5.6:
+  Successfully uninstalled greenlet-3.5.6
+Found existing installation: pyee 14.0.0
+Uninstalling pyee-14.0.0:
+  Successfully uninstalled pyee-14.0.0
+> Remove-Item -Recurse -Force .venv-browseruse    # before: 21287 files, 289.8 MiB
+> Remove-Item -Recurse -Force C:\Users\<name>\AppData\Local\npm-cache\_npx\381cec31605a419a    # before: 194 files, 17.9 MiB
+> Remove-Item -Recurse -Force C:\Users\<name>\AppData\Local\ms-playwright    # before: 1 files, 0.0 MiB
+> Remove-Item -Recurse -Force C:\Users\<name>\.config\browseruse    # before: 0 files, 0.0 MiB
+> Remove-Item C:\Users\<name>\.config    # empty, created with browseruse on 2026-10-27 22:51
+> Get-ChildItem $env:TEMP -Directory -Filter 'browser-use-*' | Remove-Item -Recurse -Force    # before: 28 folders (19 downloads, 9 temporary profiles), 3088 files, 251.4 MiB
+--- checks
+Test-Path .venv-browseruse -> False
+Test-Path C:\Users\<name>\AppData\Local\npm-cache\_npx\381cec31605a419a -> False
+Test-Path C:\Users\<name>\AppData\Local\ms-playwright -> False
+Test-Path C:\Users\<name>\.config\browseruse -> False
+Test-Path C:\Users\<name>\.config -> False
+browser-use-* folders left in TEMP: 0
+pip show playwright greenlet pyee -> WARNING: Package(s) not found: greenlet, playwright, pyee

@@ -1,0 +1,23 @@
+=== 4B: card then cores ===
+qwen3:4b-instruct gpu r1: 139.55 tokens/s, 372 tokens, 7.62 s wall
+qwen3:4b-instruct gpu r2: 140.74 tokens/s, 372 tokens, 7.4 s wall
+qwen3:4b-instruct cpu r1: 22.93 tokens/s, 372 tokens, 18.29 s wall
+qwen3:4b-instruct cpu r2: 23.13 tokens/s, 372 tokens, 18.12 s wall
+wrote outputs\ch15\cpu_floor.json
+qwen3:4b-instruct gpu: 139.55 to 140.74 tokens a second
+qwen3:4b-instruct cpu: 22.93 to 23.13 tokens a second
+
+=== 0.6B and 1.7B ===
+qwen3:0.6b gpu r1: 250.39 tokens/s, 40960 tokens, 165.8 s wall
+qwen3:0.6b gpu r2: 249.56 tokens/s, 40960 tokens, 166.15 s wall
+qwen3:0.6b cpu r1: 97.56 tokens/s, 771 tokens, 8.77 s wall
+qwen3:0.6b cpu r2: 97.71 tokens/s, 771 tokens, 8.75 s wall
+qwen3:1.7b gpu r1: 225.96 tokens/s, 1498 tokens, 9.86 s wall
+qwen3:1.7b gpu r2: 226.56 tokens/s, 1498 tokens, 9.65 s wall
+qwen3:1.7b cpu r1: 43.43 tokens/s, 1486 tokens, 35.39 s wall
+qwen3:1.7b cpu r2: 42.78 tokens/s, 1486 tokens, 35.9 s wall
+wrote outputs\ch15\cpu_floor_small.json
+qwen3:0.6b gpu: 249.56 to 250.39 tokens a second
+qwen3:0.6b cpu: 97.56 to 97.71 tokens a second
+qwen3:1.7b gpu: 225.96 to 226.56 tokens a second
+qwen3:1.7b cpu: 42.78 to 43.43 tokens a second

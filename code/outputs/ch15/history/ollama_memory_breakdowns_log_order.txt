@@ -1,0 +1,30 @@
+Memory breakdowns printed by Ollama 0.40.16 while this chapter's runs
+loaded each quantization of Qwen3-4B-Instruct-2507 at num_ctx 4096.
+Taken from %LOCALAPPDATA%\Ollama\server.log on 2026-11-17, one line per
+distinct total, in the order the file holds them. Nothing is edited.
+
+Columns, from the header the server prints above each one:
+  total = free + (self = model + context + compute) + unaccounted
+
+common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16140 + ( 887 =   409 +     448 +      30) +        -723 |
+common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16140 + (1171 =   603 +     448 +     120) +       -1008 |
+common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16140 + (1627 =  1123 +     448 +      56) +       -1463 |
+common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16140 + (3032 =  2375 +     576 +      81) +       -2869 |
+common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16140 + (4733 =  4076 +     576 +      81) +       -4569 |
+common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16140 + (5327 =  4643 +     576 +     108) +       -5163 |
+common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16140 + (8329 =  7672 +     576 +      81) +       -8165 |
+
+Read off those lines:
+  self   887 MiB = weights   409 + context  448 + compute  30
+  self  1171 MiB = weights   603 + context  448 + compute 120
+  self  1627 MiB = weights  1123 + context  448 + compute  56
+  self  3032 MiB = weights  2375 + context  576 + compute  81
+  self  4733 MiB = weights  4076 + context  576 + compute  81
+  self  5327 MiB = weights  4643 + context  576 + compute 108
+  self  8329 MiB = weights  7672 + context  576 + compute  81
+
+The context column reads 576 MiB for all three quantizations of the
+same 4B model - 2,375, 4,076 and 7,672 MiB of weights - and for the 8B,
+which has the same attention shape. The three smaller models give 448.
+So the key-value cache is decided by the model's shape and the context
+length, and not by the quantization of the weights.

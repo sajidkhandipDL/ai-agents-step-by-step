@@ -1,0 +1,14 @@
+$ -X utf8 ch15_bench.py --model qwen3:8b-q4_K_M --question firstgoal --tag r1 --cold --think false --tools easy
+model: qwen3:8b-q4_K_M  wire: ollama  port: 11434  think: false  tools: easy  question: firstgoal
+Question: Who scored Uzbekistan's first goal at a FIFA World Cup?
+step 1: read 401 tokens, wrote 31, 7.2 s
+  tool call: {"name": "wikipedia_search", "arguments": {"query": "Uzbekistan's first goal at a FIFA World Cup"}}
+  usable: True
+  tool result: 2026 FIFA World Cup Group J: Group J of the 2026 FIFA World Cup took place from June 16 to 27, 2026. The group consisted of defending champions Argent ...
+step 2: read 938 tokens, wrote 57, 0.8 s
+Answer: The first goal for Uzbekistan at the 2026 FIFA World Cup was scored by Abdulaziz Mamasoyev in their match against DR Congo. This information is derived from the group stage results and goal contributions of the 2026 FIFA World Cup.
+wall: 9.3 s  steps: 2
+tool calls: 1 attempted, 1 usable; push-backs: 0
+wrote outputs\ch15\bench_firstgoal_qwen3_8b_q4_k_m_ollama_r1.json
+
+exit: 0  batch seconds: 13.5

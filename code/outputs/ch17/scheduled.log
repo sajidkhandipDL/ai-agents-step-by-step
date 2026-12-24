@@ -1,0 +1,42 @@
+---- 20/11/2026 13:27:39.99 starting 
+pipeline run 20261120T082740Z
+total 1.99 s
+  read_mail: 1.21 s in 1 call(s)
+  render: 0.7 s in 1 call(s)
+  prepare_upload: 0.0 s in 1 call(s)
+  report: 0.04 s in 1 call(s)
+A render request from lola@club.test came in: Five pictures from Saturday, please render
+
+Rendered 5 pictures into pipeline.mp4: 10.0 seconds, 300 frames, 1280x720, 59827 bytes.
+ffmpeg took 0.59 s over 5 segments and 0.07 s to join them.
+
+The upload request is built and NOT sent. It is a POST to
+  https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status
+with 59827 bytes of video behind it, and it is missing one line:
+  Authorization: Bearer <token>
+Supplying that line means signing in, so it is yours to do. The whole request is saved as pipeline_upload_request_20261120T082740Z.json.
+---- 20/11/2026 13:27:42.10 exit 0 
+---- 20/11/2026 13:31:00.74 starting 
+pipeline run 20261120T083100Z
+total 1.71 s
+  read_mail: 1.71 s in 1 call(s)
+no render request waiting
+---- 20/11/2026 13:31:02.55 exit 0 
+---- 20/11/2026 13:41:00.55 starting 
+pipeline run 20261120T084100Z
+total 5.93 s
+  read_mail: 5.25 s in 1 call(s)
+  render: 0.65 s in 1 call(s)
+  prepare_upload: 0.0 s in 1 call(s)
+  report: 0.04 s in 1 call(s)
+A render request from lola@club.test came in: Can you cut last week's five photos?
+
+Rendered 5 pictures into pipeline.mp4: 10.0 seconds, 300 frames, 1280x720, 59827 bytes.
+ffmpeg took 0.59 s over 5 segments and 0.04 s to join them.
+
+The upload request is built and NOT sent. It is a POST to
+  https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status
+with 59827 bytes of video behind it, and it is missing one line:
+  Authorization: Bearer <token>
+Supplying that line means signing in, so it is yours to do. The whole request is saved as pipeline_upload_request_20261120T084100Z.json.
+---- 20/11/2026 13:41:06.60 exit 0 

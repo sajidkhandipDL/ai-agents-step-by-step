@@ -1,0 +1,20 @@
+2026-11-20 13:06:43,505 DEBUG            util.GreenMail| GreenMail version: 2.1.15
+2026-11-20 13:06:43,545 DEBUG            util.GreenMail| OpenJDK 64-Bit Server VM Microsoft 21.0.13.1+2-LTS
+2026-11-20 13:06:43,546 DEBUG            util.GreenMail| file.encoding : UTF-8
+2026-11-20 13:06:43,551 INFO  GreenMailStandaloneRunner| Starting GreenMail standalone v2.1.15 using [ServerSetup{port=3025, bindAddress='127.0.0.1', protocol='smtp', readTimeout=-1, connectionTimeout=-1, writeTimeout=-1, verbose=true, serverStartupTimeout=2000, mailProperties={}}, ServerSetup{port=3465, bindAddress='127.0.0.1', protocol='smtps', readTimeout=-1, connectionTimeout=-1, writeTimeout=-1, verbose=true, serverStartupTimeout=2000, mailProperties={}}, ServerSetup{port=3110, bindAddress='127.0.0.1', protocol='pop3', readTimeout=-1, connectionTimeout=-1, writeTimeout=-1, verbose=true, serverStartupTimeout=2000, mailProperties={}}, ServerSetup{port=3995, bindAddress='127.0.0.1', protocol='pop3s', readTimeout=-1, connectionTimeout=-1, writeTimeout=-1, verbose=true, serverStartupTimeout=2000, mailProperties={}}, ServerSetup{port=3143, bindAddress='127.0.0.1', protocol='imap', readTimeout=-1, connectionTimeout=-1, writeTimeout=-1, verbose=true, serverStartupTimeout=2000, mailProperties={}}, ServerSetup{port=3993, bindAddress='127.0.0.1', protocol='imaps', readTimeout=-1, connectionTimeout=-1, writeTimeout=-1, verbose=true, serverStartupTimeout=2000, mailProperties={}}]
+2026-11-20 13:06:43,558 DEBUG           pop3.Pop3Server| Started pop3:127.0.0.1:3110
+2026-11-20 13:06:43,558 DEBUG           imap.ImapServer| Started imap:127.0.0.1:3143
+2026-11-20 13:06:43,558 DEBUG           smtp.SmtpServer| Started smtp:127.0.0.1:3025
+2026-11-20 13:06:43,595 DEBUG mmySSLServerSocketFactory| Loading keystore from resource greenmail.p12 ...
+2026-11-20 13:06:43,680 DEBUG           imap.ImapServer| Started imaps:127.0.0.1:3993
+2026-11-20 13:06:43,680 DEBUG           smtp.SmtpServer| Started smtps:127.0.0.1:3465
+2026-11-20 13:06:43,680 DEBUG           pop3.Pop3Server| Started pop3s:127.0.0.1:3995
+2026-11-20 13:06:43,681 DEBUG            util.GreenMail| Started services, performing check if all up
+2026-11-20 13:06:43,681 DEBUG          user.UserManager| Creating user agent@desk.test
+2026-11-20 13:06:43,683 DEBUG          user.UserManager| Creating user reader@desk.test
+2026-11-20 13:06:43,684 DEBUG          user.UserManager| Creating user lola@club.test
+2026-11-20 13:06:43,684 DEBUG          user.UserManager| Creating user team@fergana-news.test
+2026-11-20 13:06:43,684 DEBUG          user.UserManager| Creating user sardor@school.test
+2026-11-20 13:06:43,767 INFO  GreenMailStandaloneRunner| Starting GreenMail API server at http://127.0.0.1:8080/
+2026-11-20 13:06:43,880 WARN           wadl.WadlFeature| JAXBContext implementation could not be found. WADL feature is disabled.
+2026-11-20 13:06:43,919 WARN           inject.Providers| A provider com.icegreen.greenmail.standalone.GreenMailApiResource registered in SERVER runtime does not implement any provider interfaces applicable in the SERVER runtime. Due to constraint configuration problems the provider com.icegreen.greenmail.standalone.GreenMailApiResource will be ignored. 

@@ -1,0 +1,26 @@
+Project 1 Step 7, run again on 2026-11-17 with the model named
+explicitly, because the first run used ch15_client.py's default tag and
+a reader who has not done Chapter 3 does not have it.
+
+The command, from code\, with the heavy-compute lock held:
+  ..\.venv\Scripts\python.exe -X utf8 -c "import ch15_client as c;
+   print(c.chat([{'role':'user','content':'hi'}],
+   model='qwen3:4b-instruct-2507-q4_K_M',
+   options={'num_ctx': 32768})[1])"
+
+What it returned:
+  {'prompt_tokens': 9, 'output_tokens': 12, 'seconds': 5.3079133,
+   'load_seconds': 5.1442901, 'prompt_seconds': 0.078508,
+   'write_seconds': 0.082802, 'prompt_per_second': 114.63799867529424,
+   'write_per_second': 144.92403565131278}
+
+The last lines of %LOCALAPPDATA%\Ollama\server.log afterwards:
+  llama_context: n_ctx                 = 32768
+  llama_kv_cache:      ROCm0 KV buffer size =  4608.00 MiB
+  slot   load_model: id  0 | task -1 | new slot, n_ctx = 32768
+
+Section 15.3's arithmetic for a 32,768-token window is 144 KiB a token
+times 32,768, which is 4,608 MiB. The server loaded it at 4608.00 MiB,
+the same figure the first run got under the other tag name, which is
+what you would expect of one file under two names.
+The model was unloaded again with ollama stop.

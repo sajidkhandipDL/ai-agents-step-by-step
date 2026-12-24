@@ -1,0 +1,16 @@
+Question: Find two recent arXiv papers on language model agents in agent-based simulation. Give their titles, authors, and dates.
+step 1: read 462 tokens, wrote 26, 1.4 s
+  tool call: {"name": "arxiv_search", "arguments": {"query": "language model agents agent-based simulation"}}
+  tool result: Large Language Models Empowered Agent-based Modeling and Simulation: A Survey and Perspectives (Chen Gao, Xiaochong Lan, Nian Li et al., 2023-12-19) h ...
+step 2: read 843 tokens, wrote 177, 8.6 s
+Answer: Here are two recent arXiv papers on language model agents in agent-based simulation:
+
+1. **Title**: Large Language Models Empowered Agent-based Modeling and Simulation: A Survey and Perspectives  
+   **Authors**: Chen Gao, Xiaochong Lan, Nian Li et al.  
+   **Date**: December 19, 2023  
+   **Link**: http://arxiv.org/abs/2312.11970v1  
+
+2. **Title**: A Large Language Model-based multi-agent manufacturing system for intelligent shopfloor  
+   **Authors**: Zhen Zhao, Dunbing Tang, Changchun Liu et al.  
+   **Date**: May 27, 2024  
+   **Link**: http://arxiv.org/abs/2405.16887v2

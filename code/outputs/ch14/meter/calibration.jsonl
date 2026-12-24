@@ -1,0 +1,1 @@
+{"role": "calibration", "path": "/api/chat", "status": 200, "arrived": 5.516, "finished": 10.313, "wall_seconds": 4.797, "request_bytes": 187, "model": "qwen3:4b-instruct", "options": {"temperature": 0, "seed": 42, "num_ctx": 4096}, "tools": 0, "messages": 1, "format_keys": [], "kind": "draft", "prompt_tokens": 15, "output_tokens": 3, "model_seconds": 4.796}

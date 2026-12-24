@@ -1,0 +1,14 @@
+$ -X utf8 ch15_bench.py --model qwen3:0.6b --question qualify --tag r1 --cold --think false
+model: qwen3:0.6b  wire: ollama  port: 11434  think: false  question: qualify
+Question: When did Uzbekistan first qualify for a FIFA World Cup, and who were its group opponents?
+step 1: read 407 tokens, wrote 27, 2.1 s
+  tool call: {"name": "wikipedia_search", "arguments": {"query": "Uzbekistan FIFA World Cup qualifiers"}}
+  usable: True
+  tool result: 2026 FIFA World Cup: The 2026 FIFA World Cup was the 23rd FIFA World Cup, the quadrennial international men's soccer championship contested by the nat ...
+step 2: read 900 tokens, wrote 47, 0.2 s
+Answer: The Uzbekistan first qualified for the 2026 FIFA World Cup in 2026, with its group opponents being Mexico and the United States. The article used the Wikipedia search tool to find the relevant information.
+wall: 3.5 s  steps: 2
+tool calls: 1 attempted, 1 usable; push-backs: 0
+wrote outputs\ch15\bench_qualify_qwen3_0_6b_ollama_r1.json
+
+exit: 0  batch seconds: 7.6

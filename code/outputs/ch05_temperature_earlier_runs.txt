@@ -1,0 +1,12 @@
+Console output of the two earlier runs of ch05_temperature.py, October 25, 2026,
+copied from the window. The script then printed all five names on one
+line; it was changed to print one name per line and run again
+(outputs/ch05_temperature_run.txt). The model calls were the same.
+
+First run:
+temperature 0, seed 42   1 different: Researcher's Pathway Program | Researcher's Pathway Program | Researcher's Pathway Program | Researcher's Pathway Program | Researcher's Pathway Program
+model defaults           3 different: Researcher's Pathway Program | Researcher's Pathway Program | Intellective Initiative | Researcher's Pathway Program | Intellectual Catalyst Program
+
+Second run:
+temperature 0, seed 42   1 different: Researcher's Pathway Program | Researcher's Pathway Program | Researcher's Pathway Program | Researcher's Pathway Program | Researcher's Pathway Program
+model defaults           4 different: Innovateurs Research Assistant Program | Innovateurs Research Assistant Program | Intellect Scholars Program | Insight Scholars Program | Researcher's Pathway Program

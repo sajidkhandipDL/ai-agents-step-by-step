@@ -1,0 +1,21 @@
+test_a_bare_command_is_refused (__main__.TestSettings.test_a_bare_command_is_refused) ... usage: ch13_assistant [-h] [--config CONFIG] [--log LOG] [--model MODEL]
+                      [--num-ctx NUM_CTX] [--max-steps MAX_STEPS] [--no-check]
+                      {ask,config} ...
+ch13_assistant: error: the following arguments are required: command
+ok
+test_a_missing_file_leaves_the_defaults (__main__.TestSettings.test_a_missing_file_leaves_the_defaults) ... ok
+test_an_unknown_setting_stops_the_program (__main__.TestSettings.test_an_unknown_setting_stops_the_program) ... ok
+test_ask_needs_a_question (__main__.TestSettings.test_ask_needs_a_question) ... usage: ch13_assistant ask [-h] question
+ch13_assistant ask: error: the following arguments are required: question
+ok
+test_each_source_wins_in_turn (__main__.TestSettings.test_each_source_wins_in_turn) ... ok
+test_an_answer_with_no_tool_is_sent_back (__main__.TestTheLoop.test_an_answer_with_no_tool_is_sent_back)
+Chapter 6's PUSH_BACK rule, without the model. ... ok
+test_an_unknown_tool_comes_back_as_text (__main__.TestTheLoop.test_an_unknown_tool_comes_back_as_text) ... ok
+test_answer_after_a_tool_is_accepted (__main__.TestTheLoop.test_answer_after_a_tool_is_accepted) ... ok
+test_it_gives_up_after_max_steps (__main__.TestTheLoop.test_it_gives_up_after_max_steps) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.016s
+
+OK

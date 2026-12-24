@@ -1,0 +1,36 @@
+Skills: uzbek-2026-spelling, glossary-entry
+
+Question: Add 'context window' to my glossary.
+step 1: read 485 tokens, wrote 23, 7.4 s
+  call: {"name": "load_skill", "arguments": {"name": "glossary-entry"}}
+  result: # Glossary entry  Write the entry in exactly four lines:  1. Term: the ...
+step 2: read 617 tokens, wrote 56, 0.5 s
+Loaded: ['glossary-entry']
+Answer:
+Term: context window  
+Meaning: The portion of text a model can see and use to generate responses.  
+Example: The model uses the context window to understand the conversation history.  
+Not to be confused with: training data, which is used to teach the model.
+Four-line layout: True
+
+Question: I need a glossary entry for 'tool call'.
+step 1: read 486 tokens, wrote 63, 0.5 s
+Loaded: -
+Answer:
+*glossary-entry*
+**Tool Call**: A term used to describe the process of invoking or using a specific function or tool within a system or application. It refers to the mechanism by which a user or program requests a particular action or service from a software component or external resource.
+*end glossary-entry*
+Four-line layout: False
+
+Question: /glossary-entry tool call
+step 1: read 587 tokens, wrote 23, 0.2 s
+  call: {"name": "load_skill", "arguments": {"name": "glossary-entry"}}
+  result: # Glossary entry  Write the entry in exactly four lines:  1. Term: the ...
+step 2: read 719 tokens, wrote 57, 0.4 s
+Loaded: ['glossary-entry']
+Answer:
+Term: shohida  
+Meaning: A person who gives their life to protect something important.  
+Example: The soldier showed his shohida by standing guard during the attack.  
+Not to be confused with: shohida, which means sacrifice, not a person.
+Four-line layout: True

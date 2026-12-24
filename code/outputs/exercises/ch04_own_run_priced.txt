@@ -1,0 +1,5 @@
+Model calls:     3
+Tokens read:     1,349  cost $0.000135
+Tokens written:  138  cost $0.000069
+One run:         $0.000204
+1,000 runs:      $0.20

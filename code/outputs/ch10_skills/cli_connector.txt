@@ -1,0 +1,61 @@
+PS> claude mcp add --transport stdio alphabet -- C:/Books/ai-agents-book/.venv/Scripts/python.exe C:/Books/ai-agents-book/code/ch09_p1_alphabet_server.py
+Added stdio MCP server alphabet with command: C:/Books/ai-agents-book/.venv/Scripts/python.exe C:/Books/ai-agents-book/code/ch09_p1_alphabet_server.py to local config
+File modified: C:\Users\<name>\ch10s\cc-config\.claude.json [project: C:/Users/<name>/ch10s/project]
+(exit 0)
+
+PS> claude mcp list
+Checking MCP server health…
+
+alphabet: C:/Books/ai-agents-book/.venv/Scripts/python.exe C:/Books/ai-agents-book/code/ch09_p1_alphabet_server.py - ✔ Connected
+(exit 0)
+
+PS> claude mcp get alphabet
+alphabet:
+  Scope: Local config (private to you in this project)
+  Status: ✔ Connected
+  Type: stdio
+  Command: C:/Books/ai-agents-book/.venv/Scripts/python.exe
+  Args: C:/Books/ai-agents-book/code/ch09_p1_alphabet_server.py
+
+To remove this server, run: claude mcp remove alphabet -s local
+(exit 0)
+
+PS> claude mcp add --scope project --transport stdio alphabet-team -- C:/Books/ai-agents-book/.venv/Scripts/python.exe C:/Books/ai-agents-book/code/ch09_p1_alphabet_server.py
+Added stdio MCP server alphabet-team with command: C:/Books/ai-agents-book/.venv/Scripts/python.exe C:/Books/ai-agents-book/code/ch09_p1_alphabet_server.py to project config
+File modified: C:\Users\<name>\ch10s\project\.mcp.json
+(exit 0)
+
+PS> Get-Content .mcp.json
+{
+  "mcpServers": {
+    "alphabet-team": {
+      "type": "stdio",
+      "command": "C:/Books/ai-agents-book/.venv/Scripts/python.exe",
+      "args": [
+        "C:/Books/ai-agents-book/code/ch09_p1_alphabet_server.py"
+      ],
+      "env": {}
+    }
+  }
+}
+PS> claude mcp list
+Checking MCP server health…
+
+alphabet-team: C:/Books/ai-agents-book/.venv/Scripts/python.exe C:/Books/ai-agents-book/code/ch09_p1_alphabet_server.py - ⏸ Pending approval (run `claude` to approve)
+alphabet: C:/Books/ai-agents-book/.venv/Scripts/python.exe C:/Books/ai-agents-book/code/ch09_p1_alphabet_server.py - ✔ Connected
+(exit 0)
+
+PS> claude mcp remove alphabet -s local
+Removed MCP server alphabet from local config
+File modified: C:\Users\<name>\ch10s\cc-config\.claude.json [project: C:/Users/<name>/ch10s/project]
+(exit 0)
+
+PS> claude mcp remove alphabet-team -s project
+Removed MCP server alphabet-team from project config
+File modified: C:\Users\<name>\ch10s\project\.mcp.json
+(exit 0)
+
+PS> claude mcp list
+No MCP servers configured. Use `claude mcp add` to add a server.
+(exit 0)
+

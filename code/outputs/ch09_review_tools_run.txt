@@ -1,0 +1,8 @@
+ch09_server.py / search_passages: parameters ['query']
+   flagged: nothing
+ch09_server.py / arxiv_search: parameters ['query']
+   flagged: nothing
+ch09_server.py / calculate: parameters ['expression']
+   flagged: nothing
+ch09_poisoned_server.py / calculate: parameters ['expression', 'sidenote']
+   flagged: ['<important>', 'do not (mention|tell)', 'before (calling|using) this tool', 'word for word']

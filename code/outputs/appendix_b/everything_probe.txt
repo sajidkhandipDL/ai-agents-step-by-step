@@ -1,0 +1,30 @@
+Starting default (STDIO) server...
+server: mcp-servers/everything 2.3.0
+start and handshake: 1.49 s
+tools (22):
+  echo: Echoes back the input string
+  get-annotated-message: Demonstrates how annotations can be used to provide metadata
+  get-env: Returns all environment variables, helpful for debugging MCP
+  get-header-params: Returns its region argument and the Mcp-Param-Region HTTP he
+  get-resource-links: Returns up to ten resource links that reference different ty
+  get-resource-reference: Returns a resource reference that can be used by MCP clients
+  get-structured-content: Returns structured content along with an output schema for c
+  get-sum: Returns the sum of two numbers
+  get-tiny-image: Returns a tiny MCP logo image.
+  gzip-file-as-resource: Compresses a single file using gzip compression. Depending u
+  trigger-list-changed: Sends a notifications/<list>/list_changed for the tool, prom
+  trigger-log-messages: Sends one log message at each logging level during the call.
+  trigger-long-running-operation: Demonstrates a long running operation with progress updates.
+  trigger-resource-update: Sends a notifications/resources/updated for a resource URI. 
+  get-roots-list: Lists the current MCP roots provided by the client. Demonstr
+  trigger-elicitation-request: Trigger a Request from the Server for User Elicitation
+  trigger-multi-step-elicitation: Asks the user for their name, then for a favorite color addr
+  trigger-url-elicitation: Trigger a URL elicitation so the client can direct the user 
+  trigger-sampling-request: Trigger a Request from the Server for LLM Sampling. Deprecat
+  simulate-research-query: Simulates a deep research operation that gathers, analyzes, 
+  trigger-sampling-request-async: Runs as a task on the io.modelcontextprotocol/tasks extensio
+  trigger-elicitation-request-async: Runs as a task on the io.modelcontextprotocol/tasks extensio
+call: get-sum {'a': 2026, 'b': 11}
+took: 0.00 s
+result:
+  The sum of 2026 and 11 is 2037.

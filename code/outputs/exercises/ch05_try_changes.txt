@@ -1,0 +1,13 @@
+== 2. Temperature 1.5
+    Innovate & Assist
+    Research Rising
+    BrightPath Research Assistant Program
+    Intellectual Spark Program
+    BrightPath Research Assistants
+
+== 3. A fourth key that allows two words
+Who won the 2026 FIFA World Cup?               high  right
+When did Uzbekistan first qualify for a FIFA   high  WRONG
+In which years was the robot Shakey develope   high  WRONG
+What was the final score of AlphaGo's match    high  WRONG
+Who created TD-Gammon?                         high  right

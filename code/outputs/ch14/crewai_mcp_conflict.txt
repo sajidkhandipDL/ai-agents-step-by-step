@@ -1,0 +1,47 @@
+Collecting crewai==1.15.41
+  Using cached crewai-1.15.41-py3-none-any.whl.metadata (36 kB)
+Collecting mcp==2.3.0
+  Using cached mcp-2.3.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting aiofiles~=24.1.0 (from crewai==1.15.41)
+  Using cached aiofiles-24.1.0-py3-none-any.whl.metadata (10 kB)
+Collecting aiosqlite~=0.21.0 (from crewai==1.15.41)
+  Using cached aiosqlite-0.21.0-py3-none-any.whl.metadata (4.3 kB)
+Collecting appdirs~=1.4.4 (from crewai==1.15.41)
+  Using cached appdirs-1.4.4-py2.py3-none-any.whl.metadata (9.0 kB)
+Collecting cel-python<0.6,>=0.5.0 (from crewai==1.15.41)
+  Using cached cel_python-0.5.0-py3-none-any.whl.metadata (8.0 kB)
+Collecting chromadb~=1.5.9 (from crewai==1.15.41)
+  Using cached chromadb-1.5.9-cp39-abi3-win_amd64.whl.metadata (5.1 kB)
+Collecting click<9,>=8.1.7 (from crewai==1.15.41)
+  Using cached click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting crewai-cli==1.15.41 (from crewai==1.15.41)
+  Using cached crewai_cli-1.15.41-py3-none-any.whl.metadata (1.7 kB)
+Collecting crewai-core==1.15.41 (from crewai==1.15.41)
+  Using cached crewai_core-1.15.41-py3-none-any.whl.metadata (1.2 kB)
+Collecting httpx~=0.28.1 (from crewai==1.15.41)
+  Using cached httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+Collecting instructor<1.16,>=1.3.3 (from crewai==1.15.41)
+  Using cached instructor-1.15.4-py3-none-any.whl.metadata (12 kB)
+Collecting json-repair~=0.60.1 (from crewai==1.15.41)
+  Using cached json_repair-0.60.1-py3-none-any.whl.metadata (19 kB)
+Collecting json5~=0.10.0 (from crewai==1.15.41)
+  Using cached json5-0.10.0-py3-none-any.whl.metadata (34 kB)
+Collecting jsonref~=1.1.0 (from crewai==1.15.41)
+  Using cached jsonref-1.1.0-py3-none-any.whl.metadata (2.7 kB)
+Collecting lancedb<1.0.0,>=0.33.0 (from crewai==1.15.41)
+  Using cached lancedb-0.41.0-cp310-abi3-win_amd64.whl.metadata (10 kB)
+INFO: pip is looking at multiple versions of crewai to determine which version is compatible with other requirements. This could take a while.
+ERROR: Cannot install crewai==1.15.41 and mcp==2.3.0 because these package versions have conflicting dependencies.
+
+The conflict is caused by:
+    The user requested mcp==2.3.0
+    crewai 1.15.41 depends on mcp<2 and >=1.30.0
+
+To fix this you could try to:
+1. loosen the range of package versions you've specified
+2. remove package versions to allow pip to attempt to solve the dependency conflict
+
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: C:\Books\ai-agents-book\.venv-ch14\Scripts\python.exe -m pip install --upgrade pip
+ERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts

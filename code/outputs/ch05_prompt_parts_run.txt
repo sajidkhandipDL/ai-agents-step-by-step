@@ -1,0 +1,4 @@
+A. original                 29 words  2 of 5 right
+B. + date                   35 words  5 of 5 right
+C. + trust rule             44 words  0 of 5 right
+D. + date and trust rule    50 words  5 of 5 right
