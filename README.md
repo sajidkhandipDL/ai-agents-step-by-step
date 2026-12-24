@@ -42,4 +42,8 @@ Each quote carries its article's title. `playwright_mcp_help.txt` and
 `mcp_tools.json` are text printed by Microsoft's Playwright MCP server, under the
 Apache License 2.0.
 
-Copyright (c) 2026 Sajid Khan, Ahmed Aziz, and Hamidreza Namazi.
+## License
+
+The programs are free to use, change, and share under the [MIT License](LICENSE).
+Copyright (c) 2026 Sajid Khan, Ahmed Aziz, and Hamidreza Namazi. The text quoted from
+other sources, listed above, keeps its own license, and the book itself isn't covered.
